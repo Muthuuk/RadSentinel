@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RadSentinel - radiology report safety and Accuracy by Design agents</title>
+<meta name="description" content="RadSentinel: AI agents that check radiology reports and imaging-AI results before release (wrong side, missed critical findings, AI-radiologist disagreement, accuracy drift, audit trail) and assess the whole system for trust, ethics, privacy, security, risk and compliance (India, UK, EU, US, international). Research prototype.">
+<link rel="stylesheet" href="css/style.css">
+<style>:root{--brand:#0B3C49;--brand-2:#0E6655;}
+.consent{position:fixed;inset:0;background:rgba(20,30,40,.72);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
+.consent .card{max-width:640px}
+table.heat td,table.heat th{width:16%}</style>
+</head>
+<body>
+<div class="consent" id="consent" role="dialog" aria-modal="true" aria-labelledby="consentTitle">
+  <div class="card">
+    <h2 id="consentTitle">Before you start</h2>
+    <p><b>RadSentinel is a research prototype</b> for teaching, evaluation and pilot discussions. It checks written radiology reports and imaging-AI results; it does not read images and is <b>not a medical device</b>. A named radiologist always makes the final decision.</p>
+    <ul>
+      <li>It summarises public guidance (RCR, ACR, Fleischner, CDSCO, DPDP, ICMR, EU AI Act, OWASP, NIST, ISO) in plain language. It is <b>not clinical, legal, regulatory or security advice</b>.</li>
+      <li>Everything runs in your browser. Nothing you type or upload is sent anywhere.</li>
+      <li>Please use made-up examples only: <b>do not enter real reports, patient data, passwords or live security logs</b>.</li>
+    </ul>
+    <label class="check"><input type="checkbox" id="consentOk"> I understand and agree to use it on these terms.</label>
+    <div class="row"><button class="btn3d" id="consentGo" type="button" disabled>Continue to RadSentinel</button></div>
+  </div>
+</div>
+<header class="top">
+  <div class="brand">
+    <div class="cube-wrap" aria-hidden="true"><div class="cube"><span class="f1">Report</span><span class="f2">Accuracy</span><span class="f3">Audit</span><span class="f4">Trust</span><span class="f5">Risk</span><span class="f6">Law</span></div></div>
+    <div>
+      <h1>RadSentinel</h1>
+      <p>Report safety and Accuracy by Design agents for radiology AI, with every Trust-Sentinel stage built in</p>
+    </div>
+  </div>
+  <nav class="top-actions" aria-label="Main actions">
+    <button class="btn3d gold" id="btnTour" type="button">▶ Guided tour</button>
+    <a class="btn3d light" href="guide.html">User guide</a>
+    <button class="btn3d light" id="btnFeedback" type="button">Give feedback</button>
+    <button class="btn3d light" id="btnReport" type="button">Export report</button>
+  </nav>
+</header>
+<div class="banner" role="note"><b>Research prototype.</b> RadSentinel is for teaching, evaluation and pilot planning. It is not a medical device and not clinical, legal or security advice. Use made-up examples only. Anonymous visit counts are collected to see how the app is used (no cookies, no personal data).</div>
+<!-- Shared video for all the AI agent apps: why AI agents, their benefits and safety, shown with Trust-Sentinel.
+     preload="none" means it only downloads when the viewer presses play. -->
+<details class="why-video" style="max-width:820px;margin:12px auto;padding:10px 14px;border:1px solid #cfd8e3;border-radius:10px;background:#fff">
+  <summary style="cursor:pointer;font-weight:600">Watch: Why AI agents? Benefits and safety, with Trust-Sentinel</summary>
+  <video controls preload="none" playsinline poster="media/ai-healthcare-overview-poster.jpg"
+         style="display:block;width:100%;margin-top:10px;border-radius:8px;background:#1b2e4b"
+         aria-label="Why AI agents? Benefits and safety, with Trust-Sentinel">
+    <source src="media/ai-healthcare-overview.mp4" type="video/mp4">
+    Your browser cannot play this video. <a href="media/ai-healthcare-overview.mp4">Download it</a> instead.
+  </video>
+  <p style="text-align:center;margin:8px 0 0">Prefer YouTube? <a href="https://youtu.be/k60rONKJUDI" target="_blank" rel="noopener">Watch it on YouTube</a>.</p>
+</details>
+<main class="layout">
+  <section aria-label="Tools">
+    <div class="tiles" id="tiles"></div>
+    <div id="panel" aria-live="polite"></div>
+  </section>
+  <aside class="trace card" aria-label="Agent trace">
+    <h2>Agent trace</h2>
+    <p class="hint">Every step the agents take: Perceive, Plan, Act, Check and Explain.</p>
+    <div class="row"><button class="btn3d small light" id="btnClear" type="button">Clear</button></div>
+    <ul class="trace-list" id="trace"></ul>
+  </aside>
+</main>
+<div class="tour hidden" id="tour" role="dialog" aria-label="Guided tour"></div>
+<footer class="foot">RadSentinel v1.0.0 · builds on Trust-Sentinel (DOI <a href="https://doi.org/10.5281/zenodo.24804831">10.5281/zenodo.24804831</a>) · research prototype · Forti5 Technologies Ltd and CAIDS, UNISA · Open-source (MIT licence) · <a href="https://github.com/Muthuuk/RadSentinel">Source code</a> · <a href="https://colab.research.google.com/github/Muthuuk/RadSentinel/blob/main/notebooks/RadSentinel_Colab.ipynb" target="_blank" rel="noopener">Colab</a> · <a href="guide.html">User guide</a> · <a href="feedback.html">Feedback</a></footer>
+<script>
+(function () {
+  var box = document.getElementById("consent"), ok = document.getElementById("consentOk"), go = document.getElementById("consentGo");
+  try { if (sessionStorage.getItem("rs_consent") === "1") box.style.display = "none"; } catch (e) {}
+  ok.addEventListener("change", function () { go.disabled = !ok.checked; });
+  go.addEventListener("click", function () { box.style.display = "none"; try { sessionStorage.setItem("rs_consent", "1"); } catch (e) {} });
+})();
+</script>
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/knowledge.js"></script>
+<script src="js/agents.js"></script>
+<script src="js/radiology.js"></script>
+<script src="js/rad_samples.js"></script>
+<script src="js/app.js"></script>
+<!-- Anonymous usage counting with GoatCounter (goatcounter.com): page visits and button clicks for this app,
+     with no cookies and no personal data. Visits are counted as "radsentinel/home" and clicks as "radsentinel/click/<button label>". -->
+<script>
+  window.goatcounter = { path: function (p) { return "radsentinel" + (p === "/" || p === "/index.html" ? "/home" : p); } };
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("button, a");
+    if (!b || !window.goatcounter || !window.goatcounter.count) return;
+    var t = (b.innerText || b.getAttribute("aria-label") || "").replace(/\s+/g, " ").trim().slice(0, 60);
+    if (t) window.goatcounter.count({ path: "radsentinel/click/" + t, title: t, event: true });
+  });
+</script>
+<script data-goatcounter="https://muthu-ai-apps.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "title": "RadSentinel: radiology report safety and Accuracy by Design agents, with every Trust-Sentinel trust stage built in (research prototype)",
+  "description": "RadSentinel is an open-source suite of AI agents that sits on top of a hospital's existing radiology reporting and imaging-AI tools. It does not read images. A report check agent finds wrong-side errors, critical findings missing from the conclusion, contradictions, mm/cm unit errors, wrong-patient clues, incidental findings without follow-up advice (Fleischner 2017, AAA bands) and, for AI-drafted reports, made-up comparisons, hidden instructions and personal data, and states who must be told about critical findings. An AI-versus-radiologist agent sorts each AI finding into agree, disagree (second read), uncertain (deferred to a radiologist) or AI miss. An accuracy monitor measures sensitivity, specificity, 95% Wilson intervals, AUROC, calibration, accuracy by site, scanner, sex and age, monthly drift with a CUSUM alarm, the effect of an uncertainty band, and six release gates. A tamper-evident SHA-256 audit trail records every check and every radiologist sign-off. All stages of Trust-Sentinel (DOI 10.5281/zenodo.24804831) are kept - trust (V-EGRCSPbyD plus an eighth dimension, Accuracy by Design), ethics, privacy, AI security, cyber, risk register, compliance, V model and action plan - with Indian regulations added (CDSCO, DPDP Act and Rules 2025, ICMR AI guidelines, ABDM, CERT-In, PC-PNDT). Research prototype; not a medical device and not clinical, legal or regulatory advice.",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Ramachandran, Muthu",
+      "affiliation": "Forti5 Technologies Ltd; CAIDS, University of South Africa (UNISA)",
+      "orcid": "0000-0002-5303-3100"
+    }
+  ],
+  "keywords": [
+    "radiology AI",
+    "report checking",
+    "accuracy by design",
+    "critical results",
+    "calibration",
+    "drift monitoring",
+    "audit trail",
+    "trustworthy AI",
+    "AI agents",
+    "India",
+    "CDSCO",
+    "DPDP",
+    "V model",
+    "V-EGRCSPbyD"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Muthuuk/RadSentinel",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24804831",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ]
+}

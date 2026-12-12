@@ -1,0 +1,165 @@
+/* Shared styles for the ABH 2027 agent apps (MindBridge, HerbLink, ImmunoAgent, IBD-Sentinel).
+   The 3D buttons use layered shadows and a press-down transform so they feel like
+   physical keys. Colours are set per app through the --brand variables. */
+:root {
+  --brand: #1F3A5F;
+  --brand-2: #2A9D8F;
+  --accent: #E9C46A;
+  --danger: #C0392B;
+  --ok: #1E8449;
+  --warn: #B9770E;
+  --bg: #F4F6F9;
+  --card: #FFFFFF;
+  --text: #22313F;
+  --muted: #5D6D7E;
+  --radius: 14px;
+  font-size: 16px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.5;
+}
+a { color: var(--brand); }
+header.top {
+  background: linear-gradient(135deg, var(--brand), var(--brand-2));
+  color: #fff; padding: 18px 24px; display: flex; flex-wrap: wrap; gap: 12px;
+  align-items: center; justify-content: space-between;
+}
+header.top h1 { margin: 0; font-size: 1.6rem; letter-spacing: .3px; }
+header.top p { margin: 2px 0 0; opacity: .9; font-size: .95rem; }
+.top-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.banner {
+  background: #FFF4E5; border-left: 6px solid var(--warn); padding: 10px 18px; font-size: .9rem;
+}
+main.layout { display: grid; grid-template-columns: 1fr 340px; gap: 18px; padding: 18px 24px 40px; }
+@media (max-width: 980px) { main.layout { grid-template-columns: 1fr; } }
+
+/* ---------- 3D buttons ---------- */
+.btn3d {
+  --b: var(--brand);
+  position: relative; border: none; cursor: pointer; font-weight: 600; font-size: .95rem;
+  color: #fff; background: var(--b); border-radius: 12px; padding: 11px 18px;
+  box-shadow: 0 6px 0 rgba(0,0,0,.28), 0 10px 18px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.35);
+  transform: translateY(0); transition: transform .08s ease, box-shadow .08s ease, filter .15s;
+}
+.btn3d:hover { filter: brightness(1.08); }
+.btn3d:active, .btn3d.pressed {
+  transform: translateY(5px);
+  box-shadow: 0 1px 0 rgba(0,0,0,.28), 0 3px 8px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.25);
+}
+.btn3d:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.btn3d.light { --b: #fff; color: var(--brand); }
+.btn3d.alt { --b: var(--brand-2); }
+.btn3d.gold { --b: var(--accent); color: #3a2a00; }
+.btn3d.danger { --b: var(--danger); }
+.btn3d.small { padding: 7px 12px; font-size: .85rem; }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 16px; margin-bottom: 18px; }
+.tile {
+  --b: var(--brand);
+  border: none; cursor: pointer; text-align: left; color: #fff; border-radius: var(--radius);
+  padding: 16px 14px 18px; min-height: 120px;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--b) 85%, #fff), var(--b));
+  box-shadow: 0 8px 0 color-mix(in srgb, var(--b) 60%, #000), 0 14px 22px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.4);
+  transform: perspective(600px) rotateX(6deg) translateY(0);
+  transition: transform .1s ease, box-shadow .1s ease;
+}
+.tile:hover { transform: perspective(600px) rotateX(0deg) translateY(-2px); }
+.tile:active, .tile.active {
+  transform: perspective(600px) rotateX(0deg) translateY(6px);
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--b) 60%, #000), 0 5px 10px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.3);
+}
+.tile.active { outline: 3px solid var(--accent); }
+.tile .ico { font-size: 1.7rem; display: block; }
+.tile strong { display: block; font-size: 1rem; margin-top: 6px; }
+.tile small { display: block; opacity: .92; font-size: .8rem; margin-top: 4px; }
+
+/* ---------- cards and forms ---------- */
+.card { background: var(--card); border-radius: var(--radius); padding: 18px 20px; box-shadow: 0 2px 10px rgba(0,0,0,.06); margin-bottom: 16px; }
+.card h2 { margin: 0 0 6px; font-size: 1.25rem; color: var(--brand); }
+.card h3 { margin: 14px 0 6px; font-size: 1.05rem; }
+.hint { color: var(--muted); font-size: .9rem; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px 18px; }
+label { font-weight: 600; font-size: .9rem; display: block; margin: 8px 0 4px; }
+input[type=text], input[type=number], select, textarea {
+  width: 100%; padding: 9px 10px; border: 1px solid #C9D1DA; border-radius: 9px; font-size: .95rem; background: #fff;
+}
+textarea { min-height: 90px; }
+.check { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; margin: 6px 0; }
+.check input { margin-top: 4px; }
+.q { padding: 10px 0; border-bottom: 1px dashed #DDE3EA; }
+.q:last-child { border-bottom: none; }
+.scale { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.scale label { font-weight: 400; margin: 0; background: #EEF2F7; padding: 6px 10px; border-radius: 8px; cursor: pointer; }
+.scale input { margin-right: 4px; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+
+/* ---------- results ---------- */
+.result { border-radius: 12px; padding: 14px 16px; margin-top: 14px; background: #F7F9FC; border-left: 6px solid var(--brand); }
+.result.red { border-color: var(--danger); background: #FDEDEC; }
+.result.amber { border-color: var(--warn); background: #FEF5E7; }
+.result.green { border-color: var(--ok); background: #E9F7EF; }
+.pill { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: .8rem; font-weight: 700; color: #fff; background: var(--brand); }
+.pill.red { background: var(--danger); } .pill.amber { background: var(--warn); } .pill.green { background: var(--ok); }
+table.data { border-collapse: collapse; width: 100%; font-size: .9rem; margin-top: 8px; }
+table.data th, table.data td { border: 1px solid #DDE3EA; padding: 6px 8px; text-align: left; vertical-align: top; }
+table.data th { background: #EEF2F7; }
+.bars .bar { display: grid; grid-template-columns: 210px 1fr 60px; gap: 8px; align-items: center; font-size: .85rem; margin: 4px 0; }
+.bars .track { background: #EEF2F7; height: 14px; border-radius: 7px; position: relative; }
+.bars .fill { position: absolute; top: 0; height: 14px; border-radius: 7px; }
+.bars .fill.pos { background: #E76F51; left: 50%; }
+.bars .fill.neg { background: #2A9D8F; right: 50%; }
+.bars .mid { position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: #888; }
+
+/* ---------- agent trace ---------- */
+aside.trace { position: sticky; top: 12px; align-self: start; }
+.trace-list { list-style: none; padding: 0; margin: 0; max-height: 60vh; overflow: auto; }
+.trace-list li { border-left: 4px solid var(--brand-2); padding: 6px 10px; margin: 6px 0; background: #F7F9FC; border-radius: 6px; font-size: .85rem; }
+.trace-list li b { display: block; font-size: .75rem; text-transform: uppercase; letter-spacing: .5px; color: var(--muted); }
+.trace-list li.check { border-color: var(--accent); }
+.trace-list li.alert { border-color: var(--danger); background: #FDEDEC; }
+
+/* ---------- tour ---------- */
+.tour { position: fixed; right: 20px; bottom: 20px; width: min(420px, 92vw); background: #fff; border-radius: 16px;
+  box-shadow: 0 18px 40px rgba(0,0,0,.28); padding: 18px; z-index: 50; border-top: 6px solid var(--accent); }
+.tour h4 { margin: 0 0 6px; color: var(--brand); }
+.tour .count { color: var(--muted); font-size: .8rem; }
+.hidden { display: none !important; }
+footer.foot { padding: 16px 24px; color: var(--muted); font-size: .85rem; border-top: 1px solid #DDE3EA; }
+
+/* ---------- guide and feedback pages ---------- */
+.page { max-width: 920px; margin: 0 auto; padding: 22px; }
+.page h2 { color: var(--brand); margin-top: 28px; }
+.step { display: grid; grid-template-columns: 44px 1fr; gap: 12px; margin: 12px 0; }
+.step .n { width: 44px; height: 44px; border-radius: 12px; background: var(--brand); color: #fff; font-weight: 700;
+  display: grid; place-items: center; box-shadow: 0 4px 0 rgba(0,0,0,.25); }
+@media print { header.top .top-actions, .tour, aside.trace, .tiles { display: none; } main.layout { display: block; } }
+
+/* ---------- IBD-Sentinel additions: charts, plan list and the 3D header cube ---------- */
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 14px; margin-top: 10px; }
+@media (max-width: 600px) { .charts { grid-template-columns: 1fr; } }
+.chartbox { background: #fff; border: 1px solid #E5E9EF; border-radius: 12px; padding: 8px; margin-top: 12px; }
+.chartbox svg { width: 100%; height: auto; display: block; }
+ul.plan { list-style: none; padding: 0; }
+ul.plan li { margin: 6px 0; }
+.brand { display: flex; align-items: center; gap: 16px; }
+.cube-wrap { width: 58px; height: 58px; perspective: 400px; flex: none; }
+.cube { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; animation: spin 14s linear infinite; }
+.cube span { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 700; font-size: .72rem;
+  color: #fff; border: 2px solid rgba(255,255,255,.7); border-radius: 8px; background: rgba(255,255,255,.18); backface-visibility: visible; }
+.cube .f1 { transform: translateZ(29px); } .cube .f2 { transform: rotateY(90deg) translateZ(29px); }
+.cube .f3 { transform: rotateY(180deg) translateZ(29px); } .cube .f4 { transform: rotateY(-90deg) translateZ(29px); }
+.cube .f5 { transform: rotateX(90deg) translateZ(29px); } .cube .f6 { transform: rotateX(-90deg) translateZ(29px); }
+@keyframes spin { from { transform: rotateX(-18deg) rotateY(0); } to { transform: rotateX(-18deg) rotateY(360deg); } }
+@media (prefers-reduced-motion: reduce) { .cube { animation: none; transform: rotateX(-18deg) rotateY(30deg); } }
+
+/* RadSentinel: wide tables scroll sideways on phones instead of spilling off the screen */
+@media (max-width: 760px) {
+  table.data { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.data td, table.data th { min-width: 90px; }
+}
+/* let the main column shrink to the screen, so wide content scrolls inside its card (also fixes the risk tile on phones) */
+.layout > *, #panel, #panel .card, #panel .grid2 > * { min-width: 0; }
+#panel textarea, #panel input:not([type=checkbox]):not([type=radio]), #panel select { max-width: 100%; box-sizing: border-box; }
+.chartbox { max-width: 100%; overflow-x: auto; }

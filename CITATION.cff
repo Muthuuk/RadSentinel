@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "RadSentinel: radiology report safety and Accuracy by Design agents, with every Trust-Sentinel trust stage built in"
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/Muthuuk/RadSentinel"
+url: "https://radsentinel.onrender.com"
+authors:
+  - family-names: Ramachandran
+    given-names: Muthu
+    affiliation: "Forti5 Technologies Ltd; CAIDS, University of South Africa (UNISA)"
+    orcid: "https://orcid.org/0000-0002-5303-3100"
+keywords:
+  - radiology AI
+  - report checking
+  - accuracy by design
+  - trustworthy AI
+  - AI agents
+  - audit trail
+  - V-EGRCSPbyD
+references:
+  - type: software
+    title: "Trust-Sentinel: AI agents for trust, ethics, privacy, AI security, cyber defence and risk management in clinical AI"
+    doi: 10.5281/zenodo.24804831
+    authors:
+      - family-names: Ramachandran
+        given-names: Muthu

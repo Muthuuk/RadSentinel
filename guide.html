@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RadSentinel - User guide</title><link rel="stylesheet" href="css/style.css">
+<style>:root{--brand:#0B3C49;--brand-2:#0E6655;}</style></head>
+<body>
+<header class="top"><div><h1>RadSentinel - User guide</h1><p>Report safety and Accuracy by Design agents for radiology AI, with every Trust-Sentinel stage built in</p></div>
+<nav class="top-actions"><a class="btn3d gold" href="index.html">Open the app</a><a class="btn3d light" href="feedback.html">Give feedback</a></nav></header>
+<div class="page">
+<div class="banner"><b>Please read:</b> RadSentinel is a research prototype for teaching, evaluation and pilot planning. It checks written reports and AI results; it does not read images and is not a medical device. A named radiologist makes every final decision. It summarises public guidance in plain language and is not clinical, legal, regulatory or security advice. Use made-up examples only: no real reports, patient data, passwords or live security logs.</div>
+
+<h2>1. What the app does</h2>
+<p>Hospitals are buying AI that reads X-rays and scans, and AI that drafts radiology reports. Both can be wrong, and the vendor's accuracy figures come from someone else's patients and machines. The usual mistakes in radiology are also well known: a finding put on the wrong side, a serious finding described in the report but left out of the conclusion that clinicians actually read, a size written in centimetres instead of millimetres, a report attached to the wrong patient, or an urgent result that nobody phones through.</p>
+<p>RadSentinel does not try to be "another AI that reads scans". It is a <b>safety layer</b> that sits on top of the tools a hospital already uses. Its radiology agents check every report before release, line up the AI's findings with the radiologist's, measure how accurate the AI really is on local patients, and keep a tamper-evident record of every check and every sign-off. We call this <b>Accuracy by Design</b>: accuracy is planned, measured, monitored and checked at every step, not assumed.</p>
+<p>Around them, every stage of <b>Trust-Sentinel</b> is kept: trust, ethics, privacy, AI security, cyber attacks, risk, compliance, the V model and one action plan. Accuracy becomes the eighth trust dimension, next to the seven of V-EGRCSPbyD (Validation, Ethics, Governance, Risk, Compliance, Security, Privacy), and Indian law is checked alongside UK, EU, US and international rules.</p>
+<p><b>Who it is for:</b> radiologists and radiology managers, clinical safety officers, hospital AI and digital leads, information governance teams, imaging-AI developers, researchers, students and regulators.</p>
+
+<h2>2. Quick start (five minutes)</h2>
+<ol>
+<li>Tick the box on the welcome screen and press <b>Continue</b>.</li>
+<li>Press <b>&#9654; Guided tour</b>. It walks through a wrong-side error, a missed bleed, an AI-drafted report, the AI-versus-radiologist check, the accuracy monitor, the audit trail and then the trust stages.</li>
+<li>On <b>R1. Report check</b>, load each made-up example and see what is found.</li>
+<li>On <b>R3. Accuracy monitor</b>, load the made-up 1,200-case sample and look at the release gates.</li>
+<li>Press <b>Export report</b> to download everything as one HTML page, and please <b>Give feedback</b>.</li>
+</ol>
+
+<h2 id="radiology">3. The radiology agents (tiles R1-R4)</h2>
+<h3>&#x1FA7B; R1. Report check</h3>
+<p>Paste a report (made-up only), fill in the examination, the side requested, the patient's sex and age, whether an earlier scan exists and whether an AI drafted the text. The agent first splits the report into its parts - clinical question, technique, comparison, findings and conclusion (impression). It then finds each finding from a built-in list (for example pneumothorax, bleeding in the head, stroke, pulmonary embolism, free air in the abdomen, a misplaced tube, a fracture, a mass, a lung nodule or an aortic aneurysm) and reads the words around it. "No pneumothorax" counts as <i>absent</i>; "a fracture cannot be excluded" as <i>uncertain</i>. This is a simple version of a well-known method called NegEx.</p>
+<p>It then applies plain rules, each with a code so you can trace it: <b>L</b> wrong side (findings say left, conclusion says right; or the request was for the left knee but the report only mentions the right); <b>C</b> consistency (a serious finding missing from the conclusion, a conclusion saying "normal" when the findings do not, or a finding that appears only in the conclusion); <b>M</b> measurements (sizes that differ, or differ ten-fold - usually mm and cm mixed up); <b>P</b> patient match (female anatomy in a male patient, or chest anatomy in a head scan report); <b>F</b> follow-up (a measured lung nodule or aortic aneurysm with no advice, with a teaching summary of the Fleischner 2017 and NHS screening size bands); <b>U</b> hedged serious findings; <b>A</b> AI-drafted text (a comparison with an earlier scan that does not exist, hidden instructions, chatbot wording); <b>D</b> personal identifiers in the text (Aadhaar numbers checked with their Verhoeff check digit, ABHA IDs, hospital numbers, mobile numbers, NHS numbers); and <b>K</b> communication.</p>
+<p>The result is a verdict - <i>Hold</i>, <i>Review</i>, <i>Release after a quick check</i> or <i>No problems found</i> - a safety score out of 100, and who must be told: <b>critical</b> findings by phone or in person now, <b>urgent</b> the same day, and <b>significant unexpected</b> findings such as possible cancer through a fail-safe alert. Underneath, a named radiologist signs off. A hard safety rule stops a report with critical or high problems being approved as written.</p>
+<h3>&#x1F500; R2. AI versus radiologist</h3>
+<p>Type the imaging AI's output, one finding per line: <code>finding, side, confidence</code>, for example <code>pneumothorax, left, 0.94</code>. Each finding lands in one box: <b>agree</b>; <b>disagree</b> - the AI is confident but the report differs, so a second read is needed before release; <b>uncertain</b> - the score is inside the uncertainty band (30% to 70% by default), so the radiologist decides, not the AI; <b>AI missed it</b> - logged for accuracy monitoring; or <b>not assessed</b>. The AI never quietly overrules a person.</p>
+<h3>&#x1F4CF; R3. Accuracy monitor (Accuracy by Design)</h3>
+<p>Load a CSV of cases where the true answer is known (columns <code>ai_score</code> and <code>truth</code>, and optionally <code>month</code>, <code>site</code>, <code>scanner</code>, <code>sex</code>, <code>age_band</code>, <code>radiologist</code>). The agent works out: <b>sensitivity</b> (of the real findings, the share the AI caught), <b>specificity</b> (of the normal cases, the share it correctly left alone), predictive values, each with a 95% confidence interval (the range the true value probably lies in); the <b>ROC curve</b> and its area (how well the scores separate real from normal); <b>calibration</b> (whether a score of 80% really means an 80% chance); accuracy by <b>site, scanner, sex and age</b>; <b>month-by-month drift</b> with a CUSUM alarm (a running total of shortfalls that goes off when accuracy keeps slipping); how many errors an <b>uncertainty band</b> would send to a radiologist; a <b>threshold sweep</b> with a suggested threshold; and, if first reads are given, the gain from using the AI as a <b>second reader</b>. Six <b>release gates</b> are then checked, and any failure goes into the risk register and action plan.</p>
+<p><b>Example:</b> the made-up 1,200 chest X-rays look excellent overall (area under the ROC curve 0.97), but the gates show the AI catches under half of real pneumothoraces on portable bedside X-rays, and that its sensitivity fell after a scanner update in October.</p>
+<h3>&#x1F517; R4. Audit trail</h3>
+<p>Every check, comparison, accuracy run and sign-off is written to a chain. Each entry carries a SHA-256 fingerprint (a 64-character code that changes completely if one letter changes) of itself and of the entry before it, so any later edit or deletion breaks the chain. Download it to keep it; load a downloaded trail to check nothing was changed; press "Show what tampering looks like" to see a broken chain on a copy.</p>
+
+<h2 id="describe">4. Describing your own AI system</h2>
+<p>Every agent works from the one description you give on tile 1, so the results are only as good as that description. It takes about 15 minutes. You do not need to upload anything - answering the questions honestly is enough. This section explains how to do it well.</p>
+
+<h3>Before you start: gather five things</h3>
+<ol>
+<li><b>One sentence on what the tool is for</b> - its <i>intended use</i>. For example: "Helps GPs decide which patients with back pain to refer for a rheumatology assessment."</li>
+<li><b>Who uses it and who is affected</b> - clinicians, patients, or both.</li>
+<li><b>What data goes in and out</b> - and whether it can identify a person.</li>
+<li><b>Where it runs</b> - in the user's browser, on a server or cloud, or inside the hospital record system.</li>
+<li><b>Any documents you already have</b> - test results, a hazard log, a DPIA, a model card, a privacy notice, training material. These are your evidence for ticking safeguards.</li>
+</ol>
+
+<h3>Answering the questions</h3>
+<p>The golden rule: <b>if you are unsure between two answers, choose the riskier one.</b> It is better to be warned about a risk you do not have than to miss one you do.</p>
+<table class="data">
+<tr><th>Question</th><th>How to choose</th><th>Example</th></tr>
+<tr><td>Main purpose</td><td>Pick what the tool actually influences. If it could change what happens to a patient, it is not "information only", even if it says "for guidance".</td><td>A tool that suggests whether to refer is "early detection or triage".</td></tr>
+<tr><td>Who uses it</td><td>Choose "both" if patients can see or use any part of it, even if clinicians are the main users.</td><td>A clinician tool with a patient symptom diary is "both".</td></tr>
+<tr><td>Patient data</td><td>"None" only if no real patient data is ever used, including in testing. Data with the name removed but NHS number, date of birth or full postcode kept is still identifiable.</td><td>A tool trained on a hospital extract with names removed but dates of birth kept is "identifiable".</td></tr>
+<tr><td>Where it runs</td><td>Choose where the data is processed, not where the screen is. A web page that sends answers to a server runs "on a web server or cloud".</td><td>An app hosted on Render that calls an AI service is "server or cloud".</td></tr>
+<tr><td>Kind of AI</td><td>Tick every kind involved. Many tools combine rules with a model.</td><td>Safety rules plus a risk model: tick "rules" and "machine learning".</td></tr>
+<tr><td>Extra abilities</td><td>Tick "takes actions" if it can send, write, book or order anything without a person pressing the final button. Tick "searches a document store" if it looks up guidelines or records to answer.</td><td>A chatbot that books appointments "takes actions".</td></tr>
+<tr><td>AI models, products or suppliers</td><td>Name every model, AI service or supplier the tool calls, separated by commas. Each is checked against the AI Incident Database, and recorded harms raise the matching risks by one step in tile 7.</td><td>"GPT-4o from OpenAI, Azure OpenAI" for a chatbot built on OpenAI models.</td></tr>
+<tr><td>Devices or blockchain</td><td>Tick if it reads from medical devices, wearables or sensors, or writes records to a blockchain.</td><td>A tool reading a home blood-pressure cuff connects to devices.</td></tr>
+</table>
+
+<h3>Ticking safeguards: only with evidence</h3>
+<p>Tick a safeguard only if it is <b>already in place</b> and you could <b>show someone the evidence</b> - a document, a test report, a setting or a link. Do not tick things that are planned or "mostly done": leave them unticked and they will appear in the action plan, which is where planned work belongs. Examples of evidence:</p>
+<ul>
+<li><b>Tested on held-out data:</b> a results table or paper. <b>External validation:</b> results from another hospital or population.</li>
+<li><b>Named clinician signs off:</b> the workflow or screen where they do it. <b>Clinical safety case:</b> the hazard log and safety case report (DCB0129).</li>
+<li><b>DPIA:</b> the signed assessment. <b>Privacy notice:</b> its web link.</li>
+<li><b>Multi-factor log-in, encryption, backups:</b> the settings or a hosting provider's certificate. <b>Penetration test:</b> the report and date.</li>
+<li><b>Model card, version control:</b> the document and the code repository (a DOI is ideal).</li>
+</ul>
+<p>The optional <b>code check</b> on tile 1 can confirm some of these automatically - for example tests, a licence, release records and automatic security checks.</p>
+
+<h3>Choosing regulations</h3>
+<p>Tick every place where the tool is used <i>or</i> where its users or patients are. A tool built in the UK but used by a hospital in India needs both UK and India. "India" covers the CDSCO medical device rules, the DPDP Act and Rules 2025, the ICMR guidelines on AI in healthcare, ABDM, CERT-In incident reporting and the PC-PNDT Act. "International" adds WHO guidance, ISO standards and the CLAIM, STARD-AI and TRIPOD+AI reporting standards.</p>
+
+<h3>After you run the agents</h3>
+<ol>
+<li>Start with <b>10. Action plan</b> - it combines every agent's advice into one list in priority order.</li>
+<li>Look at <b>9. V model</b> to see which life-cycle stage is weakest.</li>
+<li>Try the <b>what-if</b> buttons on <b>7. Risk</b> to see which risks turn red on a bad day.</li>
+<li>Press <b>Export report</b> at the top and <b>Download register</b> on tile 7. Save them with the date and the tool's version number.</li>
+<li><b>Re-run the assessment</b> whenever the tool changes (a new model, new data, new users or a new place) and at least once a year, and compare with the last report.</li>
+</ol>
+
+<h3>A worked example</h3>
+<p>The ready-made RadSentinel example shows a completed description: purpose "early detection or triage"; used by clinicians; no real patient data in the demonstration; runs in the browser; rules plus machine learning; works with radiology reports. Its ticked safeguards include report checks, an uncertainty band, critical-result communication, calibration and subgroup checks, a tamper-evident audit log and a named radiologist sign-off. Compare it with the two made-up hospital systems: a chest X-ray AI with few safeguards, and a large language model that drafts reports.</p>
+
+<h3>Common mistakes</h3>
+<ul>
+<li>Choosing "information only" for a tool that guides decisions about real patients.</li>
+<li>Choosing "no patient data" when real records were used to train or test the model.</li>
+<li>Ticking safeguards that are planned rather than done.</li>
+<li>Forgetting the EU or US when users are abroad.</li>
+<li>Assessing once and never again.</li>
+</ul>
+
+<h2>5. The trust tiles (Trust-Sentinel stages)</h2>
+<p>Each tile is a large 3D button. The <b>Agent trace</b> on the right records every step the agents take: <b>Perceive</b> (what they read), <b>Plan</b> (what they decided to do), <b>Act</b> (what they worked out), <b>Check</b> (the tests they ran) and <b>Explain</b> (their reasons).</p>
+
+<h3>🧭 1. System to assess</h3>
+<p>Describe the AI system once: what it is for, who uses it, what patient data it handles, where it runs, what kind of AI it uses (rules, machine learning or a large language model), and whether it can act by itself. Tick "Works with medical images or radiology reports" for imaging tools. Then tick the safeguards it already has, grouped as Evidence, People, Organisation, Safety, Legal, Security, Privacy and Accuracy (radiology), and choose the regulations to check (India, UK, EU, US and international standards). Press <b>Run all the agents</b>. If you change anything, the agents re-run automatically when you open another tile.</p>
+<p><b>Assessing your own AI tool:</b> choose "My own AI system (start blank)", describe it and tick the safeguards it already has - see <a href="#describe">section 4</a> for how to describe it well. You do not need to upload anything - the questions are enough. Tick "Connects to medical devices or sensors" or "Stores records on a blockchain" if they apply; each adds its own risks.</p>
+<p><b>Optional code check:</b> to add evidence from the code itself, choose the project's files or folder, or paste a public GitHub link. RadSentinel reads the files <i>inside your own browser</i> (nothing is uploaded) and looks for: outdated packages with well-known security flaws; passwords or keys typed into the code; personal data such as NHS numbers or emails in data files and notebooks; risky code (for example switched-off HTTPS checks or loading model files that could run hidden code); and signs of good practice such as tests, a licence, a model card, release records and automatic security checks. Safeguards the code suggests are offered for you to confirm, and serious findings are added to the risk register. It also recognises AI components from package names and code (for example the <code>openai</code>, <code>anthropic</code> or <code>google-genai</code> packages, or model names such as "gemini-1.5") and offers to add them to the description so they are checked against the AI Incident Database. Press "Try a made-up risky project" to see an example.</p>
+<p><b>Before you submit your code - a checklist:</b> (1) remove passwords, keys and real patient data; (2) list every package with an exact version and run <code>pip-audit</code> or <code>npm audit</code>; (3) add an "AI components" section to your README naming every model, AI service or supplier you use; (4) add a model card with intended use, data, performance and limits; (5) add automatic tests and a licence; (6) avoid loading models with pickle from untrusted sources and keep HTTPS checks switched on. The package check uses a short built-in list, so also run <code>pip-audit</code> or <code>npm audit</code> for a full check. Code cannot show clinical validation, governance or training, so the ticks are still needed.</p>
+
+<h3>🤝 2. Trust agent</h3>
+<p>Scores the system out of 100 across eight dimensions: the seven of <b>V-EGRCSPbyD</b> - Validation, Ethics, Governance, Risk, Compliance, Security and Privacy, all built in by design - plus <b>Accuracy</b> (a reference standard, threshold, uncertainty band, critical-result communication, report checks, sample size, calibration, subgroup accuracy, local validation, reporting standards, drift monitoring and discrepancy review). Each safeguard carries a weight (essential 3, important 2, good practice 1), and safeguards that do not apply - such as log-in for a tool that holds no data - are left out. 75 or more is high trust, 50 to 74 developing, under 50 low. The agent lists the essential safeguards still missing.</p>
+<p><b>Example:</b> RadSentinel scores 44/100 overall but 66 on Accuracy. As a research prototype it has no external validation, safety case or regulatory decision yet - exactly what a hospital pilot and CDSCO work would provide.</p>
+
+
+<h3>⚖️ 3. Ethics by Design</h3>
+<p><b>Ethics by Design</b> means building ethical safeguards in from the very first requirement, rather than checking for them at the end. The agent tests the system against the six principles in the World Health Organization's guidance on AI for health: protect human autonomy; promote well-being, safety and the public interest; ensure transparency and explainability; foster responsibility and accountability; ensure inclusiveness and equity; and promote AI that is responsive and sustainable. For each principle it shows how much evidence is in place and what is still needed - for example an equality impact assessment, a way for patients to opt out, or easy-read information.</p>
+<p><b>Fairness check:</b> enter test results split by patient group (cases caught, cases missed, false alarms, correctly cleared). The agent compares <i>sensitivity</i> - the share of real cases the AI catches - across groups, and how often each group is flagged. A gap of 10 points or more, or a flag-rate ratio below 0.8 (the "four-fifths" rule of thumb), is reported as unfair. <b>Example:</b> in the made-up "women missed" results the model catches 82% of real cases in men but only 52% in women, and is flagged red; the "fair model" sample passes.</p>
+
+<h3>🔒 4. Privacy by Design</h3>
+<p><b>Privacy by Design</b> means protecting people's data by default, from the first requirement. The agent checks the seven data protection principles of UK GDPR Article 5 (the same in EU GDPR): lawfulness, fairness and transparency; purpose limitation; data minimisation; accuracy; storage limitation; integrity and confidentiality; and accountability. It also screens whether a <b>data protection impact assessment (DPIA)</b> is needed - for example when health data is used with AI, at large scale, or to make automated decisions.</p>
+<p><b>Re-identification check:</b> even without names, a mix of details such as age, sex and postcode can single someone out. <i>k-anonymity</i> means every combination is shared by at least k people (here 5). Load the made-up extract of 60 imaginary patients: as it stands, 48 people are unique. Step 1 bands ages by 10 years and keeps only the postcode area; step 2 uses 20-year bands and removes the postcode; step 3 leaves out the few people still at risk. After step 3, 57 of the 60 people remain and the extract passes k = 5 - showing the trade-off between privacy and keeping useful detail.</p>
+
+<h3>🛡️ 5. AI security agent</h3>
+<p>Lists the attacks that apply to this kind of AI. For systems using large language models these come from the <b>OWASP Top 10 for Large Language Model Applications (2025)</b>, such as <i>prompt injection</i> (hidden instructions that make the AI ignore its rules), <i>sensitive information disclosure</i> and <i>excessive agency</i> (an agent allowed to do too much on its own). For machine-learning models it adds classic attacks such as <i>evasion</i> (inputs nudged to get a chosen answer), <i>poisoning</i> (bad training data) and <i>silent drift</i> (accuracy falling over time). Each threat is rated impact x likelihood, and likelihood falls as the matching safeguards are added.</p>
+<p><b>Message checker:</b> paste a message, letter or document to check it before it reaches an AI. It looks for injection tricks and personal data, and recognises real NHS numbers using the NHS check-digit rule. <b>Example:</b> the sample "hidden instruction in a letter" is rated <i>Block</i>.</p>
+
+<h3>🚨 6. Cyber attack agent</h3>
+<p>Rates the attacks most often seen against health services - ransomware, phishing, password guessing, unpatched software, insider snooping, denial of service, supplier compromise and data theft - and checks the five <b>Cyber Essentials</b> controls. Tools that hold no patient data are rated lower for data-theft attacks.</p>
+<p><b>Access-log hunt:</b> load the made-up two-week log of an imaginary hospital (699 events, 12 staff) or upload your own CSV. The agent finds <i>password guessing</i> (5 or more failed log-ins from one address within 10 minutes), <i>impossible travel</i> (one account logging in from two countries within 2 hours) and <i>unusual volumes</i> - each person's activity compared with their own usual level, flagged when a robust statistical score (z-score) is above 3.5. <b>Example:</b> in the sample log it finds all three hidden attacks, including a night-time export of 1,800 records, and sets out a response plan with the 72-hour breach-reporting rule.</p>
+
+<h3>📋 7. Risk agent</h3>
+<p>Builds a risk register in the style of the NHS clinical safety standard <b>DCB0129</b>: clinical hazards for this kind of system (for example, a missed emergency or over-reliance on the tool), plus the high risks passed on by the AI security and cyber agents. Each risk is scored impact (1 to 5) x likelihood (1 to 5), shown on a heat map and given a treatment: 10 or more must be reduced before clinical use. The register downloads as a CSV file for Excel.</p>
+<p>Following recent work on risk management for new technology (Makhanya, 2025), the risk agent adds four things that keep the register a <i>live</i> tool rather than a one-off form:</p>
+<ul>
+<li><b>Knock-on risks (dominoes):</b> connected systems mean one problem sets off others - for example out-of-date software &rarr; an unpatched weakness &rarr; ransomware &rarr; the tool is down &rarr; a red flag is missed. The agent draws the longest chains and lists risks that set off many others first, because fixing the first domino protects the rest.</li>
+<li><b>What if? scenarios (stress testing):</b> buttons for plausible bad days - the cloud provider goes down, ransomware, patients change, a new law, the main developer leaves, demand doubles. Each makes the affected risks more likely, unless a "buffer" safeguard such as tested backups softens it. Watch which risks turn red.</li>
+<li><b>Prevent, detect, correct:</b> safeguards are sorted into those that prevent a problem, detect it, or correct it and recover. Most systems have plenty of the first kind and too few of the other two; the agent warns when that happens.</li>
+<li><b>Evidence from real AI incidents:</b> every AI model, product or supplier named in tile 1 is checked against the AI Incident Database. If, say, the system is built on a model with many recorded misinformation incidents, the "wrong or misleading advice" risks go up one step, and the incidents are listed as evidence with links. Evidence never lowers a risk, because few reports is not proof of safety.</li>
+<li><b>Early-warning signs, owners and review dates:</b> each risk gets a measurable sign to watch (a <i>key risk indicator</i>, for example "accuracy drops by 5 points or more"), a named role who watches it, and a review date - monthly for red risks, quarterly for amber, yearly for green.</li>
+</ul>
+<p>Two new hazards come from the same work: software, models or devices going out of date, and falling out of line with new laws or guidance. All of this is included in the downloadable register.</p>
+
+<h3>📜 8. Compliance</h3>
+<p>Lists the laws and standards for the jurisdictions you chose, what each asks for, and whether your ticked safeguards provide evidence: for example UK GDPR, MHRA software and AI as a medical device, DCB0129/DCB0160, DTAC, the DSPT and Cyber Essentials (UK); the EU AI Act, Medical Device Regulation, GDPR and NIS2 (EU); HIPAA, FDA guidance and the NIST AI Risk Management Framework (US); ISO/IEC 42001, ISO/IEC 23894, ISO 14971 with IEC 62304, ISO/IEC 27001, imaging-AI reporting standards and WHO guidance (international); and for <b>India</b> the CDSCO Medical Devices Rules 2017, the DPDP Act 2023 with the DPDP Rules 2025, the ICMR AI guidelines (2023), the ABDM Health Data Management Policy, the CERT-In Directions (6-hour incident reporting) and the PC-PNDT Act. Radiology adds the RCR (UK) and ACR (US) standards on communicating critical findings. Each item links to the official text.</p>
+
+<h3>🔺 9. V model</h3>
+<p>The <b>V model</b> is a picture of a system's life cycle shaped like a letter V. Down the left arm the system is specified - <i>requirements</i>, then <i>design</i> - and at the bottom it is <i>built</i>. Up the right arm each level is checked against its partner on the left: <i>testing</i> verifies the design, and <i>clinical validation</i> proves the original requirements were met. Finally the system is <i>operated and monitored</i>. Every safeguard belongs to one phase, so the agent can colour each box by how much is in place and show a grid of the eight dimensions against the six phases. For radiology AI, accuracy is built in at every phase: a reference standard at requirements, the threshold and uncertainty band at design, report checks at build, calibration and subgroup tests at verification, local validation at validation, and drift monitoring in operation. This makes the point of "by design": ethics, privacy, security and the rest must appear at every phase, not be bolted on at the end. <b>Example:</b> for RadSentinel the weakest phase is clinical validation, which is exactly what a 90-day hospital pilot would provide.</p>
+
+<h3>🎯 10. Action plan</h3>
+<p>The orchestrator gathers every missing safeguard from all the agents, plus the problems found by the radiology agents - reports to correct, AI-radiologist disagreements to second-read, and failed accuracy gates. A safeguard needed by several agents, or against serious risks, earns more priority points and rises to the top - so the first few actions do the most good.</p>
+
+<h3>📚 11. Sources</h3>
+<p>The guidance and methods behind the agents (RCR, ACR, Fleischner, NHS AAA screening, NegEx, CLAIM, Wilson intervals, CUSUM, SHA-256, Indian regulations, OWASP, MITRE ATLAS, NIST, NCSC, EU AI Act, ISO, the AI Incident Database) and a link to the Google Colab notebook.</p>
+<h3>📈 12. Predict and prevent</h3>
+<p>Uses three open datasets so that trust management looks ahead, not only back. <b>Patch first:</b> the US CISA catalogue of vulnerabilities known to be exploited by attackers (about 1,800 entries). A machine-learning model (logistic regression - a simple, explainable method that gives each factor a visible weight) ranks how likely each is to be used in ransomware. Type a supplier your AI system relies on, such as Microsoft or Citrix, to get a patch-first list. <b>Breach size:</b> 904 US healthcare breaches reported to the Department of Health and Human Services; a second model estimates how likely a breach is to affect 10,000 people or more, given where the data is held. <b>What goes wrong:</b> 353 health-related records from an open dataset of AI security incidents, with examples. <b>Check an AI tool:</b> type a product or organisation, such as ChatGPT, Copilot or Gemini, to see its records in the AI Incident Database - a public list of real-world AI harms, used here the way security teams use the CVE list of software flaws. You see how many incidents there are, how they have grown by year, the kinds of harm (using MIT's risk domains) and which safeguards answer each kind, with links to every incident. Tick "Health-related only" to narrow the list. The list is refreshed automatically every week from the database's official snapshot, so new incidents appear without any action from you. The accuracy of each model is shown on screen (for example ROC AUC 0.76 for the ransomware model, where 0.5 is guessing and 1 is perfect) so you can judge how far to rely on it. <b>Example:</b> typing "Citrix" lists its known-exploited weaknesses with the highest predicted ransomware use first - the ones to confirm with your supplier straight away.</p>
+
+<h3>📝 13. Give feedback</h3>
+<p>The evaluation form for the ABH 2027 study, shown inside the app (the <b>Give feedback</b> button at the top opens it too). It takes about 8 minutes, is anonymous unless you leave an email, and already has RadSentinel selected. If your network blocks it, open it in a new tab or use the offline form.</p>
+
+<h3>🧪 Google Colab notebook</h3>
+<p>The <b>Explore in Google Colab</b> buttons open a free online notebook that runs in your browser - no installation. It runs the app's own report check on the six made-up reports, recomputes every accuracy measure independently with scikit-learn (and shows how recalibration fixes over-confident scores), confirms the audit fingerprints, then runs the trust agents for four example systems, draws the V model as a heat map, builds a made-up biased risk model to show why one threshold for everyone can be unfair (and why fixing one fairness measure can break another), repeats the k-anonymity steps with an extra l-diversity check, and trains a machine-learning model to hunt for attacks in the access log. Press <b>Runtime → Run all</b>.</p>
+
+<h2>6. How the agents work together</h2>
+<p>All the agents read the same description of the system, so their answers are consistent. The radiology agents add live evidence: the report check and AI comparison pass their serious problems to the action plan, the accuracy monitor passes failed gates to the risk register, and everything is written to the audit trail. The AI security and cyber agents pass their high-rated threats to the risk agent, which adds them to the register. The ethics and privacy agents share safeguards with the trust agent, and the V-model view places every one of them in the life cycle. The orchestrator then combines every finding into one plan. This mirrors how a real assurance team works - clinical safety, information governance and cyber security each look at the system, then agree one set of actions - but in seconds rather than weeks, and with the reasoning visible.</p>
+
+<h2>7. Limits you must know</h2>
+<ul>
+<li>The knowledge base (<code>js/knowledge.js</code>) is a <b>plain-language summary</b> of public frameworks written for teaching and research. It is incomplete, may go out of date, and is <b>not legal, regulatory or security advice</b>.</li>
+<li>The agents are transparent rule-based and statistical programs. They do not use a large language model, so they cannot invent findings - but they also only know what is in the knowledge base.</li>
+<li>The scores reflect the safeguards you tick. They are only as good as that description.</li>
+<li>RadSentinel reads <b>text and numbers, not images</b>. Its finding list and rules cover common, high-impact errors, not every possible mistake; a report with no problems found can still be wrong.</li>
+<li>The follow-up advice is a simplified teaching summary of the Fleischner 2017 and NHS AAA screening size bands. Always check the full guideline and the patient's own risk.</li>
+<li>The accuracy monitor is only as good as the "truth" column. Define the reference standard before collecting data.</li>
+<li>In this prototype the audit trail lives in the browser for one session; download it to keep it. A hospital deployment needs a server-side, write-once store.</li>
+<li>The reports, cases, access log and chatbot example are made-up. Do not enter real reports, security logs or patient data.</li>
+</ul>
+
+<h2>8. Questions</h2>
+<h3>Why does my own clinical AI prototype score "low"?</h3><p>Because trust is earned through external validation, a clinical safety case and regulatory work, which prototypes have not done yet. The value is in the list of what to do next.</p>
+<h3>Can I change the rules or weights?</h3><p>Yes. Everything the agents know is in <code>js/knowledge.js</code> as readable data, so a local team can add its own policies.</p>
+<h3>Is any data sent away?</h3><p>No. Everything, including uploaded log files, stays in your browser.</p>
+<h3>Does RadSentinel replace a radiologist or an imaging AI?</h3><p>No. It checks their output. A named radiologist signs off every report, and the hospital keeps its existing imaging AI, if it has one.</p>
+<p class="hint">RadSentinel version 1.0.0 · builds on Trust-Sentinel, DOI <a href="https://doi.org/10.5281/zenodo.24804831">10.5281/zenodo.24804831</a> · Licence: MIT · Source: <a href="https://github.com/Muthuuk/RadSentinel">github.com/Muthuuk/RadSentinel</a> · Contact: muthu.ramachandran@forti5.tech</p>
+</div><!-- Anonymous usage counting with GoatCounter (goatcounter.com): page visits and button clicks for this app,
+     with no cookies and no personal data. Visits are counted as "radsentinel/home" and clicks as "radsentinel/click/<button label>". -->
+<script>
+  window.goatcounter = { path: function (p) { return "radsentinel" + (p === "/" || p === "/index.html" ? "/home" : p); } };
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("button, a");
+    if (!b || !window.goatcounter || !window.goatcounter.count) return;
+    var t = (b.innerText || b.getAttribute("aria-label") || "").replace(/\s+/g, " ").trim().slice(0, 60);
+    if (t) window.goatcounter.count({ path: "radsentinel/click/" + t, title: t, event: true });
+  });
+</script>
+<script data-goatcounter="https://muthu-ai-apps.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>

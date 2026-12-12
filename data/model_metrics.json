@@ -1,0 +1,213 @@
+{
+ "kev": {
+  "n": 1811,
+  "positives": 362,
+  "base_rate": 0.2,
+  "logistic_regression": {
+   "roc_auc": 0.759,
+   "pr_auc": 0.405,
+   "brier": 0.201,
+   "precision_top10pct": 0.475
+  },
+  "random_forest": {
+   "roc_auc": 0.749,
+   "pr_auc": 0.395,
+   "brier": 0.2,
+   "precision_top10pct": 0.403
+  },
+  "temporal_test_2024_on": {
+   "n": 758,
+   "positives": 103,
+   "roc_auc": 0.715,
+   "pr_auc": 0.271
+  }
+ },
+ "hhs": {
+  "n": 904,
+  "positives": 373,
+  "base_rate": 0.413,
+  "logistic_regression": {
+   "roc_auc": 0.66,
+   "pr_auc": 0.559,
+   "brier": 0.231,
+   "precision_top10pct": 0.644
+  },
+  "random_forest": {
+   "roc_auc": 0.654,
+   "pr_auc": 0.527,
+   "brier": 0.232,
+   "precision_top10pct": 0.589
+  }
+ },
+ "hhs_describe": {
+  "n": 904,
+  "period": "19 Jul 2021 to 10 Aug 2023",
+  "people_affected_total": 109054561,
+  "share_hacking": 0.81,
+  "people_share_hacking": 0.93,
+  "by_type": {
+   "Hacking/IT Incident": 732,
+   "Unauthorized Access/Disclosure": 144,
+   "Theft": 17,
+   "Loss": 6,
+   "Improper Disposal": 5
+  },
+  "by_location": {
+   "Network Server": 598,
+   "Email": 194,
+   "Electronic Medical Record": 46,
+   "Paper/Films": 47,
+   "Laptop": 15,
+   "Desktop Computer": 10,
+   "Other Portable Electronic Device": 10,
+   "Other": 29
+  },
+  "large_share": 0.413,
+  "large_rate_by_location": {
+   "Network Server": 0.495,
+   "Email": 0.263,
+   "Electronic Medical Record": 0.348,
+   "Paper/Films": 0.106,
+   "Laptop": 0.467,
+   "Desktop Computer": 0.3,
+   "Other Portable Electronic Device": 0.1,
+   "Other": 0.448
+  },
+  "median_people": 5384
+ },
+ "kev_weights": [
+  {
+   "factor": "mobile device",
+   "weight": -2.044
+  },
+  {
+   "factor": "file transfer / backup software",
+   "weight": 1.589
+  },
+  {
+   "factor": "vendor: Google",
+   "weight": -1.537
+  },
+  {
+   "factor": "vendor: SonicWall",
+   "weight": 1.501
+  },
+  {
+   "factor": "vendor: Apple",
+   "weight": -1.24
+  },
+  {
+   "factor": "vendor: Atlassian",
+   "weight": 1.163
+  },
+  {
+   "factor": "VPN, firewall or gateway",
+   "weight": 1.078
+  },
+  {
+   "factor": "deserialization",
+   "weight": 1.003
+  },
+  {
+   "factor": "added 2024 or later",
+   "weight": -0.962
+  },
+  {
+   "factor": "vendor: Samsung",
+   "weight": -0.852
+  }
+ ],
+ "hhs_weights": [
+  {
+   "factor": "Hacking/IT Incident",
+   "weight": 0.793
+  },
+  {
+   "factor": "Other",
+   "weight": 0.705
+  },
+  {
+   "factor": "Network Server",
+   "weight": 0.668
+  },
+  {
+   "factor": "Other Portable Electronic Device",
+   "weight": -0.627
+  },
+  {
+   "factor": "Health Plan",
+   "weight": -0.588
+  },
+  {
+   "factor": "Paper/Films",
+   "weight": -0.54
+  },
+  {
+   "factor": "Loss",
+   "weight": -0.51
+  },
+  {
+   "factor": "Laptop",
+   "weight": 0.503
+  },
+  {
+   "factor": "Improper Disposal",
+   "weight": -0.373
+  },
+  {
+   "factor": "Email",
+   "weight": -0.364
+  }
+ ],
+ "incidents": {
+  "n": 353,
+  "total_in_source": 16040,
+  "source": "Guilherme Junior, E. (2026) GenAI & Agentic AI Security Incidents, v2.14.0, CC BY 4.0, https://doi.org/10.5281/zenodo.20248675",
+  "by_attack_vector": {
+   "other": 179,
+   "rce": 39,
+   "deepfake": 31,
+   "misinformation": 29,
+   "unsafe-advice": 16,
+   "data-exfiltration": 14,
+   "privacy-violation": 9,
+   "auth-bypass": 6,
+   "info-disclosure": 6,
+   "algorithmic-bias": 3
+  },
+  "by_severity": {
+   "Medium": 188,
+   "High": 104,
+   "Critical": 59,
+   "Low": 2
+  },
+  "by_category": {
+   "real-world": 321,
+   "vulnerability-disclosure": 28,
+   "research-demonstrated": 3,
+   "red-team": 1
+  },
+  "by_year": {
+   "2018": 1,
+   "2019": 5,
+   "2020": 38,
+   "2021": 28,
+   "2022": 10,
+   "2023": 30,
+   "2024": 33,
+   "2025": 56,
+   "2026": 141
+  },
+  "owasp_llm": {
+   "LLM10": 142,
+   "LLM07": 101,
+   "LLM03": 73,
+   "LLM08": 63,
+   "LLM04": 44,
+   "LLM02": 34,
+   "LLM05": 3,
+   "LLM01": 2,
+   "LLM09": 1
+  }
+ }
+}

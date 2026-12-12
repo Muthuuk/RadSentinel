@@ -1,0 +1,1201 @@
+case_id,month,site,scanner,sex,age_band,ai_score,truth,radiologist
+C00001,2026-01,Site A (teaching hospital),DR (digital),F,40-64,0.043,0,0
+C00002,2026-01,Site B (district hospital),DR (digital),M,18-39,0.012,0,0
+C00003,2026-01,Site A (teaching hospital),Portable DR,M,65+,0.056,0,0
+C00004,2026-01,Site A (teaching hospital),DR (digital),M,18-39,0.185,0,0
+C00005,2026-01,Site B (district hospital),DR (digital),M,65+,0.028,0,0
+C00006,2026-01,Site B (district hospital),DR (digital),M,40-64,0.013,0,0
+C00007,2026-01,Site A (teaching hospital),DR (digital),M,40-64,0.011,0,0
+C00008,2026-01,Site A (teaching hospital),DR (digital),M,40-64,0.964,1,1
+C00009,2026-01,Site B (district hospital),CR (older),F,18-39,0.861,1,1
+C00010,2026-01,Site B (district hospital),Portable DR,M,65+,0.009,0,0
+C00011,2026-01,Site B (district hospital),DR (digital),F,65+,0.006,0,0
+C00012,2026-01,Site A (teaching hospital),DR (digital),F,65+,0.004,0,0
+C00013,2026-01,Site B (district hospital),DR (digital),M,65+,0.001,0,0
+C00014,2026-01,Site B (district hospital),DR (digital),M,65+,0.090,0,0
+C00015,2026-01,Site B (district hospital),Portable DR,M,18-39,0.060,0,0
+C00016,2026-01,Site B (district hospital),DR (digital),F,18-39,0.073,0,0
+C00017,2026-01,Site A (teaching hospital),DR (digital),M,65+,0.843,1,1
+C00018,2026-01,Site C (rural health centre),CR (older),F,18-39,0.060,0,0
+C00019,2026-01,Site A (teaching hospital),DR (digital),F,40-64,0.067,0,0
+C00020,2026-01,Site C (rural health centre),Portable DR,F,65+,0.182,0,0
+C00021,2026-01,Site B (district hospital),Portable DR,M,18-39,0.148,0,0
+C00022,2026-01,Site A (teaching hospital),DR (digital),F,40-64,0.049,0,0
+C00023,2026-01,Site B (district hospital),DR (digital),M,40-64,0.215,0,0
+C00024,2026-01,Site A (teaching hospital),DR (digital),M,18-39,0.053,0,0
+C00025,2026-01,Site A (teaching hospital),DR (digital),F,65+,0.015,0,0
+C00026,2026-01,Site B (district hospital),CR (older),F,65+,0.967,1,1
+C00027,2026-01,Site A (teaching hospital),DR (digital),M,18-39,0.001,0,0
+C00028,2026-01,Site A (teaching hospital),DR (digital),F,18-39,0.066,0,0
+C00029,2026-01,Site C (rural health centre),CR (older),M,18-39,0.035,0,0
+C00030,2026-01,Site B (district hospital),CR (older),F,18-39,0.004,0,0
+C00031,2026-01,Site A (teaching hospital),DR (digital),M,65+,0.015,0,0
+C00032,2026-01,Site A (teaching hospital),DR (digital),F,40-64,0.005,0,0
+C00033,2026-01,Site B (district hospital),Portable DR,M,40-64,0.033,0,0
+C00034,2026-01,Site B (district hospital),DR (digital),M,40-64,0.076,0,0
+C00035,2026-01,Site A (teaching hospital),Portable DR,M,18-39,0.841,1,1
+C00036,2026-01,Site B (district hospital),DR (digital),M,65+,0.014,0,0
+C00037,2026-01,Site A (teaching hospital),DR (digital),F,40-64,0.071,0,0
+C00038,2026-01,Site A (teaching hospital),DR (digital),M,18-39,0.003,0,0
+C00039,2026-01,Site C (rural health centre),Portable DR,M,40-64,0.070,0,0
+C00040,2026-01,Site A (teaching hospital),DR (digital),M,18-39,0.029,0,0
+C00041,2026-01,Site B (district hospital),DR (digital),M,18-39,0.063,0,0
+C00042,2026-01,Site B (district hospital),DR (digital),M,65+,0.003,0,0
+C00043,2026-01,Site B (district hospital),Portable DR,M,40-64,0.186,0,0
+C00044,2026-01,Site B (district hospital),CR (older),M,65+,0.019,0,0
+C00045,2026-01,Site C (rural health centre),CR (older),M,65+,0.001,0,0
+C00046,2026-01,Site C (rural health centre),CR (older),F,40-64,0.020,0,0
+C00047,2026-01,Site C (rural health centre),CR (older),M,65+,0.090,0,0
+C00048,2026-01,Site A (teaching hospital),DR (digital),M,18-39,0.011,0,0
+C00049,2026-01,Site A (teaching hospital),DR (digital),F,40-64,0.001,0,0
+C00050,2026-01,Site B (district hospital),Portable DR,F,65+,0.015,0,0
+C00051,2026-01,Site A (teaching hospital),DR (digital),M,18-39,0.340,0,0
+C00052,2026-01,Site A (teaching hospital),DR (digital),F,40-64,0.014,0,0
+C00053,2026-01,Site B (district hospital),Portable DR,M,40-64,0.323,0,0
+C00054,2026-01,Site B (district hospital),DR (digital),M,18-39,0.026,0,0
+C00055,2026-01,Site A (teaching hospital),DR (digital),F,18-39,0.939,1,1
+C00056,2026-01,Site B (district hospital),DR (digital),F,65+,0.003,0,0
+C00057,2026-01,Site A (teaching hospital),DR (digital),F,40-64,0.042,0,0
+C00058,2026-01,Site A (teaching hospital),Portable DR,M,65+,0.012,0,0
+C00059,2026-01,Site A (teaching hospital),Portable DR,M,40-64,0.068,0,0
+C00060,2026-01,Site B (district hospital),DR (digital),F,40-64,0.013,0,0
+C00061,2026-01,Site A (teaching hospital),DR (digital),F,18-39,0.658,1,0
+C00062,2026-01,Site B (district hospital),DR (digital),M,18-39,0.001,0,0
+C00063,2026-01,Site B (district hospital),DR (digital),F,65+,0.003,0,0
+C00064,2026-01,Site A (teaching hospital),DR (digital),F,65+,0.209,0,0
+C00065,2026-01,Site A (teaching hospital),Portable DR,F,40-64,0.018,0,0
+C00066,2026-01,Site A (teaching hospital),Portable DR,M,65+,0.020,0,0
+C00067,2026-01,Site B (district hospital),DR (digital),F,18-39,0.040,0,0
+C00068,2026-01,Site B (district hospital),CR (older),F,18-39,0.178,0,0
+C00069,2026-01,Site B (district hospital),DR (digital),M,40-64,0.011,0,0
+C00070,2026-01,Site B (district hospital),DR (digital),M,40-64,0.073,0,0
+C00071,2026-01,Site B (district hospital),CR (older),F,18-39,0.003,0,0
+C00072,2026-01,Site A (teaching hospital),DR (digital),M,65+,0.002,0,0
+C00073,2026-01,Site A (teaching hospital),DR (digital),F,18-39,0.022,0,0
+C00074,2026-01,Site A (teaching hospital),Portable DR,F,40-64,0.502,0,0
+C00075,2026-01,Site B (district hospital),Portable DR,M,65+,0.005,0,0
+C00076,2026-01,Site A (teaching hospital),DR (digital),F,65+,0.006,0,0
+C00077,2026-01,Site A (teaching hospital),DR (digital),F,18-39,0.042,0,0
+C00078,2026-01,Site A (teaching hospital),DR (digital),F,40-64,0.995,1,1
+C00079,2026-01,Site A (teaching hospital),DR (digital),F,18-39,0.020,0,0
+C00080,2026-01,Site A (teaching hospital),DR (digital),M,18-39,0.005,0,0
+C00081,2026-01,Site A (teaching hospital),DR (digital),M,40-64,0.026,0,0
+C00082,2026-01,Site A (teaching hospital),DR (digital),M,18-39,0.006,0,0
+C00083,2026-01,Site A (teaching hospital),Portable DR,M,18-39,0.117,0,0
+C00084,2026-01,Site A (teaching hospital),Portable DR,F,40-64,0.115,0,0
+C00085,2026-01,Site A (teaching hospital),DR (digital),M,18-39,0.260,0,0
+C00086,2026-01,Site C (rural health centre),CR (older),M,18-39,0.012,0,0
+C00087,2026-01,Site B (district hospital),CR (older),F,18-39,0.043,0,0
+C00088,2026-01,Site C (rural health centre),CR (older),F,18-39,0.144,0,0
+C00089,2026-01,Site B (district hospital),Portable DR,F,65+,0.425,1,1
+C00090,2026-01,Site A (teaching hospital),DR (digital),F,40-64,0.015,0,0
+C00091,2026-01,Site B (district hospital),DR (digital),M,65+,0.035,0,0
+C00092,2026-01,Site A (teaching hospital),Portable DR,F,40-64,0.110,0,0
+C00093,2026-01,Site C (rural health centre),CR (older),F,40-64,0.027,0,0
+C00094,2026-01,Site B (district hospital),DR (digital),M,18-39,0.999,1,1
+C00095,2026-01,Site C (rural health centre),Portable DR,F,40-64,0.324,1,1
+C00096,2026-01,Site B (district hospital),CR (older),M,18-39,0.249,0,0
+C00097,2026-01,Site C (rural health centre),CR (older),F,18-39,0.833,1,1
+C00098,2026-01,Site A (teaching hospital),DR (digital),F,40-64,0.032,0,0
+C00099,2026-01,Site B (district hospital),DR (digital),M,65+,0.022,0,0
+C00100,2026-01,Site B (district hospital),DR (digital),M,40-64,0.914,1,1
+C00101,2026-02,Site A (teaching hospital),DR (digital),F,18-39,0.009,0,0
+C00102,2026-02,Site A (teaching hospital),DR (digital),F,18-39,0.006,0,0
+C00103,2026-02,Site A (teaching hospital),DR (digital),M,40-64,0.023,0,0
+C00104,2026-02,Site A (teaching hospital),Portable DR,M,40-64,0.036,0,0
+C00105,2026-02,Site B (district hospital),DR (digital),M,65+,0.051,0,0
+C00106,2026-02,Site C (rural health centre),CR (older),F,40-64,0.714,1,1
+C00107,2026-02,Site A (teaching hospital),Portable DR,M,65+,0.082,0,0
+C00108,2026-02,Site A (teaching hospital),DR (digital),F,40-64,0.943,1,1
+C00109,2026-02,Site A (teaching hospital),Portable DR,F,40-64,0.034,0,0
+C00110,2026-02,Site A (teaching hospital),DR (digital),M,40-64,0.019,0,0
+C00111,2026-02,Site B (district hospital),DR (digital),M,40-64,0.008,0,0
+C00112,2026-02,Site B (district hospital),DR (digital),M,40-64,0.032,0,0
+C00113,2026-02,Site A (teaching hospital),DR (digital),M,18-39,0.312,0,0
+C00114,2026-02,Site A (teaching hospital),DR (digital),F,18-39,0.900,1,1
+C00115,2026-02,Site B (district hospital),DR (digital),M,65+,0.041,0,0
+C00116,2026-02,Site A (teaching hospital),Portable DR,M,65+,0.093,0,0
+C00117,2026-02,Site C (rural health centre),CR (older),M,65+,0.017,0,0
+C00118,2026-02,Site A (teaching hospital),DR (digital),F,65+,0.967,1,1
+C00119,2026-02,Site C (rural health centre),CR (older),M,18-39,0.979,1,1
+C00120,2026-02,Site B (district hospital),Portable DR,M,65+,0.832,1,1
+C00121,2026-02,Site A (teaching hospital),DR (digital),F,40-64,0.046,0,0
+C00122,2026-02,Site B (district hospital),DR (digital),F,40-64,0.083,0,0
+C00123,2026-02,Site B (district hospital),Portable DR,M,18-39,0.168,0,0
+C00124,2026-02,Site A (teaching hospital),DR (digital),M,18-39,0.002,0,0
+C00125,2026-02,Site B (district hospital),Portable DR,F,65+,0.002,0,0
+C00126,2026-02,Site B (district hospital),CR (older),M,40-64,0.011,0,0
+C00127,2026-02,Site B (district hospital),Portable DR,M,40-64,0.001,0,0
+C00128,2026-02,Site C (rural health centre),CR (older),M,65+,0.005,0,0
+C00129,2026-02,Site C (rural health centre),CR (older),M,18-39,0.988,1,1
+C00130,2026-02,Site A (teaching hospital),Portable DR,F,18-39,0.043,0,0
+C00131,2026-02,Site C (rural health centre),Portable DR,F,65+,0.003,0,0
+C00132,2026-02,Site B (district hospital),Portable DR,M,40-64,0.063,0,0
+C00133,2026-02,Site A (teaching hospital),DR (digital),F,18-39,0.970,1,1
+C00134,2026-02,Site B (district hospital),Portable DR,M,40-64,0.047,0,0
+C00135,2026-02,Site A (teaching hospital),Portable DR,M,40-64,0.126,0,0
+C00136,2026-02,Site A (teaching hospital),DR (digital),F,18-39,0.211,0,0
+C00137,2026-02,Site A (teaching hospital),DR (digital),F,40-64,0.222,0,0
+C00138,2026-02,Site C (rural health centre),CR (older),F,18-39,0.021,0,1
+C00139,2026-02,Site A (teaching hospital),DR (digital),M,65+,0.043,0,0
+C00140,2026-02,Site A (teaching hospital),Portable DR,F,65+,0.096,0,0
+C00141,2026-02,Site C (rural health centre),CR (older),M,40-64,0.001,0,0
+C00142,2026-02,Site A (teaching hospital),DR (digital),M,18-39,0.067,0,0
+C00143,2026-02,Site C (rural health centre),CR (older),F,65+,0.041,0,0
+C00144,2026-02,Site A (teaching hospital),DR (digital),F,40-64,0.018,0,0
+C00145,2026-02,Site C (rural health centre),CR (older),M,65+,0.046,0,0
+C00146,2026-02,Site A (teaching hospital),Portable DR,F,65+,0.302,1,1
+C00147,2026-02,Site B (district hospital),DR (digital),M,65+,0.043,0,0
+C00148,2026-02,Site B (district hospital),Portable DR,F,40-64,0.081,0,0
+C00149,2026-02,Site B (district hospital),CR (older),M,65+,0.002,0,1
+C00150,2026-02,Site A (teaching hospital),DR (digital),F,65+,0.006,0,0
+C00151,2026-02,Site A (teaching hospital),DR (digital),M,18-39,0.042,0,0
+C00152,2026-02,Site A (teaching hospital),DR (digital),F,65+,0.004,0,0
+C00153,2026-02,Site B (district hospital),DR (digital),F,18-39,0.015,0,0
+C00154,2026-02,Site B (district hospital),CR (older),M,18-39,0.008,0,0
+C00155,2026-02,Site B (district hospital),CR (older),M,40-64,0.008,0,0
+C00156,2026-02,Site A (teaching hospital),DR (digital),M,18-39,0.030,0,0
+C00157,2026-02,Site A (teaching hospital),DR (digital),F,18-39,0.986,1,1
+C00158,2026-02,Site C (rural health centre),CR (older),F,40-64,0.045,0,0
+C00159,2026-02,Site B (district hospital),CR (older),M,18-39,0.994,1,1
+C00160,2026-02,Site A (teaching hospital),Portable DR,M,40-64,0.358,0,0
+C00161,2026-02,Site C (rural health centre),CR (older),F,40-64,0.095,0,0
+C00162,2026-02,Site C (rural health centre),CR (older),M,18-39,0.030,0,0
+C00163,2026-02,Site A (teaching hospital),Portable DR,F,40-64,0.007,0,0
+C00164,2026-02,Site B (district hospital),DR (digital),M,40-64,0.014,0,0
+C00165,2026-02,Site A (teaching hospital),DR (digital),M,40-64,0.043,0,0
+C00166,2026-02,Site C (rural health centre),CR (older),F,18-39,0.088,0,0
+C00167,2026-02,Site C (rural health centre),CR (older),F,65+,0.947,1,1
+C00168,2026-02,Site A (teaching hospital),Portable DR,M,65+,0.365,0,0
+C00169,2026-02,Site B (district hospital),DR (digital),F,65+,0.339,0,0
+C00170,2026-02,Site B (district hospital),CR (older),M,40-64,0.000,0,0
+C00171,2026-02,Site A (teaching hospital),Portable DR,M,18-39,0.006,0,0
+C00172,2026-02,Site C (rural health centre),CR (older),M,65+,0.006,0,0
+C00173,2026-02,Site A (teaching hospital),DR (digital),M,65+,0.008,0,0
+C00174,2026-02,Site B (district hospital),CR (older),M,40-64,0.004,0,0
+C00175,2026-02,Site C (rural health centre),CR (older),M,40-64,0.006,0,0
+C00176,2026-02,Site A (teaching hospital),Portable DR,M,65+,0.028,0,0
+C00177,2026-02,Site B (district hospital),CR (older),F,40-64,0.037,0,0
+C00178,2026-02,Site A (teaching hospital),Portable DR,M,65+,0.083,0,0
+C00179,2026-02,Site A (teaching hospital),DR (digital),M,18-39,0.003,0,0
+C00180,2026-02,Site A (teaching hospital),DR (digital),F,18-39,0.008,0,0
+C00181,2026-02,Site B (district hospital),DR (digital),M,40-64,0.002,0,0
+C00182,2026-02,Site C (rural health centre),CR (older),F,65+,0.032,0,0
+C00183,2026-02,Site A (teaching hospital),DR (digital),F,18-39,0.020,0,0
+C00184,2026-02,Site C (rural health centre),CR (older),M,40-64,0.026,0,0
+C00185,2026-02,Site A (teaching hospital),DR (digital),M,40-64,0.018,0,0
+C00186,2026-02,Site A (teaching hospital),DR (digital),M,40-64,0.012,0,0
+C00187,2026-02,Site B (district hospital),DR (digital),F,18-39,0.002,0,0
+C00188,2026-02,Site B (district hospital),Portable DR,F,40-64,0.044,0,0
+C00189,2026-02,Site B (district hospital),DR (digital),F,40-64,0.010,0,0
+C00190,2026-02,Site C (rural health centre),CR (older),F,40-64,0.008,0,0
+C00191,2026-02,Site A (teaching hospital),Portable DR,F,65+,0.659,1,1
+C00192,2026-02,Site B (district hospital),Portable DR,F,18-39,0.062,0,0
+C00193,2026-02,Site A (teaching hospital),DR (digital),F,40-64,0.017,0,0
+C00194,2026-02,Site A (teaching hospital),Portable DR,M,65+,0.087,0,0
+C00195,2026-02,Site A (teaching hospital),Portable DR,M,18-39,0.032,0,0
+C00196,2026-02,Site C (rural health centre),CR (older),M,18-39,0.031,0,0
+C00197,2026-02,Site C (rural health centre),CR (older),M,65+,0.976,1,1
+C00198,2026-02,Site B (district hospital),Portable DR,F,18-39,0.914,1,1
+C00199,2026-02,Site B (district hospital),DR (digital),M,40-64,0.035,0,0
+C00200,2026-02,Site A (teaching hospital),DR (digital),F,65+,0.003,0,0
+C00201,2026-03,Site A (teaching hospital),Portable DR,F,18-39,0.008,0,0
+C00202,2026-03,Site B (district hospital),DR (digital),F,65+,0.008,0,0
+C00203,2026-03,Site C (rural health centre),CR (older),M,65+,0.037,0,0
+C00204,2026-03,Site A (teaching hospital),DR (digital),F,18-39,0.040,0,0
+C00205,2026-03,Site A (teaching hospital),DR (digital),M,18-39,0.049,0,0
+C00206,2026-03,Site A (teaching hospital),DR (digital),F,40-64,0.241,0,1
+C00207,2026-03,Site A (teaching hospital),DR (digital),F,18-39,0.002,0,0
+C00208,2026-03,Site A (teaching hospital),DR (digital),M,40-64,0.033,0,0
+C00209,2026-03,Site A (teaching hospital),DR (digital),F,40-64,0.047,0,0
+C00210,2026-03,Site A (teaching hospital),Portable DR,M,65+,0.036,0,0
+C00211,2026-03,Site A (teaching hospital),DR (digital),M,40-64,0.131,0,0
+C00212,2026-03,Site A (teaching hospital),DR (digital),M,40-64,0.003,0,0
+C00213,2026-03,Site A (teaching hospital),DR (digital),F,18-39,0.015,0,0
+C00214,2026-03,Site A (teaching hospital),Portable DR,M,65+,0.218,0,0
+C00215,2026-03,Site C (rural health centre),CR (older),M,18-39,0.991,1,1
+C00216,2026-03,Site A (teaching hospital),DR (digital),F,18-39,0.056,0,0
+C00217,2026-03,Site C (rural health centre),Portable DR,M,18-39,0.067,0,0
+C00218,2026-03,Site C (rural health centre),CR (older),M,18-39,0.115,0,0
+C00219,2026-03,Site B (district hospital),CR (older),F,65+,0.019,0,0
+C00220,2026-03,Site A (teaching hospital),DR (digital),M,65+,0.007,0,0
+C00221,2026-03,Site A (teaching hospital),DR (digital),M,65+,0.108,0,0
+C00222,2026-03,Site B (district hospital),CR (older),M,18-39,0.008,0,0
+C00223,2026-03,Site A (teaching hospital),Portable DR,F,18-39,0.361,1,1
+C00224,2026-03,Site B (district hospital),Portable DR,M,65+,0.295,0,0
+C00225,2026-03,Site B (district hospital),Portable DR,F,40-64,0.006,0,0
+C00226,2026-03,Site B (district hospital),DR (digital),M,18-39,0.000,0,0
+C00227,2026-03,Site A (teaching hospital),Portable DR,F,40-64,0.217,0,0
+C00228,2026-03,Site C (rural health centre),CR (older),F,65+,0.115,0,0
+C00229,2026-03,Site A (teaching hospital),Portable DR,M,40-64,0.006,0,0
+C00230,2026-03,Site C (rural health centre),Portable DR,F,18-39,0.018,0,0
+C00231,2026-03,Site A (teaching hospital),DR (digital),F,40-64,0.963,1,1
+C00232,2026-03,Site B (district hospital),DR (digital),M,40-64,0.780,1,1
+C00233,2026-03,Site C (rural health centre),CR (older),F,18-39,0.019,0,0
+C00234,2026-03,Site B (district hospital),Portable DR,M,65+,0.047,0,0
+C00235,2026-03,Site C (rural health centre),CR (older),M,65+,0.029,0,0
+C00236,2026-03,Site A (teaching hospital),DR (digital),F,65+,0.012,0,0
+C00237,2026-03,Site A (teaching hospital),DR (digital),M,65+,0.101,0,0
+C00238,2026-03,Site B (district hospital),DR (digital),M,18-39,0.110,0,0
+C00239,2026-03,Site A (teaching hospital),Portable DR,M,65+,0.025,0,0
+C00240,2026-03,Site B (district hospital),DR (digital),M,65+,0.003,0,0
+C00241,2026-03,Site A (teaching hospital),DR (digital),M,40-64,0.987,1,1
+C00242,2026-03,Site A (teaching hospital),DR (digital),F,40-64,0.168,0,0
+C00243,2026-03,Site A (teaching hospital),DR (digital),M,40-64,0.062,0,0
+C00244,2026-03,Site C (rural health centre),Portable DR,M,65+,0.019,0,0
+C00245,2026-03,Site B (district hospital),DR (digital),M,40-64,0.903,1,1
+C00246,2026-03,Site A (teaching hospital),DR (digital),M,40-64,0.014,0,0
+C00247,2026-03,Site C (rural health centre),CR (older),M,65+,0.057,0,0
+C00248,2026-03,Site A (teaching hospital),DR (digital),M,18-39,0.016,0,0
+C00249,2026-03,Site B (district hospital),CR (older),M,65+,0.173,0,0
+C00250,2026-03,Site B (district hospital),CR (older),M,40-64,0.104,0,0
+C00251,2026-03,Site B (district hospital),DR (digital),F,18-39,0.980,1,0
+C00252,2026-03,Site A (teaching hospital),DR (digital),M,40-64,0.007,0,0
+C00253,2026-03,Site B (district hospital),DR (digital),M,65+,0.095,0,0
+C00254,2026-03,Site A (teaching hospital),DR (digital),M,18-39,0.082,0,0
+C00255,2026-03,Site C (rural health centre),CR (older),F,65+,0.010,0,0
+C00256,2026-03,Site A (teaching hospital),Portable DR,F,40-64,0.036,0,0
+C00257,2026-03,Site C (rural health centre),CR (older),M,65+,0.012,0,0
+C00258,2026-03,Site A (teaching hospital),DR (digital),F,40-64,0.777,1,1
+C00259,2026-03,Site A (teaching hospital),DR (digital),F,40-64,0.043,0,0
+C00260,2026-03,Site A (teaching hospital),Portable DR,F,18-39,0.020,0,0
+C00261,2026-03,Site C (rural health centre),CR (older),F,40-64,0.005,0,0
+C00262,2026-03,Site C (rural health centre),CR (older),M,65+,0.038,0,0
+C00263,2026-03,Site C (rural health centre),CR (older),M,18-39,0.012,0,1
+C00264,2026-03,Site C (rural health centre),CR (older),F,40-64,0.953,1,1
+C00265,2026-03,Site B (district hospital),DR (digital),M,65+,0.044,0,0
+C00266,2026-03,Site A (teaching hospital),DR (digital),M,18-39,0.055,0,0
+C00267,2026-03,Site A (teaching hospital),DR (digital),M,40-64,0.981,1,1
+C00268,2026-03,Site A (teaching hospital),DR (digital),M,65+,0.031,0,0
+C00269,2026-03,Site B (district hospital),Portable DR,M,18-39,0.132,0,0
+C00270,2026-03,Site A (teaching hospital),DR (digital),F,65+,0.005,0,0
+C00271,2026-03,Site A (teaching hospital),DR (digital),M,18-39,0.229,0,0
+C00272,2026-03,Site A (teaching hospital),DR (digital),F,40-64,0.030,0,0
+C00273,2026-03,Site C (rural health centre),CR (older),F,18-39,0.101,0,0
+C00274,2026-03,Site A (teaching hospital),DR (digital),M,40-64,0.018,0,0
+C00275,2026-03,Site A (teaching hospital),DR (digital),F,18-39,0.003,0,0
+C00276,2026-03,Site B (district hospital),CR (older),M,40-64,0.078,0,0
+C00277,2026-03,Site C (rural health centre),CR (older),F,40-64,0.051,0,0
+C00278,2026-03,Site C (rural health centre),Portable DR,F,40-64,0.179,0,0
+C00279,2026-03,Site A (teaching hospital),DR (digital),M,40-64,0.019,0,0
+C00280,2026-03,Site A (teaching hospital),DR (digital),M,18-39,0.057,0,0
+C00281,2026-03,Site A (teaching hospital),DR (digital),M,65+,0.019,0,0
+C00282,2026-03,Site A (teaching hospital),DR (digital),F,18-39,0.051,0,0
+C00283,2026-03,Site B (district hospital),CR (older),F,40-64,0.092,0,0
+C00284,2026-03,Site B (district hospital),DR (digital),M,40-64,0.005,0,0
+C00285,2026-03,Site A (teaching hospital),DR (digital),F,40-64,0.022,0,0
+C00286,2026-03,Site A (teaching hospital),DR (digital),F,18-39,0.876,1,1
+C00287,2026-03,Site C (rural health centre),CR (older),M,65+,0.008,0,0
+C00288,2026-03,Site A (teaching hospital),DR (digital),F,65+,0.096,0,0
+C00289,2026-03,Site A (teaching hospital),Portable DR,M,18-39,0.001,0,0
+C00290,2026-03,Site B (district hospital),CR (older),M,18-39,0.983,1,1
+C00291,2026-03,Site C (rural health centre),CR (older),M,18-39,0.022,0,0
+C00292,2026-03,Site C (rural health centre),CR (older),M,65+,0.026,0,0
+C00293,2026-03,Site C (rural health centre),Portable DR,F,40-64,0.216,0,0
+C00294,2026-03,Site A (teaching hospital),Portable DR,F,40-64,0.068,1,0
+C00295,2026-03,Site A (teaching hospital),DR (digital),M,65+,0.033,0,0
+C00296,2026-03,Site C (rural health centre),CR (older),F,40-64,0.997,1,1
+C00297,2026-03,Site B (district hospital),DR (digital),F,40-64,0.011,0,0
+C00298,2026-03,Site A (teaching hospital),DR (digital),F,40-64,0.034,0,0
+C00299,2026-03,Site B (district hospital),DR (digital),M,18-39,0.012,0,0
+C00300,2026-03,Site A (teaching hospital),DR (digital),F,40-64,0.007,0,0
+C00301,2026-04,Site B (district hospital),DR (digital),F,40-64,0.013,0,0
+C00302,2026-04,Site A (teaching hospital),DR (digital),F,65+,0.111,0,0
+C00303,2026-04,Site A (teaching hospital),DR (digital),M,18-39,0.958,1,1
+C00304,2026-04,Site A (teaching hospital),DR (digital),M,40-64,0.017,0,0
+C00305,2026-04,Site A (teaching hospital),DR (digital),M,40-64,0.052,0,0
+C00306,2026-04,Site A (teaching hospital),DR (digital),F,65+,0.990,1,1
+C00307,2026-04,Site A (teaching hospital),DR (digital),M,18-39,0.110,0,0
+C00308,2026-04,Site B (district hospital),DR (digital),M,40-64,0.962,1,1
+C00309,2026-04,Site A (teaching hospital),DR (digital),F,65+,0.086,0,0
+C00310,2026-04,Site A (teaching hospital),DR (digital),M,40-64,0.114,0,0
+C00311,2026-04,Site C (rural health centre),Portable DR,F,18-39,0.001,0,0
+C00312,2026-04,Site C (rural health centre),CR (older),M,40-64,0.953,1,1
+C00313,2026-04,Site A (teaching hospital),DR (digital),F,40-64,0.112,0,0
+C00314,2026-04,Site C (rural health centre),CR (older),M,18-39,0.061,0,0
+C00315,2026-04,Site A (teaching hospital),Portable DR,F,65+,0.065,0,0
+C00316,2026-04,Site C (rural health centre),CR (older),M,18-39,0.024,0,0
+C00317,2026-04,Site A (teaching hospital),DR (digital),M,65+,0.138,0,0
+C00318,2026-04,Site A (teaching hospital),DR (digital),F,65+,0.103,0,1
+C00319,2026-04,Site B (district hospital),CR (older),M,65+,0.024,0,0
+C00320,2026-04,Site B (district hospital),Portable DR,M,18-39,0.266,0,0
+C00321,2026-04,Site C (rural health centre),CR (older),F,18-39,0.029,0,0
+C00322,2026-04,Site C (rural health centre),CR (older),M,18-39,0.017,0,0
+C00323,2026-04,Site B (district hospital),DR (digital),M,40-64,0.036,0,1
+C00324,2026-04,Site B (district hospital),DR (digital),F,40-64,0.040,0,0
+C00325,2026-04,Site B (district hospital),CR (older),F,65+,0.067,0,0
+C00326,2026-04,Site B (district hospital),Portable DR,F,18-39,0.455,1,1
+C00327,2026-04,Site B (district hospital),Portable DR,F,40-64,0.020,0,0
+C00328,2026-04,Site B (district hospital),DR (digital),M,40-64,0.014,0,0
+C00329,2026-04,Site A (teaching hospital),Portable DR,M,65+,0.091,0,0
+C00330,2026-04,Site B (district hospital),DR (digital),F,65+,0.975,1,1
+C00331,2026-04,Site B (district hospital),DR (digital),F,18-39,0.072,0,0
+C00332,2026-04,Site C (rural health centre),CR (older),M,65+,0.002,0,0
+C00333,2026-04,Site B (district hospital),CR (older),M,40-64,0.156,0,0
+C00334,2026-04,Site A (teaching hospital),Portable DR,M,65+,0.049,0,0
+C00335,2026-04,Site C (rural health centre),CR (older),M,18-39,0.007,0,0
+C00336,2026-04,Site A (teaching hospital),DR (digital),F,18-39,0.005,0,0
+C00337,2026-04,Site C (rural health centre),CR (older),F,18-39,0.067,0,0
+C00338,2026-04,Site B (district hospital),Portable DR,F,40-64,0.016,0,0
+C00339,2026-04,Site C (rural health centre),CR (older),F,18-39,0.011,0,0
+C00340,2026-04,Site A (teaching hospital),DR (digital),F,40-64,0.061,0,0
+C00341,2026-04,Site A (teaching hospital),Portable DR,M,18-39,0.041,0,1
+C00342,2026-04,Site A (teaching hospital),DR (digital),M,40-64,0.027,0,0
+C00343,2026-04,Site A (teaching hospital),Portable DR,M,18-39,0.181,0,0
+C00344,2026-04,Site B (district hospital),CR (older),F,65+,0.989,1,1
+C00345,2026-04,Site B (district hospital),DR (digital),M,40-64,0.184,0,0
+C00346,2026-04,Site A (teaching hospital),Portable DR,M,65+,0.034,0,0
+C00347,2026-04,Site A (teaching hospital),DR (digital),F,65+,0.001,0,0
+C00348,2026-04,Site C (rural health centre),CR (older),F,18-39,0.007,0,0
+C00349,2026-04,Site A (teaching hospital),Portable DR,F,40-64,0.054,0,0
+C00350,2026-04,Site C (rural health centre),CR (older),M,18-39,0.316,0,1
+C00351,2026-04,Site B (district hospital),Portable DR,F,40-64,0.253,0,0
+C00352,2026-04,Site A (teaching hospital),Portable DR,M,40-64,0.950,1,1
+C00353,2026-04,Site B (district hospital),DR (digital),M,18-39,0.940,1,0
+C00354,2026-04,Site A (teaching hospital),DR (digital),M,40-64,0.001,0,0
+C00355,2026-04,Site A (teaching hospital),Portable DR,F,40-64,0.044,0,0
+C00356,2026-04,Site C (rural health centre),Portable DR,M,18-39,0.862,1,1
+C00357,2026-04,Site B (district hospital),DR (digital),M,18-39,0.958,1,1
+C00358,2026-04,Site A (teaching hospital),Portable DR,F,18-39,0.069,0,0
+C00359,2026-04,Site A (teaching hospital),DR (digital),M,40-64,0.124,0,0
+C00360,2026-04,Site C (rural health centre),Portable DR,M,18-39,0.008,0,0
+C00361,2026-04,Site A (teaching hospital),DR (digital),F,40-64,0.002,0,0
+C00362,2026-04,Site B (district hospital),DR (digital),M,18-39,0.110,0,0
+C00363,2026-04,Site B (district hospital),CR (older),F,40-64,0.988,1,1
+C00364,2026-04,Site C (rural health centre),Portable DR,F,65+,0.061,0,0
+C00365,2026-04,Site A (teaching hospital),DR (digital),M,65+,0.013,0,0
+C00366,2026-04,Site B (district hospital),Portable DR,F,18-39,0.446,0,0
+C00367,2026-04,Site B (district hospital),Portable DR,F,65+,0.045,0,0
+C00368,2026-04,Site C (rural health centre),CR (older),M,18-39,0.057,0,0
+C00369,2026-04,Site B (district hospital),CR (older),M,40-64,0.002,0,1
+C00370,2026-04,Site A (teaching hospital),Portable DR,F,18-39,0.118,0,0
+C00371,2026-04,Site A (teaching hospital),Portable DR,M,65+,0.022,0,0
+C00372,2026-04,Site A (teaching hospital),DR (digital),F,65+,0.840,1,1
+C00373,2026-04,Site A (teaching hospital),DR (digital),M,65+,0.072,0,0
+C00374,2026-04,Site A (teaching hospital),DR (digital),F,65+,0.139,0,0
+C00375,2026-04,Site C (rural health centre),CR (older),F,65+,0.016,0,0
+C00376,2026-04,Site A (teaching hospital),Portable DR,M,65+,0.032,0,0
+C00377,2026-04,Site B (district hospital),DR (digital),M,40-64,0.023,0,0
+C00378,2026-04,Site C (rural health centre),CR (older),F,65+,0.011,0,0
+C00379,2026-04,Site B (district hospital),DR (digital),M,18-39,0.003,0,0
+C00380,2026-04,Site B (district hospital),CR (older),F,40-64,0.212,0,0
+C00381,2026-04,Site B (district hospital),DR (digital),F,65+,0.005,0,0
+C00382,2026-04,Site C (rural health centre),CR (older),F,65+,0.175,0,0
+C00383,2026-04,Site A (teaching hospital),DR (digital),M,65+,0.013,0,0
+C00384,2026-04,Site A (teaching hospital),DR (digital),M,18-39,0.978,1,1
+C00385,2026-04,Site B (district hospital),Portable DR,F,40-64,0.003,0,0
+C00386,2026-04,Site C (rural health centre),CR (older),M,40-64,0.045,0,0
+C00387,2026-04,Site A (teaching hospital),Portable DR,M,18-39,0.065,0,0
+C00388,2026-04,Site C (rural health centre),CR (older),F,18-39,0.003,0,0
+C00389,2026-04,Site C (rural health centre),CR (older),F,18-39,0.003,0,0
+C00390,2026-04,Site A (teaching hospital),DR (digital),F,40-64,0.200,0,0
+C00391,2026-04,Site B (district hospital),DR (digital),M,40-64,0.088,0,0
+C00392,2026-04,Site A (teaching hospital),DR (digital),M,18-39,0.012,0,0
+C00393,2026-04,Site B (district hospital),Portable DR,M,18-39,0.002,0,0
+C00394,2026-04,Site B (district hospital),CR (older),F,65+,0.038,0,0
+C00395,2026-04,Site B (district hospital),DR (digital),M,40-64,0.063,0,0
+C00396,2026-04,Site C (rural health centre),Portable DR,F,40-64,0.034,0,0
+C00397,2026-04,Site B (district hospital),DR (digital),M,65+,0.013,0,0
+C00398,2026-04,Site C (rural health centre),CR (older),M,40-64,0.009,0,0
+C00399,2026-04,Site C (rural health centre),Portable DR,F,65+,0.457,0,0
+C00400,2026-04,Site A (teaching hospital),Portable DR,F,65+,0.048,0,0
+C00401,2026-05,Site A (teaching hospital),DR (digital),M,65+,0.015,0,0
+C00402,2026-05,Site B (district hospital),CR (older),M,40-64,0.010,0,0
+C00403,2026-05,Site A (teaching hospital),DR (digital),F,18-39,0.981,1,1
+C00404,2026-05,Site B (district hospital),CR (older),M,40-64,0.054,0,0
+C00405,2026-05,Site C (rural health centre),CR (older),M,65+,0.023,0,0
+C00406,2026-05,Site A (teaching hospital),Portable DR,F,65+,0.335,0,0
+C00407,2026-05,Site B (district hospital),CR (older),F,40-64,0.015,0,0
+C00408,2026-05,Site C (rural health centre),CR (older),M,40-64,0.001,0,0
+C00409,2026-05,Site A (teaching hospital),DR (digital),M,18-39,0.019,0,0
+C00410,2026-05,Site A (teaching hospital),Portable DR,F,65+,0.167,0,0
+C00411,2026-05,Site A (teaching hospital),DR (digital),M,65+,0.035,0,0
+C00412,2026-05,Site B (district hospital),Portable DR,M,18-39,0.090,0,0
+C00413,2026-05,Site B (district hospital),DR (digital),M,40-64,0.152,0,0
+C00414,2026-05,Site B (district hospital),CR (older),F,65+,0.014,0,0
+C00415,2026-05,Site B (district hospital),CR (older),M,40-64,0.112,0,0
+C00416,2026-05,Site B (district hospital),DR (digital),F,40-64,0.975,1,1
+C00417,2026-05,Site A (teaching hospital),Portable DR,F,40-64,0.047,0,0
+C00418,2026-05,Site B (district hospital),DR (digital),M,40-64,0.016,0,0
+C00419,2026-05,Site B (district hospital),DR (digital),M,65+,0.022,0,0
+C00420,2026-05,Site C (rural health centre),CR (older),M,18-39,0.002,0,0
+C00421,2026-05,Site C (rural health centre),CR (older),M,40-64,0.005,0,0
+C00422,2026-05,Site C (rural health centre),CR (older),M,18-39,0.011,0,0
+C00423,2026-05,Site A (teaching hospital),DR (digital),F,18-39,0.021,0,0
+C00424,2026-05,Site B (district hospital),CR (older),M,65+,0.096,0,0
+C00425,2026-05,Site A (teaching hospital),Portable DR,F,40-64,0.075,0,0
+C00426,2026-05,Site A (teaching hospital),DR (digital),F,65+,0.684,1,1
+C00427,2026-05,Site A (teaching hospital),DR (digital),M,18-39,0.288,0,0
+C00428,2026-05,Site B (district hospital),DR (digital),M,40-64,0.012,0,0
+C00429,2026-05,Site C (rural health centre),CR (older),F,18-39,0.026,0,0
+C00430,2026-05,Site C (rural health centre),CR (older),M,18-39,0.923,1,1
+C00431,2026-05,Site A (teaching hospital),DR (digital),F,40-64,0.017,0,0
+C00432,2026-05,Site B (district hospital),DR (digital),M,18-39,0.004,0,0
+C00433,2026-05,Site A (teaching hospital),DR (digital),F,40-64,0.020,0,0
+C00434,2026-05,Site B (district hospital),CR (older),M,18-39,0.169,0,1
+C00435,2026-05,Site B (district hospital),DR (digital),F,65+,0.030,0,0
+C00436,2026-05,Site B (district hospital),DR (digital),F,40-64,0.988,1,1
+C00437,2026-05,Site C (rural health centre),Portable DR,M,65+,0.208,0,0
+C00438,2026-05,Site C (rural health centre),Portable DR,M,18-39,0.340,0,0
+C00439,2026-05,Site A (teaching hospital),DR (digital),M,40-64,0.122,0,0
+C00440,2026-05,Site C (rural health centre),Portable DR,F,18-39,0.078,0,0
+C00441,2026-05,Site B (district hospital),DR (digital),F,40-64,0.028,0,0
+C00442,2026-05,Site B (district hospital),CR (older),M,40-64,0.070,0,0
+C00443,2026-05,Site A (teaching hospital),DR (digital),F,18-39,0.010,0,0
+C00444,2026-05,Site C (rural health centre),Portable DR,M,65+,0.075,0,0
+C00445,2026-05,Site B (district hospital),DR (digital),F,40-64,0.045,0,0
+C00446,2026-05,Site B (district hospital),DR (digital),F,18-39,0.204,0,0
+C00447,2026-05,Site A (teaching hospital),DR (digital),F,40-64,0.027,0,0
+C00448,2026-05,Site B (district hospital),CR (older),F,65+,0.007,0,0
+C00449,2026-05,Site B (district hospital),DR (digital),M,65+,0.155,0,0
+C00450,2026-05,Site A (teaching hospital),Portable DR,M,65+,0.263,0,0
+C00451,2026-05,Site A (teaching hospital),DR (digital),F,18-39,0.025,0,0
+C00452,2026-05,Site B (district hospital),DR (digital),M,18-39,0.012,0,0
+C00453,2026-05,Site B (district hospital),DR (digital),F,18-39,0.137,0,0
+C00454,2026-05,Site B (district hospital),DR (digital),F,18-39,0.073,0,0
+C00455,2026-05,Site B (district hospital),Portable DR,F,65+,0.074,0,0
+C00456,2026-05,Site B (district hospital),DR (digital),M,65+,0.091,0,0
+C00457,2026-05,Site A (teaching hospital),DR (digital),F,65+,0.001,0,0
+C00458,2026-05,Site A (teaching hospital),DR (digital),M,65+,0.014,0,0
+C00459,2026-05,Site C (rural health centre),CR (older),F,65+,0.035,0,0
+C00460,2026-05,Site B (district hospital),Portable DR,F,18-39,0.024,0,0
+C00461,2026-05,Site B (district hospital),DR (digital),F,18-39,0.124,0,0
+C00462,2026-05,Site B (district hospital),CR (older),M,40-64,0.999,1,1
+C00463,2026-05,Site A (teaching hospital),DR (digital),M,40-64,0.009,0,0
+C00464,2026-05,Site A (teaching hospital),DR (digital),F,18-39,0.041,0,0
+C00465,2026-05,Site A (teaching hospital),DR (digital),F,40-64,0.007,0,0
+C00466,2026-05,Site B (district hospital),CR (older),M,18-39,0.007,0,0
+C00467,2026-05,Site C (rural health centre),Portable DR,M,65+,0.007,0,0
+C00468,2026-05,Site B (district hospital),CR (older),M,18-39,0.073,0,0
+C00469,2026-05,Site A (teaching hospital),Portable DR,M,40-64,0.028,0,0
+C00470,2026-05,Site C (rural health centre),CR (older),F,40-64,0.028,0,0
+C00471,2026-05,Site A (teaching hospital),DR (digital),F,65+,0.017,0,0
+C00472,2026-05,Site A (teaching hospital),Portable DR,F,65+,0.094,0,0
+C00473,2026-05,Site A (teaching hospital),DR (digital),M,65+,0.762,1,1
+C00474,2026-05,Site B (district hospital),DR (digital),M,40-64,0.021,0,0
+C00475,2026-05,Site A (teaching hospital),Portable DR,M,18-39,0.319,1,1
+C00476,2026-05,Site C (rural health centre),CR (older),M,65+,0.130,0,0
+C00477,2026-05,Site B (district hospital),Portable DR,M,40-64,0.014,0,0
+C00478,2026-05,Site C (rural health centre),CR (older),F,18-39,0.006,0,0
+C00479,2026-05,Site B (district hospital),DR (digital),F,40-64,0.119,0,0
+C00480,2026-05,Site B (district hospital),DR (digital),F,18-39,0.001,0,0
+C00481,2026-05,Site C (rural health centre),Portable DR,M,40-64,0.391,0,0
+C00482,2026-05,Site C (rural health centre),CR (older),M,18-39,0.028,0,0
+C00483,2026-05,Site A (teaching hospital),DR (digital),F,40-64,0.021,0,0
+C00484,2026-05,Site C (rural health centre),Portable DR,M,18-39,0.029,0,0
+C00485,2026-05,Site C (rural health centre),Portable DR,M,40-64,0.006,0,0
+C00486,2026-05,Site B (district hospital),Portable DR,F,65+,0.013,0,0
+C00487,2026-05,Site A (teaching hospital),Portable DR,M,65+,0.039,0,0
+C00488,2026-05,Site A (teaching hospital),Portable DR,F,18-39,0.003,0,0
+C00489,2026-05,Site A (teaching hospital),DR (digital),M,18-39,0.011,0,0
+C00490,2026-05,Site B (district hospital),CR (older),M,65+,0.006,0,0
+C00491,2026-05,Site A (teaching hospital),DR (digital),M,40-64,0.001,0,0
+C00492,2026-05,Site B (district hospital),DR (digital),M,40-64,0.015,0,0
+C00493,2026-05,Site A (teaching hospital),DR (digital),M,40-64,0.182,0,0
+C00494,2026-05,Site A (teaching hospital),DR (digital),M,18-39,0.001,0,0
+C00495,2026-05,Site A (teaching hospital),DR (digital),M,65+,0.962,1,1
+C00496,2026-05,Site B (district hospital),DR (digital),M,18-39,0.309,0,0
+C00497,2026-05,Site B (district hospital),DR (digital),M,65+,0.011,0,0
+C00498,2026-05,Site C (rural health centre),CR (older),M,65+,0.060,0,0
+C00499,2026-05,Site A (teaching hospital),DR (digital),M,65+,0.010,0,0
+C00500,2026-05,Site B (district hospital),Portable DR,M,40-64,0.038,0,0
+C00501,2026-06,Site A (teaching hospital),Portable DR,M,18-39,0.077,0,0
+C00502,2026-06,Site C (rural health centre),CR (older),F,40-64,0.018,0,0
+C00503,2026-06,Site A (teaching hospital),DR (digital),F,40-64,0.927,1,1
+C00504,2026-06,Site A (teaching hospital),Portable DR,M,65+,0.239,0,0
+C00505,2026-06,Site C (rural health centre),Portable DR,F,65+,0.485,0,0
+C00506,2026-06,Site C (rural health centre),Portable DR,F,65+,0.007,0,0
+C00507,2026-06,Site B (district hospital),DR (digital),M,65+,0.003,0,0
+C00508,2026-06,Site A (teaching hospital),Portable DR,M,40-64,0.006,0,0
+C00509,2026-06,Site B (district hospital),CR (older),F,65+,0.827,1,1
+C00510,2026-06,Site A (teaching hospital),DR (digital),F,18-39,0.044,0,0
+C00511,2026-06,Site A (teaching hospital),DR (digital),F,18-39,0.007,0,0
+C00512,2026-06,Site A (teaching hospital),DR (digital),F,65+,0.012,0,0
+C00513,2026-06,Site A (teaching hospital),DR (digital),F,65+,0.019,0,0
+C00514,2026-06,Site A (teaching hospital),DR (digital),M,65+,0.002,0,0
+C00515,2026-06,Site C (rural health centre),Portable DR,F,40-64,0.024,0,0
+C00516,2026-06,Site C (rural health centre),CR (older),M,40-64,0.001,0,0
+C00517,2026-06,Site C (rural health centre),CR (older),M,18-39,0.177,0,0
+C00518,2026-06,Site A (teaching hospital),DR (digital),F,40-64,0.055,0,0
+C00519,2026-06,Site C (rural health centre),CR (older),M,65+,0.094,0,0
+C00520,2026-06,Site B (district hospital),DR (digital),F,65+,0.031,0,0
+C00521,2026-06,Site A (teaching hospital),DR (digital),F,40-64,0.058,0,0
+C00522,2026-06,Site B (district hospital),DR (digital),F,40-64,0.127,0,0
+C00523,2026-06,Site C (rural health centre),CR (older),M,40-64,0.031,0,0
+C00524,2026-06,Site A (teaching hospital),Portable DR,M,18-39,0.080,0,0
+C00525,2026-06,Site C (rural health centre),CR (older),M,40-64,0.002,0,0
+C00526,2026-06,Site A (teaching hospital),DR (digital),M,40-64,0.011,0,0
+C00527,2026-06,Site A (teaching hospital),Portable DR,M,18-39,0.055,0,0
+C00528,2026-06,Site B (district hospital),Portable DR,F,40-64,0.701,1,1
+C00529,2026-06,Site C (rural health centre),CR (older),M,18-39,0.951,1,1
+C00530,2026-06,Site A (teaching hospital),DR (digital),F,40-64,0.878,1,0
+C00531,2026-06,Site A (teaching hospital),DR (digital),M,65+,0.053,0,0
+C00532,2026-06,Site C (rural health centre),CR (older),F,40-64,0.008,0,0
+C00533,2026-06,Site B (district hospital),CR (older),M,65+,0.028,0,0
+C00534,2026-06,Site A (teaching hospital),DR (digital),M,40-64,0.034,0,0
+C00535,2026-06,Site A (teaching hospital),Portable DR,M,18-39,0.007,0,0
+C00536,2026-06,Site A (teaching hospital),DR (digital),M,18-39,0.029,0,0
+C00537,2026-06,Site C (rural health centre),CR (older),M,40-64,0.036,0,0
+C00538,2026-06,Site B (district hospital),Portable DR,F,65+,0.044,0,0
+C00539,2026-06,Site B (district hospital),DR (digital),M,40-64,0.999,1,1
+C00540,2026-06,Site C (rural health centre),CR (older),F,18-39,0.022,0,0
+C00541,2026-06,Site B (district hospital),CR (older),M,18-39,0.020,0,0
+C00542,2026-06,Site B (district hospital),CR (older),F,40-64,0.001,0,0
+C00543,2026-06,Site B (district hospital),DR (digital),M,40-64,0.105,0,0
+C00544,2026-06,Site C (rural health centre),CR (older),F,40-64,0.057,0,0
+C00545,2026-06,Site B (district hospital),DR (digital),F,65+,0.011,0,0
+C00546,2026-06,Site B (district hospital),CR (older),F,65+,0.012,0,0
+C00547,2026-06,Site C (rural health centre),CR (older),M,18-39,0.001,0,0
+C00548,2026-06,Site C (rural health centre),CR (older),F,65+,0.025,0,0
+C00549,2026-06,Site B (district hospital),CR (older),F,40-64,0.789,1,1
+C00550,2026-06,Site A (teaching hospital),DR (digital),M,18-39,0.010,0,0
+C00551,2026-06,Site A (teaching hospital),DR (digital),M,65+,0.047,0,0
+C00552,2026-06,Site B (district hospital),DR (digital),F,65+,0.033,0,0
+C00553,2026-06,Site A (teaching hospital),DR (digital),F,18-39,0.010,0,0
+C00554,2026-06,Site B (district hospital),CR (older),F,40-64,0.004,0,0
+C00555,2026-06,Site A (teaching hospital),DR (digital),F,40-64,0.913,1,1
+C00556,2026-06,Site B (district hospital),CR (older),F,40-64,0.016,0,0
+C00557,2026-06,Site C (rural health centre),CR (older),M,65+,0.020,0,0
+C00558,2026-06,Site A (teaching hospital),DR (digital),M,40-64,0.047,0,0
+C00559,2026-06,Site A (teaching hospital),DR (digital),F,40-64,0.012,0,0
+C00560,2026-06,Site A (teaching hospital),Portable DR,M,40-64,0.916,1,1
+C00561,2026-06,Site A (teaching hospital),Portable DR,M,40-64,0.017,0,0
+C00562,2026-06,Site B (district hospital),Portable DR,F,18-39,0.001,0,0
+C00563,2026-06,Site A (teaching hospital),Portable DR,M,65+,0.008,0,0
+C00564,2026-06,Site B (district hospital),CR (older),F,18-39,0.002,0,0
+C00565,2026-06,Site C (rural health centre),Portable DR,F,65+,0.160,0,0
+C00566,2026-06,Site A (teaching hospital),DR (digital),M,18-39,0.007,0,0
+C00567,2026-06,Site C (rural health centre),CR (older),M,40-64,0.003,0,0
+C00568,2026-06,Site C (rural health centre),CR (older),M,40-64,0.006,0,0
+C00569,2026-06,Site B (district hospital),DR (digital),F,65+,0.241,0,0
+C00570,2026-06,Site C (rural health centre),CR (older),M,18-39,0.115,0,1
+C00571,2026-06,Site B (district hospital),CR (older),M,40-64,0.021,0,0
+C00572,2026-06,Site A (teaching hospital),DR (digital),F,40-64,0.188,0,0
+C00573,2026-06,Site A (teaching hospital),DR (digital),M,40-64,0.030,0,0
+C00574,2026-06,Site A (teaching hospital),DR (digital),F,18-39,0.005,0,0
+C00575,2026-06,Site B (district hospital),Portable DR,M,65+,0.018,0,0
+C00576,2026-06,Site A (teaching hospital),DR (digital),F,65+,0.012,0,0
+C00577,2026-06,Site C (rural health centre),CR (older),F,18-39,0.021,0,0
+C00578,2026-06,Site B (district hospital),Portable DR,F,40-64,0.018,0,0
+C00579,2026-06,Site C (rural health centre),CR (older),M,40-64,0.141,0,0
+C00580,2026-06,Site A (teaching hospital),Portable DR,M,40-64,0.012,0,0
+C00581,2026-06,Site A (teaching hospital),DR (digital),M,65+,0.001,0,0
+C00582,2026-06,Site A (teaching hospital),DR (digital),M,65+,0.010,0,0
+C00583,2026-06,Site B (district hospital),CR (older),F,40-64,0.009,0,0
+C00584,2026-06,Site B (district hospital),Portable DR,F,65+,0.036,0,0
+C00585,2026-06,Site A (teaching hospital),DR (digital),M,40-64,0.003,0,0
+C00586,2026-06,Site B (district hospital),DR (digital),F,18-39,0.019,0,0
+C00587,2026-06,Site C (rural health centre),Portable DR,F,40-64,0.039,0,0
+C00588,2026-06,Site C (rural health centre),CR (older),M,65+,0.030,0,0
+C00589,2026-06,Site A (teaching hospital),DR (digital),M,18-39,0.028,0,0
+C00590,2026-06,Site A (teaching hospital),DR (digital),M,18-39,0.006,0,0
+C00591,2026-06,Site B (district hospital),DR (digital),F,65+,0.003,0,0
+C00592,2026-06,Site A (teaching hospital),DR (digital),F,18-39,0.021,0,0
+C00593,2026-06,Site C (rural health centre),CR (older),F,18-39,0.024,0,0
+C00594,2026-06,Site B (district hospital),Portable DR,M,18-39,0.038,0,0
+C00595,2026-06,Site B (district hospital),Portable DR,M,18-39,0.017,0,0
+C00596,2026-06,Site A (teaching hospital),DR (digital),M,40-64,0.004,0,0
+C00597,2026-06,Site A (teaching hospital),DR (digital),F,40-64,0.004,0,0
+C00598,2026-06,Site C (rural health centre),CR (older),M,65+,0.004,0,0
+C00599,2026-06,Site A (teaching hospital),DR (digital),F,65+,0.049,0,0
+C00600,2026-06,Site B (district hospital),DR (digital),M,18-39,0.004,0,0
+C00601,2026-07,Site B (district hospital),CR (older),M,40-64,0.007,0,0
+C00602,2026-07,Site B (district hospital),DR (digital),M,18-39,0.011,0,0
+C00603,2026-07,Site B (district hospital),CR (older),M,18-39,0.981,1,1
+C00604,2026-07,Site A (teaching hospital),DR (digital),M,18-39,0.011,0,0
+C00605,2026-07,Site A (teaching hospital),DR (digital),M,18-39,0.034,0,0
+C00606,2026-07,Site B (district hospital),DR (digital),M,40-64,0.058,0,0
+C00607,2026-07,Site C (rural health centre),CR (older),M,18-39,0.998,1,1
+C00608,2026-07,Site A (teaching hospital),Portable DR,M,40-64,0.479,0,0
+C00609,2026-07,Site B (district hospital),Portable DR,F,40-64,0.014,0,0
+C00610,2026-07,Site B (district hospital),CR (older),M,65+,0.016,0,0
+C00611,2026-07,Site A (teaching hospital),DR (digital),F,65+,0.011,0,0
+C00612,2026-07,Site A (teaching hospital),DR (digital),F,65+,0.034,0,0
+C00613,2026-07,Site C (rural health centre),CR (older),M,40-64,0.009,0,0
+C00614,2026-07,Site B (district hospital),DR (digital),M,40-64,0.003,0,0
+C00615,2026-07,Site A (teaching hospital),Portable DR,F,65+,0.046,0,0
+C00616,2026-07,Site B (district hospital),CR (older),M,65+,0.012,0,0
+C00617,2026-07,Site C (rural health centre),CR (older),M,65+,0.066,0,0
+C00618,2026-07,Site A (teaching hospital),DR (digital),F,40-64,0.053,0,0
+C00619,2026-07,Site B (district hospital),DR (digital),M,65+,0.038,0,0
+C00620,2026-07,Site B (district hospital),Portable DR,M,40-64,0.133,0,1
+C00621,2026-07,Site A (teaching hospital),DR (digital),F,40-64,0.014,0,0
+C00622,2026-07,Site B (district hospital),CR (older),F,65+,0.000,0,0
+C00623,2026-07,Site B (district hospital),DR (digital),M,65+,0.992,1,0
+C00624,2026-07,Site A (teaching hospital),DR (digital),F,18-39,0.994,1,1
+C00625,2026-07,Site A (teaching hospital),DR (digital),F,65+,0.204,0,0
+C00626,2026-07,Site C (rural health centre),CR (older),M,65+,0.004,0,0
+C00627,2026-07,Site A (teaching hospital),DR (digital),M,40-64,0.016,0,0
+C00628,2026-07,Site C (rural health centre),CR (older),M,40-64,0.457,0,0
+C00629,2026-07,Site A (teaching hospital),DR (digital),F,65+,0.079,0,0
+C00630,2026-07,Site A (teaching hospital),DR (digital),M,18-39,0.032,0,0
+C00631,2026-07,Site A (teaching hospital),Portable DR,M,40-64,0.033,0,0
+C00632,2026-07,Site B (district hospital),DR (digital),M,65+,0.935,1,1
+C00633,2026-07,Site A (teaching hospital),DR (digital),F,40-64,0.017,0,0
+C00634,2026-07,Site B (district hospital),CR (older),M,18-39,0.023,0,0
+C00635,2026-07,Site A (teaching hospital),DR (digital),M,18-39,0.002,0,0
+C00636,2026-07,Site B (district hospital),CR (older),M,18-39,0.099,0,0
+C00637,2026-07,Site A (teaching hospital),DR (digital),F,40-64,0.972,1,1
+C00638,2026-07,Site B (district hospital),DR (digital),M,65+,0.042,0,0
+C00639,2026-07,Site A (teaching hospital),Portable DR,M,18-39,0.209,1,1
+C00640,2026-07,Site A (teaching hospital),DR (digital),F,65+,0.081,0,0
+C00641,2026-07,Site B (district hospital),DR (digital),M,40-64,0.006,0,0
+C00642,2026-07,Site B (district hospital),CR (older),F,18-39,0.008,0,0
+C00643,2026-07,Site A (teaching hospital),Portable DR,M,40-64,0.029,0,0
+C00644,2026-07,Site C (rural health centre),CR (older),F,40-64,0.092,0,0
+C00645,2026-07,Site A (teaching hospital),DR (digital),M,18-39,0.983,1,1
+C00646,2026-07,Site A (teaching hospital),Portable DR,F,40-64,0.588,1,1
+C00647,2026-07,Site B (district hospital),CR (older),M,40-64,0.062,0,0
+C00648,2026-07,Site C (rural health centre),Portable DR,F,40-64,0.020,0,0
+C00649,2026-07,Site A (teaching hospital),DR (digital),M,18-39,0.102,0,0
+C00650,2026-07,Site A (teaching hospital),Portable DR,M,18-39,0.046,0,1
+C00651,2026-07,Site B (district hospital),DR (digital),M,18-39,0.927,1,1
+C00652,2026-07,Site A (teaching hospital),Portable DR,F,65+,0.575,1,1
+C00653,2026-07,Site C (rural health centre),CR (older),M,65+,0.228,0,0
+C00654,2026-07,Site A (teaching hospital),DR (digital),M,65+,0.012,0,0
+C00655,2026-07,Site C (rural health centre),CR (older),M,40-64,0.008,0,0
+C00656,2026-07,Site C (rural health centre),CR (older),F,40-64,0.032,0,0
+C00657,2026-07,Site A (teaching hospital),Portable DR,M,65+,0.051,0,0
+C00658,2026-07,Site B (district hospital),DR (digital),M,18-39,0.005,0,0
+C00659,2026-07,Site A (teaching hospital),DR (digital),F,40-64,0.034,0,0
+C00660,2026-07,Site A (teaching hospital),DR (digital),F,40-64,0.008,0,0
+C00661,2026-07,Site A (teaching hospital),DR (digital),F,40-64,0.008,0,0
+C00662,2026-07,Site C (rural health centre),Portable DR,F,18-39,0.073,0,0
+C00663,2026-07,Site A (teaching hospital),Portable DR,M,40-64,0.013,0,0
+C00664,2026-07,Site C (rural health centre),CR (older),F,65+,0.836,1,1
+C00665,2026-07,Site A (teaching hospital),Portable DR,F,18-39,0.027,0,0
+C00666,2026-07,Site C (rural health centre),CR (older),F,40-64,0.894,1,1
+C00667,2026-07,Site B (district hospital),DR (digital),M,65+,0.032,0,0
+C00668,2026-07,Site B (district hospital),DR (digital),M,65+,0.066,0,0
+C00669,2026-07,Site B (district hospital),DR (digital),F,40-64,0.042,0,0
+C00670,2026-07,Site B (district hospital),DR (digital),F,65+,0.009,0,0
+C00671,2026-07,Site B (district hospital),Portable DR,F,40-64,0.028,0,0
+C00672,2026-07,Site A (teaching hospital),Portable DR,F,65+,0.307,0,0
+C00673,2026-07,Site A (teaching hospital),DR (digital),F,18-39,0.020,0,0
+C00674,2026-07,Site B (district hospital),CR (older),M,65+,0.980,1,0
+C00675,2026-07,Site A (teaching hospital),DR (digital),F,40-64,0.004,0,0
+C00676,2026-07,Site A (teaching hospital),DR (digital),F,65+,0.029,0,0
+C00677,2026-07,Site B (district hospital),DR (digital),F,40-64,0.998,1,1
+C00678,2026-07,Site A (teaching hospital),DR (digital),F,18-39,0.009,0,0
+C00679,2026-07,Site A (teaching hospital),DR (digital),F,40-64,0.010,0,0
+C00680,2026-07,Site A (teaching hospital),DR (digital),M,40-64,0.017,0,0
+C00681,2026-07,Site C (rural health centre),CR (older),F,65+,0.686,0,0
+C00682,2026-07,Site A (teaching hospital),DR (digital),M,18-39,0.077,0,0
+C00683,2026-07,Site B (district hospital),DR (digital),M,18-39,0.021,0,0
+C00684,2026-07,Site A (teaching hospital),DR (digital),F,18-39,0.795,1,0
+C00685,2026-07,Site B (district hospital),DR (digital),F,40-64,0.003,0,0
+C00686,2026-07,Site A (teaching hospital),DR (digital),F,40-64,0.077,0,0
+C00687,2026-07,Site B (district hospital),Portable DR,M,40-64,0.235,0,0
+C00688,2026-07,Site A (teaching hospital),DR (digital),F,65+,0.092,0,0
+C00689,2026-07,Site B (district hospital),DR (digital),F,65+,0.007,0,0
+C00690,2026-07,Site A (teaching hospital),DR (digital),F,40-64,0.018,0,0
+C00691,2026-07,Site A (teaching hospital),Portable DR,F,40-64,0.196,1,1
+C00692,2026-07,Site C (rural health centre),CR (older),M,40-64,0.004,0,0
+C00693,2026-07,Site B (district hospital),DR (digital),M,40-64,0.161,0,0
+C00694,2026-07,Site A (teaching hospital),Portable DR,F,18-39,0.005,0,0
+C00695,2026-07,Site A (teaching hospital),DR (digital),M,40-64,0.009,0,0
+C00696,2026-07,Site B (district hospital),DR (digital),F,18-39,0.021,0,0
+C00697,2026-07,Site A (teaching hospital),Portable DR,F,40-64,0.017,0,0
+C00698,2026-07,Site A (teaching hospital),DR (digital),M,40-64,0.458,0,0
+C00699,2026-07,Site B (district hospital),DR (digital),M,40-64,0.006,0,0
+C00700,2026-07,Site B (district hospital),CR (older),M,65+,0.012,0,0
+C00701,2026-08,Site C (rural health centre),CR (older),F,65+,0.925,1,1
+C00702,2026-08,Site A (teaching hospital),DR (digital),M,18-39,0.926,1,1
+C00703,2026-08,Site A (teaching hospital),DR (digital),M,18-39,0.049,0,0
+C00704,2026-08,Site B (district hospital),CR (older),F,18-39,0.031,0,0
+C00705,2026-08,Site C (rural health centre),Portable DR,M,40-64,0.917,1,1
+C00706,2026-08,Site B (district hospital),DR (digital),M,40-64,0.018,0,0
+C00707,2026-08,Site A (teaching hospital),DR (digital),F,65+,0.013,0,0
+C00708,2026-08,Site A (teaching hospital),DR (digital),M,65+,0.000,0,0
+C00709,2026-08,Site B (district hospital),Portable DR,F,40-64,0.042,0,0
+C00710,2026-08,Site A (teaching hospital),DR (digital),F,40-64,0.093,0,0
+C00711,2026-08,Site A (teaching hospital),Portable DR,M,65+,0.358,0,0
+C00712,2026-08,Site A (teaching hospital),Portable DR,M,40-64,0.067,1,1
+C00713,2026-08,Site C (rural health centre),CR (older),M,65+,0.003,0,0
+C00714,2026-08,Site C (rural health centre),CR (older),M,18-39,0.944,1,1
+C00715,2026-08,Site A (teaching hospital),DR (digital),M,40-64,0.929,1,1
+C00716,2026-08,Site B (district hospital),Portable DR,M,40-64,0.014,0,0
+C00717,2026-08,Site B (district hospital),DR (digital),F,40-64,0.022,0,0
+C00718,2026-08,Site B (district hospital),DR (digital),M,40-64,0.901,1,1
+C00719,2026-08,Site C (rural health centre),CR (older),M,65+,0.018,0,0
+C00720,2026-08,Site A (teaching hospital),DR (digital),M,18-39,0.070,0,0
+C00721,2026-08,Site C (rural health centre),CR (older),M,18-39,0.001,0,0
+C00722,2026-08,Site B (district hospital),DR (digital),M,65+,0.035,0,0
+C00723,2026-08,Site A (teaching hospital),Portable DR,M,40-64,0.083,0,0
+C00724,2026-08,Site A (teaching hospital),Portable DR,M,40-64,0.012,0,0
+C00725,2026-08,Site A (teaching hospital),DR (digital),F,65+,0.288,0,0
+C00726,2026-08,Site B (district hospital),Portable DR,F,65+,0.011,0,0
+C00727,2026-08,Site C (rural health centre),CR (older),F,18-39,0.090,0,0
+C00728,2026-08,Site B (district hospital),DR (digital),M,40-64,0.009,0,0
+C00729,2026-08,Site B (district hospital),DR (digital),F,40-64,0.008,0,0
+C00730,2026-08,Site C (rural health centre),CR (older),F,18-39,0.053,0,0
+C00731,2026-08,Site C (rural health centre),CR (older),F,65+,0.003,0,0
+C00732,2026-08,Site C (rural health centre),CR (older),F,40-64,0.031,0,0
+C00733,2026-08,Site C (rural health centre),CR (older),F,18-39,0.006,0,0
+C00734,2026-08,Site B (district hospital),CR (older),F,40-64,0.033,0,0
+C00735,2026-08,Site A (teaching hospital),DR (digital),F,40-64,0.004,0,0
+C00736,2026-08,Site B (district hospital),DR (digital),F,40-64,0.007,0,0
+C00737,2026-08,Site C (rural health centre),Portable DR,F,18-39,0.268,1,1
+C00738,2026-08,Site B (district hospital),Portable DR,F,65+,0.395,1,1
+C00739,2026-08,Site A (teaching hospital),DR (digital),F,40-64,0.094,0,0
+C00740,2026-08,Site A (teaching hospital),DR (digital),M,40-64,0.019,0,1
+C00741,2026-08,Site B (district hospital),Portable DR,F,18-39,0.009,0,0
+C00742,2026-08,Site C (rural health centre),CR (older),F,40-64,0.183,0,0
+C00743,2026-08,Site C (rural health centre),CR (older),M,40-64,0.009,0,0
+C00744,2026-08,Site B (district hospital),DR (digital),M,40-64,0.091,0,0
+C00745,2026-08,Site A (teaching hospital),DR (digital),F,18-39,0.002,0,0
+C00746,2026-08,Site C (rural health centre),CR (older),M,65+,0.000,0,0
+C00747,2026-08,Site A (teaching hospital),DR (digital),F,65+,0.033,0,0
+C00748,2026-08,Site B (district hospital),DR (digital),F,40-64,0.976,1,1
+C00749,2026-08,Site C (rural health centre),Portable DR,M,40-64,0.043,0,0
+C00750,2026-08,Site A (teaching hospital),Portable DR,M,40-64,0.009,0,0
+C00751,2026-08,Site A (teaching hospital),Portable DR,F,65+,0.160,0,0
+C00752,2026-08,Site B (district hospital),CR (older),M,65+,0.004,0,0
+C00753,2026-08,Site B (district hospital),CR (older),M,18-39,0.982,1,1
+C00754,2026-08,Site A (teaching hospital),DR (digital),F,65+,0.054,0,0
+C00755,2026-08,Site B (district hospital),CR (older),F,18-39,0.010,0,0
+C00756,2026-08,Site B (district hospital),CR (older),F,65+,0.392,0,0
+C00757,2026-08,Site B (district hospital),CR (older),M,18-39,0.022,0,0
+C00758,2026-08,Site A (teaching hospital),DR (digital),F,40-64,0.957,1,1
+C00759,2026-08,Site B (district hospital),DR (digital),M,40-64,0.984,1,1
+C00760,2026-08,Site B (district hospital),CR (older),M,65+,0.041,0,0
+C00761,2026-08,Site B (district hospital),DR (digital),M,18-39,0.959,1,0
+C00762,2026-08,Site B (district hospital),Portable DR,F,40-64,0.058,0,0
+C00763,2026-08,Site B (district hospital),Portable DR,F,65+,0.179,1,1
+C00764,2026-08,Site A (teaching hospital),DR (digital),M,40-64,0.018,0,0
+C00765,2026-08,Site A (teaching hospital),DR (digital),F,40-64,0.100,0,0
+C00766,2026-08,Site B (district hospital),CR (older),M,65+,0.016,0,0
+C00767,2026-08,Site C (rural health centre),CR (older),F,18-39,0.008,0,0
+C00768,2026-08,Site A (teaching hospital),DR (digital),F,65+,0.001,0,0
+C00769,2026-08,Site B (district hospital),DR (digital),M,18-39,0.005,0,0
+C00770,2026-08,Site B (district hospital),Portable DR,M,65+,0.546,0,0
+C00771,2026-08,Site A (teaching hospital),DR (digital),F,18-39,0.034,0,0
+C00772,2026-08,Site C (rural health centre),CR (older),F,65+,0.004,0,0
+C00773,2026-08,Site B (district hospital),Portable DR,F,65+,0.065,0,0
+C00774,2026-08,Site B (district hospital),DR (digital),M,40-64,0.989,1,1
+C00775,2026-08,Site B (district hospital),Portable DR,M,65+,0.004,0,0
+C00776,2026-08,Site B (district hospital),DR (digital),M,40-64,0.195,0,0
+C00777,2026-08,Site A (teaching hospital),Portable DR,F,40-64,0.514,1,1
+C00778,2026-08,Site C (rural health centre),Portable DR,M,65+,0.012,0,0
+C00779,2026-08,Site C (rural health centre),CR (older),M,40-64,0.012,0,0
+C00780,2026-08,Site B (district hospital),DR (digital),F,40-64,0.001,0,0
+C00781,2026-08,Site A (teaching hospital),DR (digital),M,65+,0.014,0,0
+C00782,2026-08,Site A (teaching hospital),DR (digital),F,65+,0.186,0,0
+C00783,2026-08,Site A (teaching hospital),DR (digital),M,40-64,0.282,0,0
+C00784,2026-08,Site B (district hospital),DR (digital),F,18-39,0.037,0,0
+C00785,2026-08,Site A (teaching hospital),Portable DR,F,65+,0.122,0,0
+C00786,2026-08,Site A (teaching hospital),DR (digital),F,65+,0.992,1,1
+C00787,2026-08,Site A (teaching hospital),DR (digital),F,65+,0.030,0,0
+C00788,2026-08,Site C (rural health centre),CR (older),M,40-64,0.073,0,0
+C00789,2026-08,Site A (teaching hospital),DR (digital),M,65+,0.095,0,0
+C00790,2026-08,Site B (district hospital),DR (digital),F,40-64,0.072,0,0
+C00791,2026-08,Site C (rural health centre),CR (older),F,18-39,0.942,1,1
+C00792,2026-08,Site C (rural health centre),CR (older),M,65+,0.996,1,1
+C00793,2026-08,Site A (teaching hospital),Portable DR,M,40-64,0.726,1,0
+C00794,2026-08,Site B (district hospital),DR (digital),M,65+,0.009,0,0
+C00795,2026-08,Site B (district hospital),Portable DR,F,65+,0.002,0,0
+C00796,2026-08,Site B (district hospital),CR (older),F,18-39,0.008,0,0
+C00797,2026-08,Site B (district hospital),Portable DR,M,40-64,0.103,0,0
+C00798,2026-08,Site C (rural health centre),CR (older),M,40-64,0.028,0,0
+C00799,2026-08,Site B (district hospital),CR (older),F,40-64,0.001,0,0
+C00800,2026-08,Site C (rural health centre),CR (older),M,65+,0.010,0,0
+C00801,2026-09,Site A (teaching hospital),Portable DR,F,18-39,0.046,0,0
+C00802,2026-09,Site B (district hospital),DR (digital),M,40-64,0.005,0,0
+C00803,2026-09,Site B (district hospital),CR (older),M,65+,0.034,0,0
+C00804,2026-09,Site C (rural health centre),CR (older),M,65+,0.039,0,0
+C00805,2026-09,Site A (teaching hospital),Portable DR,F,40-64,0.097,0,0
+C00806,2026-09,Site A (teaching hospital),DR (digital),M,18-39,0.023,0,0
+C00807,2026-09,Site B (district hospital),CR (older),F,65+,0.012,0,0
+C00808,2026-09,Site B (district hospital),DR (digital),M,18-39,0.036,0,0
+C00809,2026-09,Site A (teaching hospital),DR (digital),F,18-39,0.003,0,0
+C00810,2026-09,Site C (rural health centre),Portable DR,M,40-64,0.008,0,0
+C00811,2026-09,Site A (teaching hospital),Portable DR,M,40-64,0.001,0,0
+C00812,2026-09,Site B (district hospital),Portable DR,M,40-64,0.115,0,0
+C00813,2026-09,Site A (teaching hospital),DR (digital),M,40-64,0.004,0,0
+C00814,2026-09,Site C (rural health centre),CR (older),M,18-39,0.019,0,0
+C00815,2026-09,Site C (rural health centre),CR (older),F,40-64,0.018,0,0
+C00816,2026-09,Site C (rural health centre),CR (older),M,65+,0.006,0,0
+C00817,2026-09,Site B (district hospital),Portable DR,F,18-39,0.007,0,0
+C00818,2026-09,Site C (rural health centre),CR (older),M,40-64,0.869,1,1
+C00819,2026-09,Site B (district hospital),DR (digital),F,65+,0.073,0,0
+C00820,2026-09,Site B (district hospital),DR (digital),M,65+,0.030,0,0
+C00821,2026-09,Site B (district hospital),DR (digital),F,40-64,0.998,1,1
+C00822,2026-09,Site A (teaching hospital),Portable DR,F,65+,0.154,0,0
+C00823,2026-09,Site C (rural health centre),CR (older),M,18-39,0.006,0,0
+C00824,2026-09,Site A (teaching hospital),Portable DR,M,65+,0.224,0,0
+C00825,2026-09,Site A (teaching hospital),DR (digital),F,18-39,0.289,0,0
+C00826,2026-09,Site C (rural health centre),CR (older),F,18-39,0.031,0,0
+C00827,2026-09,Site C (rural health centre),CR (older),F,40-64,0.017,0,0
+C00828,2026-09,Site A (teaching hospital),DR (digital),M,40-64,0.053,0,0
+C00829,2026-09,Site A (teaching hospital),Portable DR,M,40-64,0.239,0,0
+C00830,2026-09,Site B (district hospital),DR (digital),M,65+,0.960,1,1
+C00831,2026-09,Site B (district hospital),CR (older),M,65+,0.175,0,0
+C00832,2026-09,Site C (rural health centre),CR (older),M,18-39,0.990,1,0
+C00833,2026-09,Site A (teaching hospital),DR (digital),F,40-64,0.183,0,0
+C00834,2026-09,Site B (district hospital),DR (digital),F,18-39,0.020,0,0
+C00835,2026-09,Site B (district hospital),DR (digital),F,40-64,0.011,0,0
+C00836,2026-09,Site B (district hospital),DR (digital),M,40-64,0.877,1,1
+C00837,2026-09,Site B (district hospital),DR (digital),M,65+,0.002,0,0
+C00838,2026-09,Site B (district hospital),DR (digital),M,65+,0.513,0,0
+C00839,2026-09,Site B (district hospital),DR (digital),F,18-39,0.008,0,0
+C00840,2026-09,Site B (district hospital),CR (older),M,40-64,0.027,0,0
+C00841,2026-09,Site A (teaching hospital),DR (digital),M,65+,0.072,0,0
+C00842,2026-09,Site B (district hospital),Portable DR,F,18-39,0.139,0,0
+C00843,2026-09,Site A (teaching hospital),DR (digital),M,18-39,0.995,1,1
+C00844,2026-09,Site B (district hospital),Portable DR,M,65+,0.046,0,0
+C00845,2026-09,Site B (district hospital),DR (digital),M,65+,0.011,0,0
+C00846,2026-09,Site C (rural health centre),CR (older),M,40-64,0.204,0,0
+C00847,2026-09,Site B (district hospital),CR (older),F,18-39,0.003,0,0
+C00848,2026-09,Site A (teaching hospital),DR (digital),M,40-64,0.017,0,0
+C00849,2026-09,Site A (teaching hospital),DR (digital),M,65+,0.013,0,0
+C00850,2026-09,Site B (district hospital),Portable DR,M,40-64,0.188,0,0
+C00851,2026-09,Site C (rural health centre),Portable DR,M,65+,0.123,0,0
+C00852,2026-09,Site C (rural health centre),CR (older),F,65+,0.168,0,0
+C00853,2026-09,Site C (rural health centre),CR (older),M,65+,0.946,1,0
+C00854,2026-09,Site A (teaching hospital),Portable DR,F,18-39,0.977,1,1
+C00855,2026-09,Site B (district hospital),Portable DR,F,40-64,0.219,0,0
+C00856,2026-09,Site A (teaching hospital),DR (digital),F,40-64,0.103,0,0
+C00857,2026-09,Site A (teaching hospital),DR (digital),M,18-39,0.146,0,0
+C00858,2026-09,Site A (teaching hospital),DR (digital),M,65+,0.014,0,0
+C00859,2026-09,Site C (rural health centre),CR (older),F,18-39,0.001,0,0
+C00860,2026-09,Site C (rural health centre),CR (older),F,18-39,0.126,0,0
+C00861,2026-09,Site A (teaching hospital),DR (digital),M,18-39,0.031,0,0
+C00862,2026-09,Site A (teaching hospital),Portable DR,M,40-64,0.322,1,1
+C00863,2026-09,Site B (district hospital),CR (older),M,18-39,0.024,0,0
+C00864,2026-09,Site A (teaching hospital),DR (digital),M,40-64,0.057,0,0
+C00865,2026-09,Site A (teaching hospital),DR (digital),F,40-64,0.061,0,0
+C00866,2026-09,Site A (teaching hospital),DR (digital),F,40-64,0.002,0,0
+C00867,2026-09,Site C (rural health centre),CR (older),F,18-39,0.893,1,1
+C00868,2026-09,Site B (district hospital),CR (older),F,65+,0.004,0,1
+C00869,2026-09,Site A (teaching hospital),DR (digital),F,40-64,0.005,0,0
+C00870,2026-09,Site A (teaching hospital),DR (digital),F,40-64,0.001,0,0
+C00871,2026-09,Site C (rural health centre),Portable DR,F,65+,0.053,0,0
+C00872,2026-09,Site B (district hospital),DR (digital),M,18-39,0.037,0,0
+C00873,2026-09,Site B (district hospital),CR (older),M,40-64,0.078,0,0
+C00874,2026-09,Site A (teaching hospital),DR (digital),M,65+,0.071,0,0
+C00875,2026-09,Site B (district hospital),Portable DR,M,40-64,0.057,0,0
+C00876,2026-09,Site C (rural health centre),CR (older),M,40-64,0.059,0,0
+C00877,2026-09,Site A (teaching hospital),DR (digital),M,40-64,0.011,0,0
+C00878,2026-09,Site A (teaching hospital),DR (digital),F,40-64,0.830,1,0
+C00879,2026-09,Site A (teaching hospital),DR (digital),M,40-64,0.077,0,0
+C00880,2026-09,Site A (teaching hospital),Portable DR,F,40-64,0.007,0,0
+C00881,2026-09,Site A (teaching hospital),DR (digital),M,18-39,0.002,0,0
+C00882,2026-09,Site B (district hospital),Portable DR,M,40-64,0.268,0,0
+C00883,2026-09,Site C (rural health centre),Portable DR,F,18-39,0.009,0,0
+C00884,2026-09,Site A (teaching hospital),Portable DR,F,40-64,0.051,0,0
+C00885,2026-09,Site C (rural health centre),CR (older),F,40-64,0.004,0,0
+C00886,2026-09,Site A (teaching hospital),DR (digital),M,40-64,0.960,1,1
+C00887,2026-09,Site A (teaching hospital),Portable DR,F,18-39,0.038,0,0
+C00888,2026-09,Site C (rural health centre),CR (older),F,40-64,0.005,0,0
+C00889,2026-09,Site C (rural health centre),Portable DR,F,40-64,0.047,0,0
+C00890,2026-09,Site A (teaching hospital),Portable DR,M,40-64,0.155,0,0
+C00891,2026-09,Site C (rural health centre),CR (older),F,65+,0.001,0,0
+C00892,2026-09,Site A (teaching hospital),DR (digital),F,40-64,0.020,0,0
+C00893,2026-09,Site B (district hospital),CR (older),F,40-64,0.988,1,1
+C00894,2026-09,Site B (district hospital),DR (digital),F,18-39,0.002,0,0
+C00895,2026-09,Site C (rural health centre),CR (older),M,65+,0.006,0,0
+C00896,2026-09,Site B (district hospital),DR (digital),F,65+,0.003,0,0
+C00897,2026-09,Site C (rural health centre),CR (older),F,65+,0.023,0,0
+C00898,2026-09,Site A (teaching hospital),Portable DR,F,65+,0.034,0,0
+C00899,2026-09,Site A (teaching hospital),DR (digital),F,40-64,0.027,0,0
+C00900,2026-09,Site A (teaching hospital),DR (digital),M,40-64,0.028,0,0
+C00901,2026-10,Site A (teaching hospital),Portable DR,M,40-64,0.014,0,0
+C00902,2026-10,Site B (district hospital),CR (older),F,40-64,0.008,0,0
+C00903,2026-10,Site B (district hospital),Portable DR,F,18-39,0.050,0,0
+C00904,2026-10,Site B (district hospital),DR (digital),M,18-39,0.020,0,0
+C00905,2026-10,Site A (teaching hospital),DR (digital),F,18-39,0.047,0,0
+C00906,2026-10,Site A (teaching hospital),DR (digital),M,40-64,0.008,0,0
+C00907,2026-10,Site B (district hospital),Portable DR,M,18-39,0.063,0,0
+C00908,2026-10,Site B (district hospital),CR (older),M,18-39,0.016,0,0
+C00909,2026-10,Site B (district hospital),Portable DR,F,18-39,0.131,0,0
+C00910,2026-10,Site C (rural health centre),CR (older),M,18-39,0.001,0,0
+C00911,2026-10,Site B (district hospital),DR (digital),M,18-39,0.004,0,0
+C00912,2026-10,Site A (teaching hospital),DR (digital),F,18-39,0.017,0,0
+C00913,2026-10,Site B (district hospital),DR (digital),F,65+,0.678,0,0
+C00914,2026-10,Site A (teaching hospital),DR (digital),M,65+,0.012,0,0
+C00915,2026-10,Site A (teaching hospital),DR (digital),F,40-64,0.687,1,1
+C00916,2026-10,Site B (district hospital),CR (older),M,18-39,0.016,0,0
+C00917,2026-10,Site A (teaching hospital),Portable DR,F,18-39,0.159,0,0
+C00918,2026-10,Site C (rural health centre),CR (older),F,40-64,0.006,0,0
+C00919,2026-10,Site C (rural health centre),CR (older),F,18-39,0.011,0,0
+C00920,2026-10,Site A (teaching hospital),DR (digital),F,40-64,0.018,0,0
+C00921,2026-10,Site C (rural health centre),Portable DR,M,65+,0.003,1,1
+C00922,2026-10,Site A (teaching hospital),DR (digital),M,65+,0.025,0,0
+C00923,2026-10,Site A (teaching hospital),DR (digital),F,18-39,0.005,0,0
+C00924,2026-10,Site A (teaching hospital),DR (digital),M,18-39,0.539,1,0
+C00925,2026-10,Site C (rural health centre),CR (older),M,40-64,0.007,0,0
+C00926,2026-10,Site B (district hospital),DR (digital),F,65+,0.007,0,0
+C00927,2026-10,Site A (teaching hospital),DR (digital),F,65+,0.007,0,0
+C00928,2026-10,Site B (district hospital),CR (older),M,40-64,0.579,1,1
+C00929,2026-10,Site A (teaching hospital),Portable DR,F,40-64,0.004,0,0
+C00930,2026-10,Site A (teaching hospital),DR (digital),M,18-39,0.010,0,0
+C00931,2026-10,Site C (rural health centre),Portable DR,M,40-64,0.339,0,0
+C00932,2026-10,Site C (rural health centre),CR (older),F,40-64,0.136,0,0
+C00933,2026-10,Site B (district hospital),DR (digital),M,65+,0.019,0,0
+C00934,2026-10,Site B (district hospital),DR (digital),M,40-64,0.015,0,0
+C00935,2026-10,Site A (teaching hospital),Portable DR,M,40-64,0.132,0,0
+C00936,2026-10,Site A (teaching hospital),Portable DR,M,18-39,0.505,0,0
+C00937,2026-10,Site A (teaching hospital),DR (digital),F,18-39,0.078,0,0
+C00938,2026-10,Site B (district hospital),CR (older),M,40-64,0.021,0,0
+C00939,2026-10,Site A (teaching hospital),Portable DR,M,40-64,0.031,0,0
+C00940,2026-10,Site C (rural health centre),Portable DR,F,40-64,0.047,0,0
+C00941,2026-10,Site B (district hospital),CR (older),M,65+,0.020,0,0
+C00942,2026-10,Site A (teaching hospital),DR (digital),F,40-64,0.019,0,0
+C00943,2026-10,Site B (district hospital),CR (older),F,18-39,0.101,0,0
+C00944,2026-10,Site A (teaching hospital),DR (digital),F,65+,0.590,1,1
+C00945,2026-10,Site B (district hospital),DR (digital),M,18-39,0.001,0,0
+C00946,2026-10,Site A (teaching hospital),DR (digital),M,40-64,0.006,0,0
+C00947,2026-10,Site A (teaching hospital),DR (digital),M,18-39,0.025,0,0
+C00948,2026-10,Site B (district hospital),CR (older),F,65+,0.093,0,0
+C00949,2026-10,Site A (teaching hospital),Portable DR,F,18-39,0.088,0,1
+C00950,2026-10,Site A (teaching hospital),DR (digital),F,18-39,0.018,0,0
+C00951,2026-10,Site B (district hospital),CR (older),F,40-64,0.006,0,0
+C00952,2026-10,Site B (district hospital),Portable DR,M,18-39,0.405,0,0
+C00953,2026-10,Site B (district hospital),Portable DR,M,65+,0.006,0,0
+C00954,2026-10,Site B (district hospital),CR (older),F,40-64,0.008,0,0
+C00955,2026-10,Site B (district hospital),DR (digital),M,40-64,0.244,0,0
+C00956,2026-10,Site C (rural health centre),CR (older),M,65+,0.005,0,0
+C00957,2026-10,Site B (district hospital),CR (older),F,18-39,0.008,0,0
+C00958,2026-10,Site C (rural health centre),CR (older),M,40-64,0.017,0,0
+C00959,2026-10,Site A (teaching hospital),Portable DR,M,40-64,0.037,0,0
+C00960,2026-10,Site C (rural health centre),CR (older),F,65+,0.073,0,1
+C00961,2026-10,Site C (rural health centre),CR (older),M,18-39,0.017,0,0
+C00962,2026-10,Site A (teaching hospital),DR (digital),F,40-64,0.383,1,1
+C00963,2026-10,Site B (district hospital),CR (older),M,40-64,0.004,0,0
+C00964,2026-10,Site A (teaching hospital),DR (digital),M,40-64,0.095,0,0
+C00965,2026-10,Site B (district hospital),DR (digital),M,65+,0.014,0,0
+C00966,2026-10,Site C (rural health centre),CR (older),M,65+,0.004,0,0
+C00967,2026-10,Site A (teaching hospital),DR (digital),M,40-64,0.886,1,0
+C00968,2026-10,Site A (teaching hospital),Portable DR,F,65+,0.310,0,0
+C00969,2026-10,Site A (teaching hospital),Portable DR,F,40-64,0.061,1,1
+C00970,2026-10,Site A (teaching hospital),DR (digital),F,65+,0.003,0,0
+C00971,2026-10,Site B (district hospital),Portable DR,F,65+,0.067,0,0
+C00972,2026-10,Site A (teaching hospital),DR (digital),M,18-39,0.187,0,0
+C00973,2026-10,Site A (teaching hospital),DR (digital),F,65+,0.122,0,0
+C00974,2026-10,Site A (teaching hospital),DR (digital),F,18-39,0.004,0,0
+C00975,2026-10,Site C (rural health centre),CR (older),F,40-64,0.079,0,0
+C00976,2026-10,Site A (teaching hospital),DR (digital),M,40-64,0.019,0,0
+C00977,2026-10,Site A (teaching hospital),DR (digital),M,65+,0.055,0,0
+C00978,2026-10,Site A (teaching hospital),DR (digital),M,65+,0.003,0,0
+C00979,2026-10,Site A (teaching hospital),DR (digital),M,18-39,0.030,0,0
+C00980,2026-10,Site A (teaching hospital),DR (digital),F,18-39,0.001,0,0
+C00981,2026-10,Site A (teaching hospital),DR (digital),M,18-39,0.031,0,0
+C00982,2026-10,Site C (rural health centre),CR (older),M,40-64,0.021,0,0
+C00983,2026-10,Site A (teaching hospital),DR (digital),M,65+,0.035,0,0
+C00984,2026-10,Site B (district hospital),DR (digital),M,40-64,0.033,0,0
+C00985,2026-10,Site B (district hospital),DR (digital),F,40-64,0.002,0,0
+C00986,2026-10,Site A (teaching hospital),DR (digital),M,18-39,0.022,0,0
+C00987,2026-10,Site A (teaching hospital),DR (digital),F,40-64,0.003,0,0
+C00988,2026-10,Site B (district hospital),DR (digital),F,65+,0.001,0,0
+C00989,2026-10,Site B (district hospital),DR (digital),M,18-39,0.011,0,0
+C00990,2026-10,Site A (teaching hospital),DR (digital),M,40-64,0.020,0,1
+C00991,2026-10,Site B (district hospital),Portable DR,F,18-39,0.092,1,1
+C00992,2026-10,Site A (teaching hospital),Portable DR,M,18-39,0.059,0,0
+C00993,2026-10,Site C (rural health centre),CR (older),F,65+,0.001,0,0
+C00994,2026-10,Site A (teaching hospital),DR (digital),F,65+,0.154,0,0
+C00995,2026-10,Site B (district hospital),CR (older),M,40-64,0.340,0,0
+C00996,2026-10,Site A (teaching hospital),DR (digital),M,18-39,0.006,0,0
+C00997,2026-10,Site C (rural health centre),Portable DR,F,40-64,0.050,1,1
+C00998,2026-10,Site A (teaching hospital),DR (digital),M,65+,0.138,0,0
+C00999,2026-10,Site B (district hospital),DR (digital),M,18-39,0.004,0,0
+C01000,2026-10,Site C (rural health centre),Portable DR,M,18-39,0.073,0,0
+C01001,2026-11,Site B (district hospital),DR (digital),F,18-39,0.084,0,0
+C01002,2026-11,Site B (district hospital),DR (digital),F,18-39,0.027,0,0
+C01003,2026-11,Site A (teaching hospital),DR (digital),M,40-64,0.036,0,0
+C01004,2026-11,Site B (district hospital),CR (older),M,65+,0.005,0,0
+C01005,2026-11,Site B (district hospital),DR (digital),M,40-64,0.005,0,0
+C01006,2026-11,Site B (district hospital),DR (digital),M,65+,0.510,1,1
+C01007,2026-11,Site A (teaching hospital),Portable DR,F,40-64,0.031,0,0
+C01008,2026-11,Site B (district hospital),DR (digital),F,18-39,0.057,0,0
+C01009,2026-11,Site A (teaching hospital),DR (digital),F,65+,0.042,0,0
+C01010,2026-11,Site B (district hospital),CR (older),F,18-39,0.264,1,1
+C01011,2026-11,Site C (rural health centre),CR (older),F,40-64,0.046,0,1
+C01012,2026-11,Site B (district hospital),DR (digital),M,18-39,0.008,0,0
+C01013,2026-11,Site A (teaching hospital),DR (digital),F,18-39,0.002,0,0
+C01014,2026-11,Site A (teaching hospital),DR (digital),F,40-64,0.021,0,0
+C01015,2026-11,Site A (teaching hospital),Portable DR,M,18-39,0.757,1,1
+C01016,2026-11,Site B (district hospital),DR (digital),F,65+,0.449,1,1
+C01017,2026-11,Site C (rural health centre),CR (older),M,40-64,0.005,0,0
+C01018,2026-11,Site B (district hospital),CR (older),F,65+,0.195,0,0
+C01019,2026-11,Site C (rural health centre),Portable DR,M,65+,0.021,0,0
+C01020,2026-11,Site C (rural health centre),CR (older),M,40-64,0.010,0,0
+C01021,2026-11,Site B (district hospital),CR (older),M,18-39,0.082,0,0
+C01022,2026-11,Site B (district hospital),Portable DR,M,18-39,0.006,0,0
+C01023,2026-11,Site B (district hospital),CR (older),M,65+,0.003,0,0
+C01024,2026-11,Site A (teaching hospital),DR (digital),F,40-64,0.015,0,0
+C01025,2026-11,Site B (district hospital),CR (older),M,40-64,0.004,0,0
+C01026,2026-11,Site A (teaching hospital),DR (digital),M,18-39,0.044,0,0
+C01027,2026-11,Site B (district hospital),DR (digital),F,65+,0.002,0,0
+C01028,2026-11,Site A (teaching hospital),DR (digital),F,65+,0.593,1,1
+C01029,2026-11,Site A (teaching hospital),Portable DR,M,18-39,0.008,0,0
+C01030,2026-11,Site A (teaching hospital),DR (digital),F,65+,0.007,0,0
+C01031,2026-11,Site B (district hospital),DR (digital),F,40-64,0.141,0,0
+C01032,2026-11,Site C (rural health centre),CR (older),F,65+,0.054,0,0
+C01033,2026-11,Site C (rural health centre),CR (older),M,40-64,0.008,0,0
+C01034,2026-11,Site B (district hospital),DR (digital),M,65+,0.042,0,0
+C01035,2026-11,Site B (district hospital),DR (digital),F,65+,0.006,0,0
+C01036,2026-11,Site A (teaching hospital),DR (digital),M,40-64,0.015,0,0
+C01037,2026-11,Site B (district hospital),DR (digital),M,40-64,0.007,0,0
+C01038,2026-11,Site B (district hospital),DR (digital),M,18-39,0.006,0,0
+C01039,2026-11,Site A (teaching hospital),Portable DR,M,40-64,0.022,0,0
+C01040,2026-11,Site B (district hospital),DR (digital),M,40-64,0.197,1,1
+C01041,2026-11,Site B (district hospital),Portable DR,M,40-64,0.513,0,0
+C01042,2026-11,Site C (rural health centre),CR (older),M,40-64,0.014,0,0
+C01043,2026-11,Site A (teaching hospital),Portable DR,F,65+,0.114,0,0
+C01044,2026-11,Site B (district hospital),CR (older),F,65+,0.002,0,0
+C01045,2026-11,Site B (district hospital),Portable DR,F,65+,0.015,0,0
+C01046,2026-11,Site B (district hospital),CR (older),M,40-64,0.010,0,0
+C01047,2026-11,Site A (teaching hospital),DR (digital),F,18-39,0.193,0,0
+C01048,2026-11,Site A (teaching hospital),DR (digital),F,40-64,0.131,0,0
+C01049,2026-11,Site B (district hospital),DR (digital),M,65+,0.001,0,0
+C01050,2026-11,Site A (teaching hospital),DR (digital),F,40-64,0.022,0,0
+C01051,2026-11,Site B (district hospital),Portable DR,M,65+,0.008,0,0
+C01052,2026-11,Site B (district hospital),Portable DR,F,65+,0.018,0,0
+C01053,2026-11,Site B (district hospital),CR (older),F,18-39,0.741,1,1
+C01054,2026-11,Site C (rural health centre),CR (older),M,18-39,0.726,1,1
+C01055,2026-11,Site B (district hospital),Portable DR,F,40-64,0.039,0,0
+C01056,2026-11,Site B (district hospital),DR (digital),F,40-64,0.014,0,0
+C01057,2026-11,Site B (district hospital),DR (digital),F,18-39,0.005,0,0
+C01058,2026-11,Site B (district hospital),CR (older),F,18-39,0.031,0,0
+C01059,2026-11,Site B (district hospital),CR (older),F,65+,0.016,0,0
+C01060,2026-11,Site A (teaching hospital),Portable DR,F,65+,0.050,0,0
+C01061,2026-11,Site B (district hospital),DR (digital),M,65+,0.002,0,0
+C01062,2026-11,Site C (rural health centre),CR (older),M,65+,0.010,0,0
+C01063,2026-11,Site A (teaching hospital),Portable DR,M,40-64,0.075,0,0
+C01064,2026-11,Site A (teaching hospital),Portable DR,F,40-64,0.363,0,0
+C01065,2026-11,Site B (district hospital),CR (older),F,65+,0.032,0,0
+C01066,2026-11,Site A (teaching hospital),DR (digital),F,40-64,0.847,1,1
+C01067,2026-11,Site A (teaching hospital),DR (digital),F,18-39,0.048,1,1
+C01068,2026-11,Site A (teaching hospital),DR (digital),F,18-39,0.292,1,1
+C01069,2026-11,Site A (teaching hospital),DR (digital),F,65+,0.343,0,0
+C01070,2026-11,Site A (teaching hospital),Portable DR,M,65+,0.001,0,0
+C01071,2026-11,Site A (teaching hospital),DR (digital),M,65+,0.245,1,1
+C01072,2026-11,Site A (teaching hospital),DR (digital),F,18-39,0.948,1,0
+C01073,2026-11,Site B (district hospital),DR (digital),F,18-39,0.907,1,1
+C01074,2026-11,Site B (district hospital),DR (digital),F,40-64,0.007,0,0
+C01075,2026-11,Site B (district hospital),CR (older),F,18-39,0.961,1,1
+C01076,2026-11,Site A (teaching hospital),Portable DR,F,18-39,0.016,0,0
+C01077,2026-11,Site C (rural health centre),Portable DR,M,40-64,0.004,0,0
+C01078,2026-11,Site A (teaching hospital),DR (digital),M,40-64,0.011,0,0
+C01079,2026-11,Site A (teaching hospital),Portable DR,F,40-64,0.072,0,0
+C01080,2026-11,Site C (rural health centre),Portable DR,M,18-39,0.046,0,0
+C01081,2026-11,Site C (rural health centre),Portable DR,F,18-39,0.040,0,0
+C01082,2026-11,Site A (teaching hospital),DR (digital),M,40-64,0.036,0,0
+C01083,2026-11,Site C (rural health centre),CR (older),F,18-39,0.010,0,0
+C01084,2026-11,Site B (district hospital),DR (digital),M,65+,0.391,1,1
+C01085,2026-11,Site C (rural health centre),CR (older),F,65+,0.020,0,0
+C01086,2026-11,Site B (district hospital),Portable DR,M,40-64,0.020,0,0
+C01087,2026-11,Site B (district hospital),Portable DR,F,65+,0.008,0,0
+C01088,2026-11,Site B (district hospital),DR (digital),F,65+,0.010,0,0
+C01089,2026-11,Site A (teaching hospital),Portable DR,F,18-39,0.042,1,1
+C01090,2026-11,Site C (rural health centre),CR (older),F,65+,0.027,0,0
+C01091,2026-11,Site B (district hospital),DR (digital),F,65+,0.247,0,0
+C01092,2026-11,Site C (rural health centre),Portable DR,M,18-39,0.765,1,1
+C01093,2026-11,Site A (teaching hospital),DR (digital),M,18-39,0.007,0,0
+C01094,2026-11,Site C (rural health centre),CR (older),F,40-64,0.005,0,0
+C01095,2026-11,Site B (district hospital),DR (digital),F,65+,0.029,0,0
+C01096,2026-11,Site C (rural health centre),CR (older),M,65+,0.033,0,0
+C01097,2026-11,Site A (teaching hospital),DR (digital),M,18-39,0.003,0,0
+C01098,2026-11,Site C (rural health centre),CR (older),F,18-39,0.026,0,0
+C01099,2026-11,Site A (teaching hospital),DR (digital),M,40-64,0.003,0,0
+C01100,2026-11,Site A (teaching hospital),DR (digital),F,40-64,0.032,0,0
+C01101,2026-12,Site B (district hospital),DR (digital),F,18-39,0.019,0,0
+C01102,2026-12,Site B (district hospital),Portable DR,M,18-39,0.003,0,0
+C01103,2026-12,Site A (teaching hospital),DR (digital),F,65+,0.190,0,0
+C01104,2026-12,Site A (teaching hospital),DR (digital),M,40-64,0.019,0,0
+C01105,2026-12,Site A (teaching hospital),DR (digital),M,18-39,0.773,1,1
+C01106,2026-12,Site A (teaching hospital),DR (digital),M,40-64,0.032,0,1
+C01107,2026-12,Site B (district hospital),CR (older),M,18-39,0.010,0,0
+C01108,2026-12,Site B (district hospital),Portable DR,M,40-64,0.002,0,0
+C01109,2026-12,Site B (district hospital),DR (digital),F,40-64,0.003,0,0
+C01110,2026-12,Site B (district hospital),DR (digital),M,18-39,0.887,1,1
+C01111,2026-12,Site A (teaching hospital),Portable DR,F,65+,0.026,0,0
+C01112,2026-12,Site A (teaching hospital),DR (digital),F,40-64,0.011,0,0
+C01113,2026-12,Site B (district hospital),CR (older),M,18-39,0.046,0,0
+C01114,2026-12,Site A (teaching hospital),Portable DR,F,18-39,0.088,0,0
+C01115,2026-12,Site A (teaching hospital),Portable DR,M,65+,0.003,0,1
+C01116,2026-12,Site B (district hospital),DR (digital),F,65+,0.108,0,0
+C01117,2026-12,Site B (district hospital),DR (digital),M,40-64,0.877,1,1
+C01118,2026-12,Site A (teaching hospital),DR (digital),M,18-39,0.143,0,0
+C01119,2026-12,Site A (teaching hospital),DR (digital),F,65+,0.022,0,0
+C01120,2026-12,Site B (district hospital),CR (older),M,18-39,0.088,0,0
+C01121,2026-12,Site A (teaching hospital),DR (digital),M,40-64,0.098,0,0
+C01122,2026-12,Site A (teaching hospital),Portable DR,F,40-64,0.188,0,0
+C01123,2026-12,Site C (rural health centre),CR (older),F,18-39,0.933,1,1
+C01124,2026-12,Site A (teaching hospital),DR (digital),F,65+,0.233,0,0
+C01125,2026-12,Site C (rural health centre),CR (older),M,18-39,0.096,0,0
+C01126,2026-12,Site C (rural health centre),CR (older),F,65+,0.050,0,0
+C01127,2026-12,Site B (district hospital),DR (digital),F,40-64,0.647,1,1
+C01128,2026-12,Site A (teaching hospital),DR (digital),F,65+,0.029,0,0
+C01129,2026-12,Site C (rural health centre),CR (older),F,65+,0.047,0,0
+C01130,2026-12,Site A (teaching hospital),DR (digital),M,65+,0.729,1,1
+C01131,2026-12,Site A (teaching hospital),Portable DR,M,65+,0.007,0,0
+C01132,2026-12,Site B (district hospital),Portable DR,M,18-39,0.083,0,0
+C01133,2026-12,Site C (rural health centre),CR (older),M,40-64,0.036,0,0
+C01134,2026-12,Site B (district hospital),DR (digital),F,40-64,0.010,0,0
+C01135,2026-12,Site B (district hospital),CR (older),F,40-64,0.034,0,0
+C01136,2026-12,Site A (teaching hospital),DR (digital),M,40-64,0.864,1,1
+C01137,2026-12,Site A (teaching hospital),DR (digital),F,40-64,0.012,0,0
+C01138,2026-12,Site B (district hospital),DR (digital),F,40-64,0.029,0,0
+C01139,2026-12,Site A (teaching hospital),DR (digital),F,18-39,0.731,1,1
+C01140,2026-12,Site C (rural health centre),Portable DR,F,40-64,0.016,1,1
+C01141,2026-12,Site A (teaching hospital),DR (digital),F,18-39,0.842,1,1
+C01142,2026-12,Site A (teaching hospital),DR (digital),F,65+,0.007,0,0
+C01143,2026-12,Site B (district hospital),Portable DR,F,18-39,0.212,0,0
+C01144,2026-12,Site A (teaching hospital),DR (digital),M,18-39,0.103,0,0
+C01145,2026-12,Site A (teaching hospital),DR (digital),M,18-39,0.002,0,0
+C01146,2026-12,Site C (rural health centre),Portable DR,F,65+,0.108,0,0
+C01147,2026-12,Site C (rural health centre),CR (older),M,18-39,0.025,0,0
+C01148,2026-12,Site B (district hospital),DR (digital),F,65+,0.020,0,0
+C01149,2026-12,Site A (teaching hospital),DR (digital),M,65+,0.005,0,0
+C01150,2026-12,Site A (teaching hospital),Portable DR,F,65+,0.026,1,1
+C01151,2026-12,Site A (teaching hospital),DR (digital),M,40-64,0.010,0,0
+C01152,2026-12,Site A (teaching hospital),DR (digital),F,18-39,0.080,0,1
+C01153,2026-12,Site A (teaching hospital),Portable DR,F,18-39,0.504,0,0
+C01154,2026-12,Site A (teaching hospital),DR (digital),M,40-64,0.031,0,0
+C01155,2026-12,Site A (teaching hospital),Portable DR,F,40-64,0.047,0,0
+C01156,2026-12,Site B (district hospital),DR (digital),M,65+,0.311,0,0
+C01157,2026-12,Site A (teaching hospital),DR (digital),F,40-64,0.034,0,0
+C01158,2026-12,Site A (teaching hospital),DR (digital),M,18-39,0.124,0,0
+C01159,2026-12,Site B (district hospital),Portable DR,F,18-39,0.042,0,0
+C01160,2026-12,Site C (rural health centre),CR (older),M,65+,0.060,0,0
+C01161,2026-12,Site C (rural health centre),CR (older),F,40-64,0.034,0,0
+C01162,2026-12,Site C (rural health centre),CR (older),M,40-64,0.004,0,0
+C01163,2026-12,Site B (district hospital),Portable DR,F,65+,0.139,0,0
+C01164,2026-12,Site C (rural health centre),CR (older),F,40-64,0.062,0,0
+C01165,2026-12,Site C (rural health centre),CR (older),M,65+,0.023,0,1
+C01166,2026-12,Site B (district hospital),CR (older),M,40-64,0.005,0,0
+C01167,2026-12,Site C (rural health centre),Portable DR,F,18-39,0.002,0,0
+C01168,2026-12,Site C (rural health centre),CR (older),M,40-64,0.034,0,0
+C01169,2026-12,Site C (rural health centre),CR (older),M,18-39,0.003,0,0
+C01170,2026-12,Site A (teaching hospital),DR (digital),M,40-64,0.003,0,0
+C01171,2026-12,Site C (rural health centre),CR (older),M,18-39,0.008,0,0
+C01172,2026-12,Site C (rural health centre),CR (older),M,18-39,0.788,1,1
+C01173,2026-12,Site A (teaching hospital),DR (digital),F,40-64,0.885,1,1
+C01174,2026-12,Site B (district hospital),DR (digital),F,40-64,0.016,0,0
+C01175,2026-12,Site B (district hospital),CR (older),M,40-64,0.006,0,0
+C01176,2026-12,Site A (teaching hospital),Portable DR,M,18-39,0.024,0,0
+C01177,2026-12,Site A (teaching hospital),DR (digital),M,40-64,0.006,0,0
+C01178,2026-12,Site C (rural health centre),Portable DR,M,40-64,0.056,0,1
+C01179,2026-12,Site B (district hospital),DR (digital),M,18-39,0.020,0,0
+C01180,2026-12,Site B (district hospital),DR (digital),F,40-64,0.003,0,0
+C01181,2026-12,Site A (teaching hospital),Portable DR,M,18-39,0.256,0,0
+C01182,2026-12,Site A (teaching hospital),DR (digital),M,40-64,0.005,0,0
+C01183,2026-12,Site B (district hospital),CR (older),F,40-64,0.638,1,1
+C01184,2026-12,Site B (district hospital),DR (digital),F,18-39,0.010,0,0
+C01185,2026-12,Site A (teaching hospital),DR (digital),M,65+,0.008,0,0
+C01186,2026-12,Site B (district hospital),DR (digital),F,40-64,0.016,0,0
+C01187,2026-12,Site A (teaching hospital),Portable DR,F,65+,0.067,1,1
+C01188,2026-12,Site B (district hospital),CR (older),M,18-39,0.102,0,0
+C01189,2026-12,Site A (teaching hospital),DR (digital),F,18-39,0.499,1,1
+C01190,2026-12,Site B (district hospital),CR (older),M,65+,0.038,0,0
+C01191,2026-12,Site B (district hospital),DR (digital),M,40-64,0.311,0,0
+C01192,2026-12,Site A (teaching hospital),Portable DR,F,65+,0.030,0,0
+C01193,2026-12,Site B (district hospital),CR (older),F,40-64,0.063,0,1
+C01194,2026-12,Site B (district hospital),DR (digital),M,40-64,0.015,0,0
+C01195,2026-12,Site B (district hospital),CR (older),M,18-39,0.048,0,0
+C01196,2026-12,Site B (district hospital),CR (older),M,40-64,0.794,1,1
+C01197,2026-12,Site C (rural health centre),CR (older),M,65+,0.934,1,0
+C01198,2026-12,Site C (rural health centre),CR (older),F,65+,0.062,0,0
+C01199,2026-12,Site A (teaching hospital),Portable DR,M,40-64,0.053,0,0
+C01200,2026-12,Site C (rural health centre),CR (older),M,65+,0.009,0,0
