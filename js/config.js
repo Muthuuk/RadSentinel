@@ -1,7 +1,7 @@
 /* config.js - settings the app owner can change without touching the code. */
 window.APP_CONFIG = {
   appName: "RadSentinel",
-  version: "1.0.0",
+  version: "1.0.1",
   brand: "#0B3C49",
   // Shared Microsoft Form used to evaluate all the AI agent apps; this app is pre-selected.
   // Add "RadSentinel" as a choice in the form's "Which app" question so the pre-selection works.
