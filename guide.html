@@ -3,7 +3,7 @@
 <title>RadSentinel - User guide</title><link rel="stylesheet" href="css/style.css">
 <style>:root{--brand:#0B3C49;--brand-2:#0E6655;}</style></head>
 <body>
-<header class="top"><div><h1>RadSentinel - User guide</h1><p>From chest X-ray to signed report: pattern intelligence, safe abstention, report safety and Accuracy by Design, with every Trust-Sentinel stage built in</p></div>
+<header class="top"><div><h1>RadSentinel - User guide</h1><p>From chest X-ray to signed report: pattern intelligence, safe abstention, a provenance ledger, report safety and Accuracy by Design, with every Trust-Sentinel stage built in</p></div>
 <nav class="top-actions"><a class="btn3d gold" href="index.html">Open the app</a><a class="btn3d light" href="feedback.html">Give feedback</a></nav></header>
 <div class="page">
 <div class="banner"><b>Please read:</b> RadSentinel is a research prototype for teaching, evaluation and pilot planning. It checks written reports and AI results and, from version 2.0, can analyse a chest X-ray with an open research model that runs entirely in your browser. It is not a medical device, its image AI is not validated for clinical use, and a named radiologist always makes the final decision. Use made-up examples or the built-in demo images only.</div>
@@ -19,6 +19,7 @@
 <li>Tick the box on the welcome screen and press <b>Continue</b>.</li>
 <li>Press <b>&#9654; Guided tour</b>. It walks through a wrong-side error, a missed bleed, an AI-drafted report, the AI-versus-radiologist check, the accuracy monitor, the audit trail and then the trust stages.</li>
 <li>On <b>I. Image to draft report</b>, pick a demo X-ray and press <b>Analyse the demo image</b>. Try the rotated, document and colour test images too, to see them refused.</li>
+<li>Open <b>B. Provenance ledger</b> to see the image, AI result and signed report recorded as fingerprints; verify the demo file, withdraw consent or show what tampering looks like.</li>
 <li>On <b>R1. Report check</b>, load each made-up example and see what is found.</li>
 <li>On <b>R3. Accuracy monitor</b>, load the made-up 1,200-case sample and look at the release gates.</li>
 <li>Press <b>Export report</b> to download everything as one HTML page, and please <b>Give feedback</b>.</li>
@@ -45,7 +46,29 @@
 <p><b>Versions and integrity.</b> Five parts of the image AI carry their own version number and SHA-256 fingerprint: the model, the image preparation, the thresholds and pattern rules, the reference library and the report templates (<code>data/imaging/versions.json</code>). The app checks every fingerprint before it runs and refuses a changed or damaged file, and all five versions are written to the audit trail with every result. This protects against damaged, partly updated or accidentally changed files; it cannot protect against someone who is able to change every file on the web host, including the version list. Outside libraries are stored inside the app with fixed versions, listed in <code>sbom.json</code> (a software bill of materials).</p>
 <p><b>What v2.0 does not do.</b> It does not connect to hospital imaging or reporting systems, provide user accounts or permissions, measure the heart-to-chest ratio, or read CT, MRI or ultrasound; choosing a role on tile I changes the screen only and is not a security control. These are planned for later phases with a hospital-controlled service (see <code>js/interfaces.js</code>). The TorchXRayVision weights are for research and teaching only; a commercially licensable model would be needed before any paid use, and a documented regulatory assessment (CDSCO, MHRA, EU MDR and the EU AI Act) before any clinical pilot.</p>
 
-<h2 id="radiology">4. The radiology agents (tiles R1-R4)</h2>
+<h2 id="ledger">4. The provenance ledger (tile B, new in v3.0)</h2>
+<p>Version 3.0 adds a <b>permissioned ledger</b>: a shared record kept by a fixed set of known organisations, here two hospitals and an independent auditor. It links the whole life of one study, from consent to the signed report, so that later anyone with the right receipt can check that nothing was changed. This section explains what it records, how to use it, what it proves and, just as important, what it does not.</p>
+<h3>What is recorded, and what is not</h3>
+<p>Four kinds of evidence are recorded for each study. The <b>image</b> gets two fingerprints: one of the file and one of the decoded pixels in a fixed canonical form (called rs-px-1). Two are needed because a hospital system may re-save a DICOM file with a new header, which changes the file but not the picture, while any change to the picture itself changes the pixel fingerprint. The <b>AI analysis</b> gets a fingerprint of its result (scores, decision to draft, abstain or refuse, and the reasons) together with the five artefact versions that produced it. The <b>signed report</b> gets fingerprints of its text and of its FHIR file, signed with the radiologist's own key. <b>Consent and access</b> events record the purpose (care, research or teaching), the receiving organisation, the scope and any expiry date.</p>
+<p>Every fingerprint is <b>salted</b>: a secret random value is mixed in before hashing, and the salt stays in your browser's vault. So the same X-ray in two studies gives two unrelated fingerprints, and the ledger alone reveals nothing about an image or report. Names, images and report text never go on the ledger; studies are known only by random tokens and radiologists by pseudonyms.</p>
+<h3>Using tile B</h3>
+<ol>
+<li>Analyse an image in tile I. A demo consent for care is recorded automatically (clearly marked as demo), followed by an access check, the image fingerprints and the AI result. A "Provenance ledger" card at the end of tile I shows the block numbers.</li>
+<li>Sign the draft. The report is signed with a certificate issued to your (made-up) name by Hospital A and recorded as version 1. Signing again records version 2, linked to version 1; nothing is ever overwritten.</li>
+<li>Open tile B. <b>B1</b> shows the three nodes; take one offline and blocks are still final with 2 of 3, take two offline and nothing can be recorded. <b>B2</b> lets you record more consents, request access as another organisation, withdraw consent or erase the study. <b>B3</b> verifies an image file, a saved FHIR report or pasted report text. <b>B4</b> lists the blocks, verifies the whole chain and shows what tampering looks like on a copy.</li>
+</ol>
+<h3>The rules every node applies</h3>
+<p>A block is final only when two of the three nodes have endorsed it, and each node first checks every record against the same rules. A rule-breaking record never gets into a block, whoever proposes it. An image or analysis needs an active consent for care. An analysis must cite five approved artefact versions, and a retired version is refused, which stops a quiet rollback. A report must cite the image and analysis of the same study, carry a valid radiologist signature from an unrevoked certificate and follow the version order. Access requests are always recorded, together with the decision. Model approvals, key changes and node changes need the signatures of two different organisations.</p>
+<h3>What a match proves, and what it does not</h3>
+<p>A match proves that the item you hold is the same as the one recorded at that block, that the record has not been changed since, and that a majority of the organisations endorsed it. It does <b>not</b> prove that the image belongs to the right patient, that the AI was right, that a consent was informed or legally valid, or who a pseudonymous signer is in the real world. Times are the clock of the node that proposed the block ("locally asserted"); the other nodes only check that it is within 60 seconds of their own clocks, so a pilot would need a trusted timestamp service.</p>
+<p><b>JPEG images.</b> Lossless images (PNG and uncompressed DICOM) gave the same pixel fingerprint in Chromium, Python and Node. JPEG decoders can differ slightly: Chromium and Python (both using libjpeg-turbo) agreed, but a different JavaScript decoder did not. For JPEGs, rely on the file fingerprint, or use the same decoder everywhere.</p>
+<p><b>Withdrawal and erasure.</b> Withdrawing consent works forwards only: later access and new work are refused, and the refusals are recorded, while earlier records stay checkable. If an access request and a withdrawal arrive at the same moment, the order in the block decides, and every node reaches the same answer. Erasing a study destroys its key in the vault (called crypto-shredding). After that, nobody can check its fingerprints, which is intended, but the chain itself still verifies. The study's pseudonymous token, record types and times remain, so a real deployment still needs a data protection impact assessment, and any receipts already handed out must be recalled.</p>
+<h3>The browser demonstrator and the test network</h3>
+<p>In the browser, the three organisations are <b>simulated in one tab</b>, with one clock and one administrator. This shows the rules, signatures and proofs, but it is not a distributed system. To measure real behaviour, <code>tools/ledger_node.js</code> runs each node as a separate process with its own key file, and the nodes talk over HTTP. They still run on one machine. <code>tools/ledger_experiments.js</code> runs the measurements and writes <code>data/ledger/experiment_results.json</code>, and <code>tools/ledger_browser_checks.py</code> repeats the key checks in Chromium.</p>
+<p>On that network, a record took a median of 22 ms to be final on all three nodes, and the network handled about 530 records a second. With one node stopped, about one block in three waited for the 0.6-second leader timeout. In 1,026 generated alterations, the pixel fingerprint caught every change to the picture and raised no false alarm on 145 harmless re-savings. Checking a 100,000-record ledger from scratch took 34 seconds.</p>
+<p>Simpler designs were compared on the same attacks. A single organisation's hash chain (the R4 audit trail) or signed records cannot stop the operator from rewriting and re-signing. A hash chain whose latest fingerprint is regularly sent to an outside party does catch that, and the ledger extends the same idea to several organisations that each check the rules. Two of the three organisations acting together can still endorse a false block. That is not prevented: only the honest third node's copy shows it. With three nodes, the design tolerates one node going down and detects one node that signs two different blocks, but it is not Byzantine fault tolerant; that would need at least four nodes.</p>
+
+<h2 id="radiology">5. The radiology agents (tiles R1-R4)</h2>
 <h3>&#x1FA7B; R1. Report check</h3>
 <p>Paste a report (made-up only), fill in the examination, the side requested, the patient's sex and age, whether an earlier scan exists and whether an AI drafted the text. The agent first splits the report into its parts - clinical question, technique, comparison, findings and conclusion (impression). It then finds each finding from a built-in list (for example pneumothorax, bleeding in the head, stroke, pulmonary embolism, free air in the abdomen, a misplaced tube, a fracture, a mass, a lung nodule or an aortic aneurysm) and reads the words around it. "No pneumothorax" counts as <i>absent</i>; "a fracture cannot be excluded" as <i>uncertain</i>. This is a simple version of a well-known method called NegEx.</p>
 <p>It then applies plain rules, each with a code so you can trace it: <b>L</b> wrong side (findings say left, conclusion says right; or the request was for the left knee but the report only mentions the right); <b>C</b> consistency (a serious finding missing from the conclusion, a conclusion saying "normal" when the findings do not, or a finding that appears only in the conclusion); <b>M</b> measurements (sizes that differ, or differ ten-fold - usually mm and cm mixed up); <b>P</b> patient match (female anatomy in a male patient, or chest anatomy in a head scan report); <b>F</b> follow-up (a measured lung nodule or aortic aneurysm with no advice, with a teaching summary of the Fleischner 2017 and NHS screening size bands); <b>U</b> hedged serious findings; <b>A</b> AI-drafted text (a comparison with an earlier scan that does not exist, hidden instructions, chatbot wording); <b>D</b> personal identifiers in the text (Aadhaar numbers checked with their Verhoeff check digit, ABHA IDs, hospital numbers, mobile numbers, NHS numbers); and <b>K</b> communication.</p>
@@ -58,7 +81,7 @@
 <h3>&#x1F517; R4. Audit trail</h3>
 <p>Every check, comparison, accuracy run and sign-off is written to a chain. Each entry carries a SHA-256 fingerprint (a 64-character code that changes completely if one letter changes) of itself and of the entry before it, so any later edit or deletion breaks the chain. Download it to keep it; load a downloaded trail to check nothing was changed; press "Show what tampering looks like" to see a broken chain on a copy.</p>
 
-<h2 id="describe">5. Describing your own AI system</h2>
+<h2 id="describe">6. Describing your own AI system</h2>
 <p>Every agent works from the one description you give on tile 1, so the results are only as good as that description. It takes about 15 minutes. You do not need to upload anything - answering the questions honestly is enough. This section explains how to do it well.</p>
 
 <h3>Before you start: gather five things</h3>
@@ -119,7 +142,7 @@
 <li>Assessing once and never again.</li>
 </ul>
 
-<h2>6. The trust tiles (Trust-Sentinel stages)</h2>
+<h2>7. The trust tiles (Trust-Sentinel stages)</h2>
 <p>Each tile is a large 3D button. The <b>Agent trace</b> on the right records every step the agents take: <b>Perceive</b> (what they read), <b>Plan</b> (what they decided to do), <b>Act</b> (what they worked out), <b>Check</b> (the tests they ran) and <b>Explain</b> (their reasons).</p>
 
 <h3>🧭 1. System to assess</h3>
@@ -181,10 +204,10 @@
 <h3>🧪 Google Colab notebook</h3>
 <p>The <b>Explore in Google Colab</b> buttons open a free online notebook that runs in your browser - no installation. It runs the app's own report check on the six made-up reports, recomputes every accuracy measure independently with scikit-learn (and shows how recalibration fixes over-confident scores), confirms the audit fingerprints, then runs the trust agents for four example systems, draws the V model as a heat map, builds a made-up biased risk model to show why one threshold for everyone can be unfair (and why fixing one fairness measure can break another), repeats the k-anonymity steps with an extra l-diversity check, and trains a machine-learning model to hunt for attacks in the access log. Press <b>Runtime → Run all</b>.</p>
 
-<h2>7. How the agents work together</h2>
+<h2>8. How the agents work together</h2>
 <p>All the agents read the same description of the system, so their answers are consistent. The radiology agents add live evidence: the report check and AI comparison pass their serious problems to the action plan, the accuracy monitor passes failed gates to the risk register, and everything is written to the audit trail. The AI security and cyber agents pass their high-rated threats to the risk agent, which adds them to the register. The ethics and privacy agents share safeguards with the trust agent, and the V-model view places every one of them in the life cycle. The orchestrator then combines every finding into one plan. This mirrors how a real assurance team works - clinical safety, information governance and cyber security each look at the system, then agree one set of actions - but in seconds rather than weeks, and with the reasoning visible.</p>
 
-<h2>8. Limits you must know</h2>
+<h2>9. Limits you must know</h2>
 <ul>
 <li>The knowledge base (<code>js/knowledge.js</code>) is a <b>plain-language summary</b> of public frameworks written for teaching and research. It is incomplete, may go out of date, and is <b>not legal, regulatory or security advice</b>.</li>
 <li>The agents are transparent rule-based and statistical programs. They do not use a large language model, so they cannot invent findings - but they also only know what is in the knowledge base.</li>
@@ -194,10 +217,11 @@
 <li>The follow-up advice is a simplified teaching summary of the Fleischner 2017 and NHS AAA screening size bands. Always check the full guideline and the patient's own risk.</li>
 <li>The accuracy monitor is only as good as the "truth" column. Define the reference standard before collecting data.</li>
 <li>In this prototype the audit trail lives in the browser for one session; download it to keep it. A hospital deployment needs a server-side, write-once store.</li>
+<li>The provenance ledger (tile B) is a <b>simulated, single-browser demonstrator</b>: its three organisations share one tab, one clock and keys made on the spot. Its times are not trusted timestamps, its pseudonyms are not verified identities, and a matching fingerprint does not show that an image belongs to the right patient or that the AI or the report was right. Two of the three organisations acting together could endorse a false block; only the third organisation's own copy would show it.</li>
 <li>The reports, cases, access log and chatbot example are made-up. Do not enter real reports, security logs or patient data.</li>
 </ul>
 
-<h2>9. Questions</h2>
+<h2>10. Questions</h2>
 <h3>Why does my own clinical AI prototype score "low"?</h3><p>Because trust is earned through external validation, a clinical safety case and regulatory work, which prototypes have not done yet. The value is in the list of what to do next.</p>
 <h3>Can I change the rules or weights?</h3><p>Yes. Everything the agents know is in <code>js/knowledge.js</code> as readable data, so a local team can add its own policies.</p>
 <h3>Is any data sent away?</h3><p>No. Everything, including uploaded log files, stays in your browser.</p>

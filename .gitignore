@@ -5,3 +5,5 @@ __pycache__/
 model/output/
 tests/_out/
 .eval_tmp/
+node_modules/
+data/ledger/_runs/

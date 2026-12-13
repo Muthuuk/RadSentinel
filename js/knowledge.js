@@ -104,6 +104,13 @@
     { id: "artefactVersions", text: "Model, preparation, thresholds, reference library and templates versioned separately and logged with every result", dim: "G", w: 2, group: "Image AI", phase: "BLD" },
     { id: "refLibrary", text: "Governed reference library: recorded source and licence, de-duplicated, misleading-match warning", dim: "A", w: 1, group: "Image AI", phase: "DES" },
     { id: "sbom", text: "Software bill of materials with pinned, locally stored libraries", dim: "S", w: 1, group: "Image AI", phase: "BLD" },
+    // v3.0 provenance ledger (blockchain) safeguards
+    { id: "provAnchor", text: "Image, AI result and signed report fingerprints recorded on a ledger kept by several organisations (salted, never the data itself)", dim: "G", w: 2, group: "Provenance ledger", phase: "BLD" },
+    { id: "multiEndorse", text: "Each block endorsed by a majority of independent organisations, every record checked against the rules first", dim: "S", w: 2, group: "Provenance ledger", phase: "DES" },
+    { id: "radSignature", text: "Reports signed with the radiologist's own key and certificate, separate from the organisations' endorsements; revocation recorded", dim: "G", w: 2, group: "Provenance ledger", phase: "DES" },
+    { id: "consentLedger", text: "Consent by purpose, recipient, scope and expiry checked before every access; withdrawals and refusals recorded", dim: "P", w: 2, group: "Provenance ledger", phase: "DES" },
+    { id: "cryptoShred", text: "Erasure by destroying a study's key (crypto-shredding), with receipts recalled and the loss of verifiability documented", dim: "P", w: 2, group: "Provenance ledger", phase: "OPS" },
+    { id: "keyCustody", text: "Key custody: hardware or smart-card keys, rotation and compromise procedures, node enrolment and removal recorded", dim: "S", w: 2, group: "Provenance ledger", phase: "OPS" },
   ];
 
   // Controls that only matter when the system has a given feature. Missing ones are "not applicable".
@@ -131,6 +138,8 @@
     // Image AI safeguards apply when an imaging system uses machine learning on the images themselves.
     imgQualityGate: IMG, dicomCheck: IMG, abstention: IMG, patternRules: IMG, heatmapLabel: IMG, evidenceDraft: IMG, criticalConfirm: IMG,
     automationBias: IMG, modelIntegrity: IMG, artefactVersions: IMG, refLibrary: IMG, sbom: IMG,
+    // provenance ledger safeguards apply when the system stores records on a blockchain
+    provAnchor: (p) => !!p.blockchain, multiEndorse: (p) => !!p.blockchain, radSignature: (p) => !!p.blockchain && !!p.imaging, consentLedger: (p) => !!p.blockchain, cryptoShred: (p) => !!p.blockchain, keyCustody: (p) => !!p.blockchain,
   };
 
   // Life-cycle phases of the V model: the left arm specifies and builds, the right arm checks each level.
@@ -249,7 +258,7 @@
     { id: "H11", name: "Software, model or device goes out of date or loses support", sev: 3, likely: 3, controls: ["lifecycle", "patching", "supplier", "versioning"], when: () => true },
     { id: "H12", name: "Falls out of line with a new law, standard or guidance", sev: 3, likely: 3, controls: ["owner", "regClass", "dpia", "safetyCase"], when: () => true },
     { id: "H13", name: "Connected medical device or sensor is tampered with or fails", sev: 5, likely: 2, controls: ["auth", "patching", "pentest", "fallback", "monitor"], when: (p) => p.iot },
-    { id: "H14", name: "Personal data written to a blockchain cannot be corrected or erased", sev: 4, likely: 3, controls: ["minimise", "pseudo", "dpia", "rights"], when: (p) => p.blockchain },
+    { id: "H14", name: "Personal data written to a blockchain cannot be corrected or erased", sev: 4, likely: 3, controls: ["minimise", "pseudo", "dpia", "rights", "cryptoShred"], when: (p) => p.blockchain },
     // Radiology hazards (Accuracy by Design)
     { id: "R1", name: "Wrong side or wrong patient in a radiology report", sev: 5, likely: 2, controls: ["reportCheck", "humanSignoff", "auditLog"], when: (p) => p.imaging },
     { id: "R2", name: "Critical finding not communicated in time", sev: 5, likely: 3, controls: ["criticalComm", "reportCheck", "auditLog"], when: (p) => p.imaging && p.purpose !== "education" },
@@ -266,7 +275,13 @@
     { id: "R12", name: "A similar-looking reference case is taken as the diagnosis", sev: 3, likely: 2, controls: ["refLibrary", "explain"], when: IMG },
     { id: "R13", name: "Wrong earlier study used for comparison", sev: 3, likely: 2, controls: ["dicomCheck", "humanSignoff"], when: IMG },
     { id: "R14", name: "Model used outside the population it was trained on", sev: 4, likely: 3, controls: ["abstention", "localValidation", "subgroupAcc"], when: IMG },
-    { id: "R15", name: "Silent change to the model, thresholds or reference library", sev: 4, likely: 2, controls: ["modelIntegrity", "artefactVersions", "sbom"], when: IMG },
+    { id: "R15", name: "Silent change to the model, thresholds or reference library", sev: 4, likely: 2, controls: ["modelIntegrity", "artefactVersions", "sbom", "provAnchor"], when: IMG },
+    // v3.0 provenance ledger hazards
+    { id: "B1", name: "False assurance: a matching fingerprint is read as proof the AI or the report was right", sev: 4, likely: 3, controls: ["explain", "training", "humanSignoff"], when: (p) => !!p.blockchain },
+    { id: "B2", name: "Signing or node key lost or stolen", sev: 4, likely: 2, controls: ["keyCustody", "radSignature", "incidentPlan"], when: (p) => !!p.blockchain },
+    { id: "B3", name: "Two organisations collude to rewrite the ledger", sev: 4, likely: 1, controls: ["multiEndorse", "auditLog", "keyCustody"], when: (p) => !!p.blockchain },
+    { id: "B4", name: "Patients re-identified from ledger metadata (token, times, organisations)", sev: 4, likely: 2, controls: ["minimise", "pseudo", "cryptoShred", "dpia"], when: (p) => !!p.blockchain },
+    { id: "B5", name: "Access granted in the moment before a consent withdrawal is recorded", sev: 3, likely: 3, controls: ["consentLedger", "auditLog"], when: (p) => !!p.blockchain },
   ];
 
   /* Regulations: obligations by jurisdiction. `when` limits an item to systems it applies to;
@@ -276,7 +291,8 @@
   // Every safeguard either PREVENTS a problem, DETECTS it, or CORRECTS it afterwards. A good set has all three.
   const CONTROL_TYPE = {};
   ["monitor", "feedback", "uncertainty", "pentest", "auditLog", "bias", "valInternal", "deidTest"].forEach((id) => (CONTROL_TYPE[id] = "detect"));
-  ["fallback", "incidentPlan", "backups", "rights", "optOut"].forEach((id) => (CONTROL_TYPE[id] = "correct"));
+  ["fallback", "incidentPlan", "backups", "rights", "optOut", "cryptoShred"].forEach((id) => (CONTROL_TYPE[id] = "correct"));
+  ["provAnchor", "multiEndorse"].forEach((id) => (CONTROL_TYPE[id] = "detect"));
   const controlType = (id) => CONTROL_TYPE[id] || "prevent";
 
   // Knock-on (cascading) links: when risk FROM happens it makes risk TO more likely.
@@ -320,6 +336,9 @@
 
   // Key risk indicators: an early-warning sign to watch, the person who watches it, and how often it is reviewed.
   const KRI = {
+    B2: ["Signing certificates revoked or node keys rotated after a suspected loss", "any one unplanned rotation", "Information security lead"],
+    B3: ["Fork alarms or blocks refused by the auditor's node", "any one", "Independent auditor"],
+    B5: ["Accesses granted within one block of a consent withdrawal for the same study", "any one", "Data protection officer"],
     H1: ["Share of AI answers changed by clinicians, from the audit of signed-off cases", "above 10% in a month", "Clinical safety officer"],
     H2: ["Red-flag cases the AI did not flag, from incident reports and case review", "any one case", "Clinical safety officer"],
     H3: ["Gap in sensitivity between patient groups at each re-test", "10 points or more", "Clinical lead"],
@@ -446,10 +465,11 @@
    * purpose: education | triage | monitoring | treatment;  users: patients | clinicians | both
    * models: rules / ml / llm;  data: none | pseudonymised | identifiable;  deploy: browser | server | ehr */
   const PROFILES = {
-    "RadSentinel report safety agent (this app, research prototype)": { purpose: "triage", users: "clinicians", models: ["rules", "ml"], data: "none", deploy: "browser", imaging: true, imageAI: true, agentic: false, rag: false,
+    "RadSentinel report safety agent (this app, research prototype)": { purpose: "triage", users: "clinicians", models: ["rules", "ml"], data: "none", deploy: "browser", imaging: true, imageAI: true, blockchain: true, agentic: false, rag: false,
       controls: ["valInternal", "explain", "humanSignoff", "modelCard", "versioning", "feedback", "hardRules", "uncertainty", "auditLog", "https", "minimise", "pseudo", "consent",
         "reportCheck", "deferBand", "criticalComm", "thresholdSet", "calibration", "subgroupAcc", "sampleSize", "discrepancyReview",
-        "imgQualityGate", "dicomCheck", "abstention", "patternRules", "heatmapLabel", "evidenceDraft", "criticalConfirm", "automationBias", "modelIntegrity", "artefactVersions", "refLibrary", "sbom"] },
+        "imgQualityGate", "dicomCheck", "abstention", "patternRules", "heatmapLabel", "evidenceDraft", "criticalConfirm", "automationBias", "modelIntegrity", "artefactVersions", "refLibrary", "sbom",
+        "provAnchor", "multiEndorse", "radSignature", "consentLedger", "cryptoShred"] },
     "Example: chest X-ray AI triage in a public hospital (made-up)": { purpose: "triage", users: "clinicians", models: ["ml"], components: ["Medical imaging AI (radiology)"], data: "identifiable", deploy: "ehr", imaging: true, agentic: false, rag: false,
       controls: ["valInternal", "https", "auth", "roles", "patching", "thresholdSet", "regClass"] },
     "Example: large language model that drafts radiology reports (made-up)": { purpose: "triage", users: "clinicians", models: ["llm"], components: ["OpenAI (ChatGPT, GPT models)"], data: "identifiable", deploy: "server", imaging: true, agentic: false, rag: true,

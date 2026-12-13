@@ -7,7 +7,8 @@
  *           rates (automation-bias watch)
  *
  * Everything runs in this browser tab. The audit trail records the image FILE's SHA-256 and the five artefact versions,
- * never the image, its pixels or its fingerprint. app.js calls RadImagingUI.bind(...) to share its state and audit log.
+ * never the image or its pixels. v3.0: after analysis and at sign-off, tile I calls the provenance ledger (ledger_app.js),
+ * which records only salted fingerprints. app.js calls RadImagingUI.bind(...) to share its state and audit log.
  */
 (function (global) {
   "use strict";
@@ -60,16 +61,23 @@
   async function decodeToGray(bytes, name) {
     let dicom = null, img;
     const isDicom = /\.dcm$/i.test(name) || (bytes.length > 132 && bytes[128] === 68 && bytes[129] === 73 && bytes[130] === 67 && bytes[131] === 77);
+    let canonPx = null; // v3.0: canonical pixel bytes (rs-px-1) for the ledger's pixel fingerprint
+    const PV = global.RadProvenance;
     if (isDicom) {
       const r = I.readDicom(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength));
       dicom = r.meta;
-      if (r.gray) img = Object.assign({ colour: 0 }, r.gray);
+      if (r.gray) { img = Object.assign({ colour: 0 }, r.gray); if (PV) canonPx = PV.pixelsFromDicom(bytes); }
       else {
         img = await bitmapToGray(new Blob([r.jpeg], { type: "image/jpeg" }));
+        if (PV) canonPx = PV.pixelsFromRGBA(img.rgba, img.w, img.h, dicom.photometric || "MONOCHROME2");
         if (dicom.invert) img.gray = img.gray.map((v) => 255 - v);
       }
-    } else img = await bitmapToGray(new Blob([bytes], { type: /\.png$/i.test(name) ? "image/png" : "image/jpeg" }));
-    return { img, dicom };
+    } else {
+      img = await bitmapToGray(new Blob([bytes], { type: /\.png$/i.test(name) ? "image/png" : "image/jpeg" }));
+      if (PV) canonPx = PV.pixelsFromRGBA(img.rgba, img.w, img.h);
+    }
+    delete img.rgba;
+    return { img, dicom, canonPx };
   }
   async function bitmapToGray(blob) {
     let bmp;
@@ -78,7 +86,7 @@
     const c = document.createElement("canvas"); c.width = bmp.width; c.height = bmp.height;
     const g = c.getContext("2d", { willReadFrequently: true }); g.drawImage(bmp, 0, 0);
     const d = g.getImageData(0, 0, bmp.width, bmp.height).data;
-    return I.toGray(d, bmp.width, bmp.height);
+    return Object.assign(I.toGray(d, bmp.width, bmp.height), { rgba: d });
   }
   /** Grey pixels -> a data URL for display (never stored or sent). */
   function grayURL(img, maxSide) {
@@ -98,6 +106,7 @@
     c.hash = await I.sha256Bytes(bytes);
     const dec = await decodeToGray(bytes, name);
     c.img = dec.img; c.dicom = dec.dicom; c.stats = I.stats(c.img.gray);
+    if (!opts.prior) c.canonPx = dec.canonPx;
     c.quality = I.qualityChecks(c.img, { fileHash: c.hash, seenHashes: st.seen }).concat(I.dicomChecks(c.dicom));
     c.view = c.dicom && c.dicom.view ? c.dicom.view : null;
     st.seen.add(c.hash);
@@ -207,8 +216,12 @@
         log("Image analysed (I1-I4)", `${c.name} (file sha256 ${c.hash.slice(0, 16)}...): ${c.findings.filter((f) => f.band === "likely").map((f) => f.word).join(", ") || "no likely finding"}; patterns ${c.pattern.patterns.map((x) => x.id).join(",") || "none"}${c.pattern.unexpected.length ? "; unexpected " + c.pattern.unexpected.map((x) => x.id).join(",") : ""}; novelty ${c.novelty.score.toFixed(3)}/${c.novelty.threshold}; decision ${c.decision.abstain ? "ABSTAIN" : "draft"}; versions: ${M.art.versionLine}`);
         if (!c.decision.abstain) makeDraft(c);
       }
+      // v3.0: record consent (demo), an access check, the image and the AI result on the provenance ledger (tile B)
+      let lk = null;
+      if (global.RadLedgerUI) { try { lk = await global.RadLedgerUI.onAnalysed(c, inp.bytes); } catch (e) { lk = null; Core.trace("Check", "Provenance ledger: " + e.message, "alert"); } }
       status.innerHTML = "";
       show(c);
+      const lc = lk && global.RadLedgerUI.caseCard(lk); if (lc && $("#im_out")) $("#im_out").append(lc);
     } catch (e) {
       if (!e.integrity) status.innerHTML = `<div class="result red">${esc(e.message || String(e))}</div>`;
     }
@@ -392,6 +405,13 @@
       if (v === "present" && x.band === "uncertain") addR5({ kind: "Uncertain critical finding confirmed present", detail: `${x.name}: AI score ${x.p.toFixed(2)}.`, severity: "not classified" });
     });
     st.signed = { kind, decision, name, time: e.time, seq: e.seq, text, fin, conf, reject };
+    const signedNow = st.signed;
+    if (!reject && global.RadLedgerUI) {
+      global.RadLedgerUI.onSigned(c, signedNow, fhirFor(signedNow, c)).then((r) => {
+        const o = $("#sg_out"); if (!o || !r) return;
+        o.append(h("div", { class: "result " + (r.ok ? "green" : "red"), html: r.ok ? `<p>${pill("green", "On the ledger")} Report version ${r.version} recorded at block ${r.block}, signed with the radiologist certificate of <code>${esc(r.pseud)}</code> (a pseudonym) and endorsed by ${esc(r.endorsers.join(", "))}. Open tile B to verify the saved report.</p>` : `<p>${pill("red", "Not recorded on the ledger")} ${esc(r.reason)}</p><p class="hint">The ledger refuses new work on a study whose consent was withdrawn or which was erased.</p>` }));
+      }).catch((err) => Core.trace("Check", "Provenance ledger: " + err.message, "alert"));
+    }
     if (!reject) {
       const rn = "Signed report from the uploaded image (tile I)";
       global.RadSamples.REPORTS[rn] = { text, ctx: { exam: "chest x-ray", prior: !!(c.priorCmp && c.priorCmp.ok) }, ai: global.RadSamples.REPORTS["AI draft from the uploaded image (tile I)"].ai };
@@ -415,10 +435,14 @@
     log("Signed report exported", "PDF (print)");
   }
   function alertBox(t) { const o = $("#sg_out"); if (o) o.append(h("div", { class: "result amber" }, t)); }
+  /** The FHIR-shaped report for a signed report: the same object is saved and (as a commitment) put on the ledger. */
+  function fhirFor(s, c) {
+    const imp = s.fin.impression.split("\n").filter(Boolean).join(" ");
+    return W.toFHIR({ status: "final", text: s.text, conclusion: imp, radiologist: s.name, time: s.time, versions: M.art.versionLine, imageHash: c.hash, aiAssisted: `AI-drafted (${s.kind}) and signed by a person` });
+  }
   function saveFHIR(s) {
     const c = S().cur;
-    const imp = s.fin.impression.split("\n").filter(Boolean).join(" ");
-    const obj = W.toFHIR({ status: "final", text: s.text, conclusion: imp, radiologist: s.name, time: s.time, versions: M.art.versionLine, imageHash: c.hash, aiAssisted: `AI-drafted (${s.kind}) and signed by a person` });
+    const obj = fhirFor(s, c);
     const blob = new Blob([JSON.stringify(obj, null, 2)], { type: "application/fhir+json" });
     const a = h("a", { href: URL.createObjectURL(blob), download: "RadSentinel_DiagnosticReport.json" }); document.body.append(a); a.click(); a.remove();
     log("Signed report exported", "FHIR-shaped DiagnosticReport (saved locally, not sent)");
@@ -536,6 +560,7 @@
 
   // _analyse is used by tools/browser_checks.py to measure refusal and abstention rates with the real pipeline
   const api = { bind: (c) => { ctx = c; }, renderImage, renderDiscrepancy, findingsForOrchestrator, imageAccuracy, DEMOS,
+    _canonPixels: async (bytes, name) => { const d = await decodeToGray(bytes, name); if (!d.canonPx) throw new Error("no pixels"); return d.canonPx; },
     _analyse: async (bytes, name) => { await ensureModel(null); const c = await analyseFile(bytes, name); return { refused: !!c.refused, abstain: !!(c.decision && c.decision.abstain), quality: c.quality.filter((q) => q.status !== "pass").map((q) => q.id + " " + q.status), reasons: c.decision ? c.decision.reasons : [] }; } };
   global.RadImagingUI = api;
 })(typeof window !== "undefined" ? window : globalThis);

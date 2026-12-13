@@ -11,6 +11,10 @@
  *   Worklist          who reads which study         not available in v2.0       later: RIS worklist with priorities
  *   Identity          who is using the tool         role choice only (NOT a security control)   later: hospital single sign-on with role-based access
  *   AuditStore        where the audit trail lives   this tab (download to keep) later: central, append-only, backed up
+ *   LedgerService     the provenance ledger (v3.0)  three simulated nodes in this tab (js/ledger.js); a separate-process
+ *                                                   test network (tools/ledger_node.js)   later: one node per organisation,
+ *                                                   e.g. Hyperledger Fabric with the same record types and rules,
+ *                                                   hardware-held keys and a trusted timestamp service
  */
 (function (global) {
   "use strict";
@@ -34,7 +38,14 @@
   const Identity = { available: false, note: "Choosing a role changes what the screen shows; it is not a security control.", signIn: later("Hospital sign-in with role-based access", "Phase 2") };
   const AuditStore = { browser: { name: "This tab (download to keep)", available: true }, central: { name: "Central append-only audit store", available: false, write: later("A central audit store", "Phase 2") } };
 
-  const api = { StudySource, InferenceService, ReportSink, Worklist, Identity, AuditStore };
+  /** Records are the envelopes in js/contracts.js; submit returns { ok, id, block } once 2 of 3 nodes have endorsed. */
+  const LedgerService = {
+    browser: { name: "Three simulated nodes in this tab (demonstrator)", available: true, network: () => global.RadLedger && global.RadLedger.LocalNetwork },
+    testNetwork: { name: "Three node processes over HTTP (tools/ledger_node.js, one machine)", available: false, note: "Run from the command line for experiments; not reachable from the web app." },
+    consortium: { name: "One node per organisation (e.g. Hyperledger Fabric)", available: false, submit: later("A ledger run by separate hospitals and an auditor", "Phase 3") },
+    timestamp: { name: "Trusted timestamp service (RFC 3161)", available: false, stamp: later("Trusted timestamps for ledger blocks", "Phase 3") },
+  };
+  const api = { StudySource, InferenceService, ReportSink, Worklist, Identity, AuditStore, LedgerService };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   global.RadInterfaces = api;
 })(typeof window !== "undefined" ? window : globalThis);

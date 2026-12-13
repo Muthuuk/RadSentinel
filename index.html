@@ -15,7 +15,7 @@ table.heat td,table.heat th{width:16%}</style>
 <div class="consent" id="consent" role="dialog" aria-modal="true" aria-labelledby="consentTitle">
   <div class="card">
     <h2 id="consentTitle">Before you start</h2>
-    <p><b>RadSentinel is a research prototype</b> for teaching, evaluation and pilot discussions. It checks written radiology reports and imaging-AI results and, from v2.0, can analyse a chest X-ray with an open research model that runs <b>entirely in your browser</b>. It is <b>not a medical device</b>, its image AI is <b>not validated for clinical use</b>, and a named radiologist always makes the final decision.</p>
+    <p><b>RadSentinel is a research prototype</b> for teaching, evaluation and pilot discussions. It checks written radiology reports and imaging-AI results and, from v2.0, can analyse a chest X-ray with an open research model that runs <b>entirely in your browser</b>. From v3.0 it records salted fingerprints of each study on a simulated provenance ledger. It is <b>not a medical device</b>, its image AI is <b>not validated for clinical use</b>, and a named radiologist always makes the final decision.</p>
     <ul>
       <li>It summarises public guidance (RCR, ACR, Fleischner, CDSCO, DPDP, ICMR, EU AI Act, OWASP, NIST, ISO) in plain language. It is <b>not clinical, legal, regulatory or security advice</b>.</li>
       <li>Everything runs in your browser. Nothing you type or upload is sent anywhere: images, their fingerprints and results stay on your computer.</li>
@@ -30,7 +30,7 @@ table.heat td,table.heat th{width:16%}</style>
     <div class="cube-wrap" aria-hidden="true"><div class="cube"><span class="f1">Image</span><span class="f2">Accuracy</span><span class="f3">Audit</span><span class="f4">Trust</span><span class="f5">Risk</span><span class="f6">Law</span></div></div>
     <div>
       <h1>RadSentinel</h1>
-      <p>From chest X-ray to signed report: pattern intelligence, safe abstention, report safety and Accuracy by Design, with every Trust-Sentinel stage built in</p>
+      <p>From chest X-ray to signed report: pattern intelligence, safe abstention, a provenance ledger, report safety and Accuracy by Design, with every Trust-Sentinel stage built in</p>
     </div>
   </div>
   <nav class="top-actions" aria-label="Main actions">
@@ -44,7 +44,7 @@ table.heat td,table.heat th{width:16%}</style>
 <!-- This app's own guided-tour video (open by default). Stored in the app (media/) so it plays on NHS and
      other networks that block YouTube. -->
 <details class="tour-video" open style="max-width:820px;margin:12px auto;padding:10px 14px;border:1px solid #cfd8e3;border-radius:10px;background:#fff">
-  <summary style="cursor:pointer;font-weight:600">New here? Watch the RadSentinel v2.0 guided tour (5 minutes)</summary>
+  <summary style="cursor:pointer;font-weight:600">New here? Watch the RadSentinel v3.0 guided tour (6 minutes)</summary>
   <video controls preload="metadata" playsinline poster="media/radsentinel-tour-poster.jpg"
          style="display:block;width:100%;margin-top:10px;border-radius:8px;background:#0B3C49"
          aria-label="RadSentinel guided tour video">
@@ -77,7 +77,7 @@ table.heat td,table.heat th{width:16%}</style>
   </aside>
 </main>
 <div class="tour hidden" id="tour" role="dialog" aria-label="Guided tour"></div>
-<footer class="foot">RadSentinel v2.0.1 · DOI <a href="https://doi.org/10.5281/zenodo.25131028">10.5281/zenodo.25131028</a> · builds on Trust-Sentinel (DOI <a href="https://doi.org/10.5281/zenodo.24804831">10.5281/zenodo.24804831</a>) · research prototype · Forti5 Technologies Ltd and CAIDS, UNISA · Open-source (MIT licence) · <a href="https://github.com/Muthuuk/RadSentinel">Source code</a> · <a href="https://colab.research.google.com/github/Muthuuk/RadSentinel/blob/main/notebooks/RadSentinel_Colab.ipynb" target="_blank" rel="noopener">Colab</a> · <a href="guide.html">User guide</a> · <a href="feedback.html">Feedback</a></footer>
+<footer class="foot">RadSentinel v3.0.0 · DOI <a href="https://doi.org/10.5281/zenodo.25131028">10.5281/zenodo.25131028</a> · builds on Trust-Sentinel (DOI <a href="https://doi.org/10.5281/zenodo.24804831">10.5281/zenodo.24804831</a>) · research prototype · Forti5 Technologies Ltd and CAIDS, UNISA · Open-source (MIT licence) · <a href="https://github.com/Muthuuk/RadSentinel">Source code</a> · <a href="https://colab.research.google.com/github/Muthuuk/RadSentinel/blob/main/notebooks/RadSentinel_Colab.ipynb" target="_blank" rel="noopener">Colab</a> · <a href="guide.html">User guide</a> · <a href="feedback.html">Feedback</a></footer>
 <script>
 (function () {
   var box = document.getElementById("consent"), ok = document.getElementById("consentOk"), go = document.getElementById("consentGo");
@@ -93,7 +93,7 @@ table.heat td,table.heat th{width:16%}</style>
 <script src="js/agents.js"></script>
 <script src="js/radiology.js"></script>
 <script src="js/rad_samples.js"></script>
-<!-- v2.0 image stages. Outside libraries are stored in the app with pinned versions (see sbom.json). -->
+<!-- v2.0 image stages and v3.0 provenance ledger. Outside libraries are stored in the app with pinned versions (see sbom.json). -->
 <script src="js/vendor/ort/ort.wasm.min.js"></script>
 <script src="js/vendor/dicom-parser/dicomParser.min.js"></script>
 <script src="js/imaging_input.js"></script>
@@ -102,7 +102,12 @@ table.heat td,table.heat th{width:16%}</style>
 <script src="js/retrieval.js"></script>
 <script src="js/report_writer.js"></script>
 <script src="js/interfaces.js"></script>
+<script src="js/provenance.js"></script>
+<script src="js/contracts.js"></script>
+<script src="js/ledger.js"></script>
+<script src="js/lifecycle.js"></script>
 <script src="js/imaging_app.js"></script>
+<script src="js/ledger_app.js"></script>
 <script src="js/app.js"></script>
 <!-- Anonymous usage counting with GoatCounter (goatcounter.com): page visits and button clicks for this app,
      with no cookies and no personal data. Visits are counted as "radsentinel/home" and clicks as "radsentinel/click/<button label>". -->

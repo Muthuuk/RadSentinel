@@ -1,0 +1,1119 @@
+{
+ "generated": "2026-12-13T16:14:48.022Z",
+ "version": "RadSentinel ledger experiments v1",
+ "e1": {
+  "total": 1026,
+  "byKind": {
+   "pixel edit (one pixel, +/-1 grey level)": {
+    "n": 400,
+    "contentChanged": 400,
+    "fileFlagged": 400,
+    "pixelFlagged": 400,
+    "unreadable": 0
+   },
+   "crop": {
+    "n": 32,
+    "contentChanged": 32,
+    "fileFlagged": 32,
+    "pixelFlagged": 32,
+    "unreadable": 0
+   },
+   "rotate 90/180/270": {
+    "n": 12,
+    "contentChanged": 12,
+    "fileFlagged": 12,
+    "pixelFlagged": 12,
+    "unreadable": 0
+   },
+   "lossless re-encode (PNG)": {
+    "n": 48,
+    "contentChanged": 0,
+    "fileFlagged": 48,
+    "pixelFlagged": 0,
+    "unreadable": 0
+   },
+   "metadata added (PNG text chunk)": {
+    "n": 24,
+    "contentChanged": 0,
+    "fileFlagged": 24,
+    "pixelFlagged": 0,
+    "unreadable": 0
+   },
+   "bit flip anywhere in file": {
+    "n": 280,
+    "contentChanged": 280,
+    "fileFlagged": 280,
+    "pixelFlagged": 280,
+    "unreadable": 249
+   },
+   "lossy JPEG re-encode": {
+    "n": 25,
+    "contentChanged": 25,
+    "fileFlagged": 25,
+    "pixelFlagged": 25,
+    "unreadable": 0
+   },
+   "metadata added (JPEG comment)": {
+    "n": 10,
+    "contentChanged": 0,
+    "fileFlagged": 10,
+    "pixelFlagged": 0,
+    "unreadable": 0
+   },
+   "pixel edit then JPEG re-encode": {
+    "n": 20,
+    "contentChanged": 20,
+    "fileFlagged": 20,
+    "pixelFlagged": 20,
+    "unreadable": 0
+   },
+   "DICOM: header rewrite": {
+    "n": 40,
+    "contentChanged": 0,
+    "fileFlagged": 40,
+    "pixelFlagged": 0,
+    "unreadable": 0
+   },
+   "DICOM: transfer syntax change": {
+    "n": 1,
+    "contentChanged": 0,
+    "fileFlagged": 1,
+    "pixelFlagged": 0,
+    "unreadable": 0
+   },
+   "DICOM: re-wrap (preamble)": {
+    "n": 9,
+    "contentChanged": 0,
+    "fileFlagged": 9,
+    "pixelFlagged": 0,
+    "unreadable": 0
+   },
+   "DICOM: pixel edit (+1)": {
+    "n": 40,
+    "contentChanged": 40,
+    "fileFlagged": 40,
+    "pixelFlagged": 40,
+    "unreadable": 0
+   },
+   "DICOM: bit flip in pixel data": {
+    "n": 40,
+    "contentChanged": 40,
+    "fileFlagged": 40,
+    "pixelFlagged": 40,
+    "unreadable": 0
+   },
+   "DICOM: bit flip in header": {
+    "n": 20,
+    "contentChanged": 7,
+    "fileFlagged": 20,
+    "pixelFlagged": 7,
+    "unreadable": 6
+   },
+   "DICOM: rescale intercept changed": {
+    "n": 10,
+    "contentChanged": 10,
+    "fileFlagged": 10,
+    "pixelFlagged": 10,
+    "unreadable": 0
+   },
+   "DICOM: crop": {
+    "n": 10,
+    "contentChanged": 10,
+    "fileFlagged": 10,
+    "pixelFlagged": 10,
+    "unreadable": 0
+   },
+   "DICOM: photometric changed": {
+    "n": 5,
+    "contentChanged": 5,
+    "fileFlagged": 5,
+    "pixelFlagged": 5,
+    "unreadable": 0
+   }
+  },
+  "realChanges": {
+   "n": 881,
+   "fileDetected": {
+    "k": 881,
+    "n": 881,
+    "pct": 100,
+    "ci95": [
+     99.6,
+     100
+    ]
+   },
+   "pixelDetected": {
+    "k": 881,
+    "n": 881,
+    "pct": 100,
+    "ci95": [
+     99.6,
+     100
+    ]
+   }
+  },
+  "harmlessChanges": {
+   "n": 145,
+   "fileFlagged": {
+    "k": 145,
+    "n": 145,
+    "pct": 100,
+    "ci95": [
+     97.4,
+     100
+    ]
+   },
+   "pixelFalseAlarm": {
+    "k": 0,
+    "n": 145,
+    "pct": 0,
+    "ci95": [
+     0,
+     2.6
+    ]
+   }
+  },
+  "bitFlipsWithNoPixelChange": 13,
+  "crossImplementation": {
+   "pairs": "Node (pngjs, jpeg-js, dicomParser) vs Python (Pillow/libjpeg, pydicom)",
+   "rows": [
+    {
+     "file": "nih.png",
+     "fileSame": true,
+     "pixelSame": true
+    },
+    {
+     "file": "nih_reencoded.png",
+     "fileSame": true,
+     "pixelSame": true
+    },
+    {
+     "file": "nih_meta.png",
+     "fileSame": true,
+     "pixelSame": true
+    },
+    {
+     "file": "nih_q95.jpg",
+     "fileSame": true,
+     "pixelSame": false
+    },
+    {
+     "file": "nih_q75.jpg",
+     "fileSame": true,
+     "pixelSame": false
+    },
+    {
+     "file": "padchest.jpg",
+     "fileSame": true,
+     "pixelSame": false
+    },
+    {
+     "file": "padchest_q90.jpg",
+     "fileSame": true,
+     "pixelSame": false
+    },
+    {
+     "file": "cxr_u16.dcm",
+     "fileSame": true,
+     "pixelSame": true
+    },
+    {
+     "file": "cxr_u16_implicit.dcm",
+     "fileSame": true,
+     "pixelSame": true
+    },
+    {
+     "file": "cxr_u16_hdr.dcm",
+     "fileSame": true,
+     "pixelSame": true
+    }
+   ]
+  },
+  "runSeconds": 30.9
+ },
+ "e2": {
+  "textEdits": {
+   "k": 300,
+   "n": 300,
+   "pct": 100,
+   "ci95": [
+    98.7,
+    100
+   ]
+  },
+  "harmlessTextReformatting": {
+   "k": 18,
+   "n": 18,
+   "pct": 100,
+   "ci95": [
+    82.4,
+    100
+   ]
+  },
+  "fhirFieldEdits": {
+   "k": 60,
+   "n": 60,
+   "pct": 100,
+   "ci95": [
+    94,
+    100
+   ]
+  },
+  "harmlessFhirReordering": {
+   "k": 3,
+   "n": 6,
+   "pct": 50,
+   "ci95": [
+    18.8,
+    81.2
+   ]
+  },
+  "covered": {
+   "radiologistSignature": [
+    "content commitment (canonical text)",
+    "FHIR resource commitment (canonical JSON)",
+    "image and analysis record ids",
+    "report version and the version it replaces",
+    "signer certificate id",
+    "signedAt (locally asserted)",
+    "chain id"
+   ],
+   "notCovered": [
+    "PDF bytes (a PDF is a rendering; re-exporting it changes bytes but not the verified content)",
+    "fonts and layout"
+   ]
+  },
+  "runSeconds": 0
+ },
+ "e3": {
+  "rows": [
+   {
+    "artefact": "mdl",
+    "unapprovedRefused": true,
+    "approvedByTwoOrgs": true,
+    "newAnalysisCitesNewVersion": true,
+    "oldAnalysisStillVerifies": true,
+    "retiredByTwoOrgs": true,
+    "rollbackRefused": true,
+    "wrongKindRefused": true
+   },
+   {
+    "artefact": "prep",
+    "unapprovedRefused": true,
+    "approvedByTwoOrgs": true,
+    "newAnalysisCitesNewVersion": true,
+    "oldAnalysisStillVerifies": true,
+    "retiredByTwoOrgs": true,
+    "rollbackRefused": true,
+    "wrongKindRefused": true
+   },
+   {
+    "artefact": "thr",
+    "unapprovedRefused": true,
+    "approvedByTwoOrgs": true,
+    "newAnalysisCitesNewVersion": true,
+    "oldAnalysisStillVerifies": true,
+    "retiredByTwoOrgs": true,
+    "rollbackRefused": true,
+    "wrongKindRefused": true
+   },
+   {
+    "artefact": "ref",
+    "unapprovedRefused": true,
+    "approvedByTwoOrgs": true,
+    "newAnalysisCitesNewVersion": true,
+    "oldAnalysisStillVerifies": true,
+    "retiredByTwoOrgs": true,
+    "rollbackRefused": true,
+    "wrongKindRefused": true
+   },
+   {
+    "artefact": "tpl",
+    "unapprovedRefused": true,
+    "approvedByTwoOrgs": true,
+    "newAnalysisCitesNewVersion": true,
+    "oldAnalysisStillVerifies": true,
+    "retiredByTwoOrgs": true,
+    "rollbackRefused": true,
+    "wrongKindRefused": true
+   }
+  ],
+  "allPassed": true,
+  "runSeconds": 0.3
+ },
+ "e4": {
+  "inProcess": {
+   "valid grant -> granted": {
+    "n": 20,
+    "asExpected": 20
+   },
+   "wrong purpose -> denied": {
+    "n": 20,
+    "asExpected": 20
+   },
+   "wrong recipient -> denied": {
+    "n": 20,
+    "asExpected": 20
+   },
+   "expired grant -> denied": {
+    "n": 20,
+    "asExpected": 20
+   },
+   "repeated request -> granted and logged again": {
+    "n": 20,
+    "asExpected": 20
+   },
+   "replayed request (same nonce) -> refused": {
+    "n": 20,
+    "asExpected": 20
+   },
+   "replayed record (same id) -> refused": {
+    "n": 20,
+    "asExpected": 20
+   },
+   "after withdrawal -> denied and recorded": {
+    "n": 20,
+    "asExpected": 20
+   },
+   "after withdrawal -> new image refused": {
+    "n": 20,
+    "asExpected": 20
+   }
+  },
+  "race": {
+   "trials": 20,
+   "allNodesAgree": 20,
+   "granted": 8,
+   "denied": 12,
+   "consistentWithOrder": 20
+  },
+  "runSeconds": 2.9
+ },
+ "e5": {
+  "healthy": {
+   "n": 60,
+   "mean": 23.879,
+   "sd": 7.044,
+   "ci95": [
+    22.097,
+    25.661
+   ],
+   "median": 24.484,
+   "p25": 19.493,
+   "p75": 27.433,
+   "p95": 31.336,
+   "min": 11.812,
+   "max": 57.79
+  },
+  "oneNodeDown": {
+   "n": 60,
+   "mean": 217.009,
+   "sd": 285.787,
+   "ci95": [
+    144.694,
+    289.323
+   ],
+   "median": 19.787,
+   "p25": 14.143,
+   "p75": 614.085,
+   "p95": 622.49,
+   "min": 8.661,
+   "max": 623.339
+  },
+  "restartCatchUp": {
+   "caughtUp": true,
+   "ms": 1216,
+   "height": 120
+  },
+  "invalidKey": {
+   "refusedByAll": true,
+   "reasons": [
+    "only 0 valid endorsement(s); 2 needed",
+    "only 0 valid endorsement(s); 2 needed",
+    "only 0 valid endorsement(s); 2 needed"
+   ]
+  },
+  "maliciousNode": {
+   "node": "nB",
+   "honestRefusedToEndorse": true,
+   "reasons": [
+    "record 26bed11f22... rejected: unknown study token",
+    "record 26bed11f22... rejected: unknown study token"
+   ]
+  },
+  "staleBlock": {
+   "refusedByAll": true,
+   "reasons": [
+    "wrong height 2 (expected 121)",
+    "wrong height 2 (expected 121)",
+    "wrong height 2 (expected 121)"
+   ]
+  },
+  "replayedRecord": {
+   "queued": 0,
+   "ignored": true
+  },
+  "clockSkewOneNode": {
+   "n": 45,
+   "mean": 216.83,
+   "sd": 284.932,
+   "ci95": [
+    133.579,
+    300.081
+   ],
+   "median": 19.957,
+   "p25": 14.015,
+   "p75": 612.31,
+   "p95": 618.222,
+   "min": 9.28,
+   "max": 621.412,
+   "skewedNodeRefusals": 47
+  },
+  "partitionMajoritySide": {
+   "n": 45,
+   "mean": 215.346,
+   "sd": 285.783,
+   "ci95": [
+    131.845,
+    298.846
+   ],
+   "median": 18.166,
+   "p25": 13.17,
+   "p75": 609.752,
+   "p95": 620.05,
+   "min": 8.645,
+   "max": 622.067
+  },
+  "partitionMinoritySide": {
+   "heightBehind": 45,
+   "couldFinaliseAlone": false
+  },
+  "partitionHeal": {
+   "rejoined": true,
+   "ms": 369,
+   "queuedRecordFinalisedAfterHeal": true
+  },
+  "keyRotation": {
+   "n": 30,
+   "mean": 29.315,
+   "sd": 55.982,
+   "ci95": [
+    9.283,
+    49.348
+   ],
+   "median": 18.67,
+   "p25": 15.619,
+   "p75": 24.349,
+   "p95": 29.955,
+   "min": 10.633,
+   "max": 324.298,
+   "fullChainVerifies": true,
+   "blocks": 242,
+   "note": "nB restarted with the new key file; later blocks verify against the rotated key"
+  },
+  "equivocation": {
+   "doubleSigner": "nC",
+   "bothBlocksGotTwoEndorsements": true,
+   "conflictRefused": true,
+   "alarmNamesDoubleSigner": true
+  },
+  "twoColluding": {
+   "colluders": [
+    "nA",
+    "nC"
+   ],
+   "honestNode": "nB",
+   "honestRefused": true,
+   "reason": "record 26bed11f22... rejected: unknown study token",
+   "note": "the colluding pair can endorse a block (not prevented); the honest node refuses it, so the copies diverge visibly"
+  },
+  "runSeconds": 40.8
+ },
+ "e6": {
+  "environment": {
+   "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+   "cores": 2,
+   "node": "v22.23.5",
+   "platform": "linux 6.18.44-fc-v1607",
+   "ramGB": 7.8
+  },
+  "results": {
+   "fileHash": {
+    "png_bytes": 182547,
+    "png": {
+     "n": 30,
+     "mean": 0.304,
+     "sd": 0.225,
+     "ci95": [
+      0.224,
+      0.385
+     ],
+     "median": 0.219,
+     "p25": 0.194,
+     "p75": 0.276,
+     "p95": 0.818,
+     "min": 0.164,
+     "max": 1.148
+    },
+    "dicom_bytes": 525288,
+    "dicom": {
+     "n": 30,
+     "mean": 0.642,
+     "sd": 0.208,
+     "ci95": [
+      0.567,
+      0.716
+     ],
+     "median": 0.579,
+     "p25": 0.556,
+     "p75": 0.626,
+     "p95": 0.965,
+     "min": 0.51,
+     "max": 1.609
+    }
+   },
+   "pixelCanonPlusHash": {
+    "pngDecode": {
+     "n": 10,
+     "mean": 8.651,
+     "sd": 0.238,
+     "ci95": [
+      8.503,
+      8.798
+     ],
+     "median": 8.638,
+     "p25": 8.522,
+     "p75": 8.796,
+     "p95": 9.016,
+     "min": 8.197,
+     "max": 9.016
+    },
+    "png": {
+     "n": 10,
+     "mean": 9.057,
+     "sd": 2.445,
+     "ci95": [
+      7.542,
+      10.572
+     ],
+     "median": 8.376,
+     "p25": 6.887,
+     "p75": 11.695,
+     "p95": 12.151,
+     "min": 6.817,
+     "max": 12.151
+    },
+    "dicom": {
+     "n": 30,
+     "mean": 5.579,
+     "sd": 3.837,
+     "ci95": [
+      4.206,
+      6.952
+     ],
+     "median": 4.208,
+     "p25": 3.864,
+     "p75": 5.362,
+     "p95": 16.698,
+     "min": 3.618,
+     "max": 21.031
+    }
+   },
+   "ecdsaSign": {
+    "n": 500,
+    "mean": 0.095,
+    "sd": 0.061,
+    "ci95": [
+     0.089,
+     0.1
+    ],
+    "median": 0.085,
+    "p25": 0.082,
+    "p75": 0.09,
+    "p95": 0.123,
+    "min": 0.078,
+    "max": 1.121
+   },
+   "ecdsaVerify": {
+    "n": 500,
+    "mean": 0.158,
+    "sd": 0.172,
+    "ci95": [
+     0.143,
+     0.173
+    ],
+    "median": 0.136,
+    "p25": 0.134,
+    "p75": 0.146,
+    "p95": 0.189,
+    "min": 0.129,
+    "max": 3.537
+   },
+   "merkle": {
+    "10": {
+     "root": {
+      "n": 5,
+      "mean": 0.76,
+      "sd": 0.266,
+      "ci95": [
+       0.526,
+       0.993
+      ],
+      "median": 0.632,
+      "p25": 0.629,
+      "p75": 0.711,
+      "p95": 1.23,
+      "min": 0.597,
+      "max": 1.23
+     },
+     "proofLength": 4,
+     "verify": {
+      "n": 100,
+      "mean": 0.226,
+      "sd": 0.027,
+      "ci95": [
+       0.221,
+       0.232
+      ],
+      "median": 0.216,
+      "p25": 0.214,
+      "p75": 0.228,
+      "p95": 0.276,
+      "min": 0.21,
+      "max": 0.402
+     }
+    },
+    "100": {
+     "root": {
+      "n": 5,
+      "mean": 6.743,
+      "sd": 0.736,
+      "ci95": [
+       6.098,
+       7.388
+      ],
+      "median": 6.469,
+      "p25": 6.447,
+      "p75": 6.556,
+      "p95": 8.038,
+      "min": 6.205,
+      "max": 8.038
+     },
+     "proofLength": 7,
+     "verify": {
+      "n": 100,
+      "mean": 0.357,
+      "sd": 0.125,
+      "ci95": [
+       0.333,
+       0.382
+      ],
+      "median": 0.341,
+      "p25": 0.328,
+      "p75": 0.358,
+      "p95": 0.394,
+      "min": 0.312,
+      "max": 1.57
+     }
+    },
+    "1000": {
+     "root": {
+      "n": 5,
+      "mean": 61.739,
+      "sd": 4.82,
+      "ci95": [
+       57.514,
+       65.964
+      ],
+      "median": 61.259,
+      "p25": 59.478,
+      "p75": 62.766,
+      "p95": 69.118,
+      "min": 56.075,
+      "max": 69.118
+     },
+     "proofLength": 10,
+     "verify": {
+      "n": 100,
+      "mean": 0.533,
+      "sd": 0.19,
+      "ci95": [
+       0.496,
+       0.57
+      ],
+      "median": 0.498,
+      "p25": 0.474,
+      "p75": 0.533,
+      "p95": 0.653,
+      "min": 0.428,
+      "max": 2.182
+     }
+    }
+   },
+   "inProcessBlocksOf100": {
+    "perBlockMs": {
+     "n": 1000,
+     "mean": 233.328,
+     "sd": 25.621,
+     "ci95": [
+      231.74,
+      234.916
+     ],
+     "median": 230.049,
+     "p25": 215.93,
+     "p75": 246.969,
+     "p95": 273.316,
+     "min": 181.076,
+     "max": 427.378
+    },
+    "perRecordMs": 2.333,
+    "checkpoints": {
+     "1000": {
+      "blocks": 10,
+      "ledgerBytes": 418413,
+      "bytesPerRecord": 418,
+      "fullVerifyMs": 357,
+      "verified": true
+     },
+     "5000": {
+      "blocks": 50,
+      "ledgerBytes": 2086133,
+      "bytesPerRecord": 417,
+      "fullVerifyMs": 1681,
+      "verified": true
+     },
+     "10000": {
+      "blocks": 100,
+      "ledgerBytes": 4170784,
+      "bytesPerRecord": 417,
+      "fullVerifyMs": 3125,
+      "verified": true
+     },
+     "20000": {
+      "blocks": 200,
+      "ledgerBytes": 8340184,
+      "bytesPerRecord": 417,
+      "fullVerifyMs": 6339,
+      "verified": true
+     },
+     "50000": {
+      "blocks": 500,
+      "ledgerBytes": 20848384,
+      "bytesPerRecord": 417,
+      "fullVerifyMs": 17410,
+      "verified": true
+     },
+     "100000": {
+      "blocks": 1000,
+      "ledgerBytes": 41695385,
+      "bytesPerRecord": 417,
+      "fullVerifyMs": 34447,
+      "verified": true
+     }
+    },
+    "note": "3 nodes in one process: every node checks every record (3 x signature checks + rules)"
+   },
+   "receipt": {
+    "bytes": 1376,
+    "check": {
+     "n": 100,
+     "mean": 0.988,
+     "sd": 0.404,
+     "ci95": [
+      0.908,
+      1.067
+     ],
+     "median": 0.908,
+     "p25": 0.859,
+     "p75": 0.944,
+     "p95": 1.314,
+     "min": 0.786,
+     "max": 4.053
+    }
+   },
+   "perStudy": {
+    "records": 5,
+    "ledgerBytes": 3427,
+    "lifecycleMsInProcess": 40.7
+   },
+   "network": {
+    "latencySingleRecord": {
+     "n": 150,
+     "mean": 22.095,
+     "sd": 8.163,
+     "ci95": [
+      20.789,
+      23.401
+     ],
+     "median": 21.956,
+     "p25": 16.469,
+     "p75": 26.102,
+     "p95": 35.393,
+     "min": 10.181,
+     "max": 69.03
+    },
+    "throughput": [
+     {
+      "records": 500,
+      "ms": 1009,
+      "recordsPerSecond": 495.6,
+      "allIncluded": true
+     },
+     {
+      "records": 1000,
+      "ms": 1891,
+      "recordsPerSecond": 528.8,
+      "allIncluded": true
+     },
+     {
+      "records": 2000,
+      "ms": 3777,
+      "recordsPerSecond": 529.5,
+      "allIncluded": true
+     }
+    ],
+    "blocks": 169
+   }
+  },
+  "runSeconds": 328.1
+ },
+ "e7": {
+  "sameImageInDifferentStudies": {
+   "studies": 100,
+   "distinctCommitments": 200,
+   "collisions": 0,
+   "unsaltedDigestFoundOnLedger": false
+  },
+  "fieldsInClear": {
+   "CONSENT_GRANT.consentId": 100,
+   "CONSENT_GRANT.studyToken": 100,
+   "CONSENT_GRANT.subject": 100,
+   "CONSENT_GRANT.purpose": 100,
+   "CONSENT_GRANT.recipients": 100,
+   "CONSENT_GRANT.scope": 100,
+   "CONSENT_GRANT.expiry": 100,
+   "CONSENT_GRANT.formVersion": 100,
+   "CONSENT_GRANT.evidenceCommit": 100,
+   "IMAGE.studyToken": 100,
+   "IMAGE.canon": 100,
+   "IMAGE.fileCommit": 100,
+   "IMAGE.pixelCommit": 100,
+   "IMAGE.modality": 100,
+   "IMAGE.view": 100
+  },
+  "erasure": {
+   "erasedStudyStillVerifiable": false,
+   "reason": "This study was erased: its secrets can no longer be read.",
+   "otherStudyUnaffected": true,
+   "chainStillVerifies": true,
+   "whatRemainsForErasedToken": [
+    "CONSENT_GRANT",
+    "IMAGE",
+    "ERASURE"
+   ]
+  },
+  "residualRisks": [
+   "records of one study share its pseudonymous token, so their number, types and times are visible",
+   "organisation names, purposes, recipients and record times are in clear",
+   "artefact hashes are public by design",
+   "a receipt (salt) handed out before erasure still works for whoever holds it"
+  ],
+  "runSeconds": 1.4
+ },
+ "e8": {
+  "attacks": [
+   "outsider edits a stored record",
+   "operator edits a record and recomputes",
+   "operator deletes a record and recomputes",
+   "operator back-dates a fabricated record",
+   "operator rewrites the whole history",
+   "one organisation alone rewrites (others hold copies)",
+   "two of three organisations collude"
+  ],
+  "detection": {
+   "Central append-only log": {
+    "outsider edits a stored record": "not detected",
+    "operator edits a record and recomputes": "not detected",
+    "operator deletes a record and recomputes": "not detected",
+    "operator back-dates a fabricated record": "not detected",
+    "operator rewrites the whole history": "not detected",
+    "one organisation alone rewrites (others hold copies)": "not detected (no other copy exists)",
+    "two of three organisations collude": "not detected (no other copy exists)"
+   },
+   "Single-organisation hash chain (v2.0 R4)": {
+    "outsider edits a stored record": "detected",
+    "operator edits a record and recomputes": "not detected",
+    "operator deletes a record and recomputes": "not detected",
+    "operator back-dates a fabricated record": "not detected",
+    "operator rewrites the whole history": "not detected",
+    "one organisation alone rewrites (others hold copies)": "not detected (no other copy exists)",
+    "two of three organisations collude": "not detected (no other copy exists)"
+   },
+   "Hash chain with fingerprint sent out every 10 entries": {
+    "outsider edits a stored record": "detected",
+    "operator edits a record and recomputes": "detected",
+    "operator deletes a record and recomputes": "detected",
+    "operator back-dates a fabricated record": "detected",
+    "operator rewrites the whole history": "detected",
+    "one organisation alone rewrites (others hold copies)": "detected",
+    "two of three organisations collude": "not applicable (one organisation plus a fingerprint keeper)"
+   },
+   "Signed manifest (no chain)": {
+    "outsider edits a stored record": "detected",
+    "operator edits a record and recomputes": "not detected",
+    "operator deletes a record and recomputes": "not detected",
+    "operator back-dates a fabricated record": "not detected",
+    "operator rewrites the whole history": "not detected",
+    "one organisation alone rewrites (others hold copies)": "not detected (no other copy exists)",
+    "two of three organisations collude": "not detected (no other copy exists)"
+   },
+   "Permissioned ledger, 3 nodes (v3.0)": {
+    "outsider edits a stored record": "detected: fails the endorsement and rule checks (block 11)",
+    "operator edits a record and recomputes": "detected: fails the endorsement and rule checks (block 11)",
+    "operator deletes a record and recomputes": "detected: fails the endorsement and rule checks (block 11)",
+    "operator back-dates a fabricated record": "detected: fails the endorsement and rule checks (block 7)",
+    "operator rewrites the whole history": "detected: fails the endorsement and rule checks (block 1)",
+    "one organisation alone rewrites (others hold copies)": "detected: fails the endorsement and rule checks (block 11)",
+    "two of three organisations collude": "not prevented; detected only because the honest node's own copy differs"
+   }
+  },
+  "cost": {
+   "Central append-only log": {
+    "msPerRecord": 0.0039,
+    "bytesPerRecord": 155
+   },
+   "Single-organisation hash chain (v2.0 R4)": {
+    "msPerRecord": 0.0263,
+    "bytesPerRecord": 328
+   },
+   "Hash chain with fingerprint sent out every 10 entries": {
+    "msPerRecord": 0.0235,
+    "bytesPerRecord": 328
+   },
+   "Signed manifest (no chain)": {
+    "msPerRecord": 0.118,
+    "bytesPerRecord": 250
+   },
+   "Permissioned ledger, 3 nodes (v3.0)": {
+    "msPerRecord": 2.6382,
+    "bytesPerRecord": 417,
+    "note": "in one process; the 3-process network figures are in E6"
+   }
+  },
+  "keys": {
+   "Central append-only log": "none",
+   "Single-organisation hash chain (v2.0 R4)": "none",
+   "Hash chain with fingerprint sent out every 10 entries": "none (needs an outside party to keep the fingerprints)",
+   "Signed manifest (no chain)": "1 per organisation",
+   "Permissioned ledger, 3 nodes (v3.0)": "2 per organisation (organisation + node) and 1 per radiologist"
+  },
+  "partiesOnline": {
+   "Permissioned ledger, 3 nodes (v3.0)": "2 of 3 nodes to add records; any 1 to read and verify"
+  },
+  "runSeconds": 2.1
+ },
+ "browser": {
+  "tileI_card": "Provenance ledger\n\nRecorded Study token st_5a23eaccdad... (pseudonymous). Image fingerprints at block 3, AI result and the five artefact versions at block 4 (decision: drafted).\n\ndemo consent for care recorded (block 1); access check for care: granted. Only salted fingerprints are on the ledger. Open tile B to verify, withdraw consent or erase.",
+  "signoff": "Recorded as audit entry #6 at 2026-12-13T16:23:43.550Z: Accept the draft (unchanged).\n\nThe signed report can be saved below. Disagreements and edits are listed in tile R5.\n\nSave as PDF (print)\nSave FHIR-shaped JSON\n\nOn the ledger Report version 1 recorded at block 6, signed with the radiologist certificate of rad_fb3c9a280195 (a pseudonym) and endorsed by nA, nB, nC. Open tile B to verify the saved report.",
+  "verify_original_png": "Match Unchanged since it was recorded: image file of study st_5a23eacc (block 3, endorsed by nA, nB, nC); image pixels of study st_5a23eacc (block 3, endorsed by nA, nB, nC).",
+  "verify_reencoded_png": "Match Unchanged since it was recorded: image pixels of study st_5a23eacc (block 3, endorsed by nA, nB, nC).",
+  "verify_jpeg_copy": "No match This item does not match anything recorded (it has been changed, or was never recorded, or its study was erased).",
+  "verify_report_text": "Match Unchanged since it was recorded: report text v1 of study st_5a23eacc (block 6, endorsed by nA, nB, nC).",
+  "verify_edited_report_text": "No match This item does not match anything recorded (it has been changed, or was never recorded, or its study was erased).",
+  "verify_chain": "Verified All 6 blocks checked from the pinned genesis block: links, Merkle roots, 2-of-3 endorsements with the keys in force at each height, and every rule replayed in order.",
+  "tamper_demo": "On a copy of the ledger, one character of the IMAGE record's pixelCommit in block 3 was changed. Detected block 3: record 02880ba67c... rejected: record id does not match its content.\n\nChanging the record changes its id, so its organisation signature, the block's Merkle root, the block fingerprint and the two endorsements no longer match. Re-making them needs the private keys of two of the three o",
+  "withdraw": "Consent withdrawn at block 7. Try signing the report in tile I now: it will be refused.",
+  "second_signoff_after_withdrawal": {
+   "ok": false,
+   "reason": "no active consent: consent was withdrawn"
+  },
+  "erase": "Erasure recorded at block 9 and the study's key destroyed in the vault. Its fingerprints can no longer be checked by anyone; the chain itself still verifies.",
+  "verify_after_erasure": "No match This item does not match anything recorded (it has been changed, or was never recorded, or its study was erased).\n\nSome studies were erased: their fingerprints can no longer be checked, by design.",
+  "crossImplementation": [
+   {
+    "file": "cxr_u16.dcm",
+    "chromium_eq_node": true,
+    "chromium_eq_python": true,
+    "node_eq_python": true
+   },
+   {
+    "file": "cxr_u16_hdr.dcm",
+    "chromium_eq_node": true,
+    "chromium_eq_python": true,
+    "node_eq_python": true
+   },
+   {
+    "file": "cxr_u16_implicit.dcm",
+    "chromium_eq_node": true,
+    "chromium_eq_python": true,
+    "node_eq_python": true
+   },
+   {
+    "file": "nih.png",
+    "chromium_eq_node": true,
+    "chromium_eq_python": true,
+    "node_eq_python": true
+   },
+   {
+    "file": "nih_meta.png",
+    "chromium_eq_node": true,
+    "chromium_eq_python": true,
+    "node_eq_python": true
+   },
+   {
+    "file": "nih_q75.jpg",
+    "chromium_eq_node": false,
+    "chromium_eq_python": true,
+    "node_eq_python": false
+   },
+   {
+    "file": "nih_q95.jpg",
+    "chromium_eq_node": false,
+    "chromium_eq_python": true,
+    "node_eq_python": false
+   },
+   {
+    "file": "nih_reencoded.png",
+    "chromium_eq_node": true,
+    "chromium_eq_python": true,
+    "node_eq_python": true
+   },
+   {
+    "file": "padchest.jpg",
+    "chromium_eq_node": false,
+    "chromium_eq_python": true,
+    "node_eq_python": false
+   },
+   {
+    "file": "padchest_q90.jpg",
+    "chromium_eq_node": false,
+    "chromium_eq_python": true,
+    "node_eq_python": false
+   }
+  ],
+  "timing_ms": [
+   [
+    "file SHA-256",
+    0.4
+   ],
+   [
+    "decode + canonical pixels + SHA-256",
+    9.7
+   ],
+   [
+    "one REPORT block (3 nodes, sign + endorse + check)",
+    3.4
+   ],
+   [
+    "verify one item (receipt + 2-of-3 endorsements)",
+    0.6
+   ]
+  ],
+  "requests": {
+   "total": 83,
+   "nonGET": [],
+   "withBody": []
+  },
+  "pageErrors": []
+ }
+}

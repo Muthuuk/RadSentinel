@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using these metadata."
-title: "RadSentinel: from chest X-ray to signed report - pattern intelligence, safe abstention, report safety and Accuracy by Design agents, with every Trust-Sentinel trust stage built in"
-version: 2.0.1
+title: "RadSentinel: from chest X-ray to signed report - pattern intelligence, safe abstention, a provenance ledger, report safety and Accuracy by Design agents, with every Trust-Sentinel trust stage built in"
+version: 3.0.0
 doi: 10.5281/zenodo.25131028
 date-released: 2026-12-13
 license: MIT
@@ -20,6 +20,10 @@ keywords:
   - AI agents
   - audit trail
   - V-EGRCSPbyD
+  - provenance
+  - permissioned ledger
+  - blockchain
+  - consent management
 references:
   - type: software
     title: "Trust-Sentinel: AI agents for trust, ethics, privacy, AI security, cyber defence and risk management in clinical AI"

@@ -1,0 +1,13 @@
+{
+  "name": "radsentinel",
+  "private": true,
+  "description": "RadSentinel is a static web app; these packages are only for the Node tests and ledger experiments (npm install, then npm test).",
+  "scripts": {
+    "test": "node tests/test_agents.js && node tests/test_radiology.js && node tests/test_imaging.js && node tests/test_ledger.js",
+    "experiments": "node tools/ledger_experiments.js"
+  },
+  "devDependencies": {
+    "jpeg-js": "0.4.4",
+    "pngjs": "7.0.0"
+  }
+}

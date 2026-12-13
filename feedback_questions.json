@@ -49,6 +49,7 @@
    "R3 Accuracy monitor",
    "R4 Audit trail",
    "R5 Discrepancy log (v2.0)",
+   "B Provenance ledger (v3.0)",
    "Trust agent",
    "Ethics by Design (fairness check)",
    "Privacy by Design (DPIA, k-anonymity)",
@@ -189,6 +190,70 @@
    "Yes",
    "Maybe",
    "No",
+   "Not sure"
+  ],
+  "required": false
+ },
+ {
+  "id": "bc_clear",
+  "type": "rating",
+  "text": "Provenance ledger (tile B): was it clear what the ledger records (salted fingerprints, not images or reports) and what a match does and does not prove? (1 = not at all, 5 = very clear)",
+  "required": false
+ },
+ {
+  "id": "bc_verify",
+  "type": "choice",
+  "text": "Would being able to verify that an image, an AI result or a signed report is unchanged be useful in your work?",
+  "options": [
+   "Yes, routinely",
+   "Yes, for disputes, audits or medico-legal cases",
+   "Only for research or AI evaluation",
+   "No",
+   "Not sure"
+  ],
+  "required": false
+ },
+ {
+  "id": "bc_consent",
+  "type": "rating",
+  "text": "Were the consent controls (purpose, recipient, scope, withdrawal working forwards only) understandable and appropriate? (1 = not at all, 5 = completely)",
+  "required": false
+ },
+ {
+  "id": "bc_erase",
+  "type": "choice",
+  "text": "Is erasure by destroying a study's key (its fingerprints can no longer be checked, but the chain remains) acceptable to your data protection team?",
+  "options": [
+   "Yes",
+   "Probably, with a DPIA",
+   "No",
+   "Not sure"
+  ],
+  "required": false
+ },
+ {
+  "id": "bc_parties",
+  "type": "multi",
+  "text": "Who should run the ledger's nodes in a real deployment?",
+  "options": [
+   "The reporting hospital",
+   "The referring hospital or GP",
+   "An independent auditor or regulator",
+   "An NHS or state health-data body",
+   "The AI vendor",
+   "Patients (for their own consent)",
+   "Not sure"
+  ],
+  "required": false
+ },
+ {
+  "id": "bc_need",
+  "type": "choice",
+  "text": "For your organisation, would a simpler audit log whose fingerprint is regularly sent to an outside party be enough, or is a ledger shared by several organisations needed?",
+  "options": [
+   "A simpler external fingerprint is enough",
+   "A shared ledger is needed",
+   "Both, at different stages",
    "Not sure"
   ],
   "required": false
