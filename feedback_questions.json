@@ -1,269 +1,352 @@
 [
-  {
-    "id": "role",
-    "type": "choice",
-    "text": "What is your role?",
-    "options": [
-      "Radiologist",
-      "Radiographer or sonographer",
-      "Other doctor or clinical lead",
-      "Nurse or allied health professional",
-      "Clinical safety officer",
-      "Information governance or data protection",
-      "Cyber security or IT",
-      "AI developer or data scientist",
-      "Researcher or academic",
-      "Student",
-      "Manager or commissioner",
-      "Regulator or auditor",
-      "Other"
-    ],
-    "required": true
-  },
-  {
-    "id": "org",
-    "type": "choice",
-    "text": "Where do you work?",
-    "options": [
-      "Public hospital (India)",
-      "Private hospital (India)",
-      "NHS organisation",
-      "Other public health body",
-      "Private healthcare (other countries)",
-      "University or research institute",
-      "Industry or technology company",
-      "Regulator or standards body",
-      "Other"
-    ],
-    "required": true
-  },
-  {
-    "id": "tools",
-    "type": "multi",
-    "text": "Which tools did you try?",
-    "options": [
-      "System to assess",
-      "R1 Report check",
-      "R2 AI vs radiologist",
-      "R3 Accuracy monitor",
-      "R4 Audit trail",
-      "Trust agent",
-      "Ethics by Design (fairness check)",
-      "Privacy by Design (DPIA, k-anonymity)",
-      "AI security agent",
-      "Cyber attack agent",
-      "Risk register",
-      "Compliance (India and others)",
-      "V model",
-      "Action plan",
-      "Predict & prevent (open datasets)"
-    ],
-    "required": true
-  },
-  {
-    "id": "tour",
-    "type": "choice",
-    "text": "Did you use the Guided tour?",
-    "options": [
-      "Yes",
-      "No"
-    ],
-    "required": true
-  },
-  {
-    "id": "ease",
-    "type": "rating",
-    "text": "How easy was the app to use? (1 = very hard, 5 = very easy)",
-    "required": true
-  },
-  {
-    "id": "useful",
-    "type": "rating",
-    "text": "How useful would the app be in your work? (1 = not useful, 5 = very useful)",
-    "required": true
-  },
-  {
-    "id": "trust",
-    "type": "rating",
-    "text": "How much did the explanations (reasons, bars, trace) help you trust the results? (1 = not at all, 5 = a lot)",
-    "required": true
-  },
-  {
-    "id": "accuracy",
-    "type": "rating",
-    "text": "How well did the findings and actions match your own professional judgement? (1 = not at all, 5 = completely)",
-    "required": true
-  },
-  {
-    "id": "referral",
-    "type": "rating",
-    "text": "Would the report check catch errors that matter in a real radiology department? (1 = not at all, 5 = very much)",
-    "required": true
-  },
-  {
-    "id": "monitoring",
-    "type": "choice",
-    "text": "Would you use the accuracy monitor on de-identified local cases before trusting an imaging AI?",
-    "options": [
-      "Yes",
-      "Maybe, with changes",
-      "No"
-    ],
-    "required": true
-  },
-  {
-    "id": "pilot",
-    "type": "choice",
-    "text": "Would your department take part in a 90-day pilot of RadSentinel alongside your current reporting system?",
-    "options": [
-      "Yes",
-      "Maybe, with changes",
-      "No",
-      "Not my decision"
-    ],
-    "required": true
-  },
-  {
-    "id": "unsafe",
-    "type": "choice",
-    "text": "Did any result look unsafe or wrong?",
-    "options": [
-      "No",
-      "Yes (please describe below)",
-      "Not sure"
-    ],
-    "required": true
-  },
-  {
-    "id": "unsafe_detail",
-    "type": "text",
-    "text": "If yes or not sure, what did you see?",
-    "required": false
-  },
-  {
-    "id": "minutes",
-    "type": "number",
-    "text": "Roughly how many minutes a day could RadSentinel save a radiology team (checking reports, chasing critical results, auditing AI)?",
-    "required": false
-  },
-  {
-    "id": "tb1",
-    "type": "likert",
-    "text": "Toothbrush Test 1. Usefulness: it solves a real need in radiology reporting and AI safety.",
-    "required": true
-  },
-  {
-    "id": "tb2",
-    "type": "likert",
-    "text": "Toothbrush Test 2. Ease of use: radiologists could use it without training and it fits the reporting workflow.",
-    "required": true
-  },
-  {
-    "id": "tb3",
-    "type": "likert",
-    "text": "Toothbrush Test 3. Safety and reliability: its findings are sound, it flags uncertainty and it leaves the decision to the radiologist.",
-    "required": true
-  },
-  {
-    "id": "tb4",
-    "type": "likert",
-    "text": "Toothbrush Test 4. Measurable benefit: it would reduce report errors, missed critical results or unsafe AI use.",
-    "required": true
-  },
-  {
-    "id": "tb5",
-    "type": "likert",
-    "text": "Toothbrush Test 5. Accessibility and sustainability: it is affordable, scalable and fits public-hospital systems.",
-    "required": true
-  },
-  {
-    "id": "tb6",
-    "type": "likert",
-    "text": "Toothbrush Test 6. I would willingly use this tool every day because it makes reporting and AI use safer, easier or faster.",
-    "required": true
-  },
-  {
-    "id": "sus1",
-    "type": "likert",
-    "text": "SUS 1. I think that I would like to use this system frequently.",
-    "required": true
-  },
-  {
-    "id": "sus2",
-    "type": "likert",
-    "text": "SUS 2. I found the system unnecessarily complex.",
-    "required": true
-  },
-  {
-    "id": "sus3",
-    "type": "likert",
-    "text": "SUS 3. I thought the system was easy to use.",
-    "required": true
-  },
-  {
-    "id": "sus4",
-    "type": "likert",
-    "text": "SUS 4. I think that I would need the support of a technical person to be able to use this system.",
-    "required": true
-  },
-  {
-    "id": "sus5",
-    "type": "likert",
-    "text": "SUS 5. I found the various functions in this system were well integrated.",
-    "required": true
-  },
-  {
-    "id": "sus6",
-    "type": "likert",
-    "text": "SUS 6. I thought there was too much inconsistency in this system.",
-    "required": true
-  },
-  {
-    "id": "sus7",
-    "type": "likert",
-    "text": "SUS 7. I would imagine that most people would learn to use this system very quickly.",
-    "required": true
-  },
-  {
-    "id": "sus8",
-    "type": "likert",
-    "text": "SUS 8. I found the system very cumbersome to use.",
-    "required": true
-  },
-  {
-    "id": "sus9",
-    "type": "likert",
-    "text": "SUS 9. I felt very confident using the system.",
-    "required": true
-  },
-  {
-    "id": "sus10",
-    "type": "likert",
-    "text": "SUS 10. I needed to learn a lot of things before I could get going with this system.",
-    "required": true
-  },
-  {
-    "id": "nps",
-    "type": "nps",
-    "text": "How likely are you to recommend this app to a colleague? (0 = not at all likely, 10 = extremely likely)",
-    "required": true
-  },
-  {
-    "id": "improve",
-    "type": "text",
-    "text": "What one change would make the app more useful?",
-    "required": false
-  },
-  {
-    "id": "other",
-    "type": "text",
-    "text": "Any other comments?",
-    "required": false
-  },
-  {
-    "id": "contact",
-    "type": "text",
-    "text": "If you are happy to be contacted about the study, leave your email (optional).",
-    "required": false
-  }
+ {
+  "id": "role",
+  "type": "choice",
+  "text": "What is your role?",
+  "options": [
+   "Radiologist",
+   "Radiographer or sonographer",
+   "Other doctor or clinical lead",
+   "Nurse or allied health professional",
+   "Clinical safety officer",
+   "Information governance or data protection",
+   "Cyber security or IT",
+   "AI developer or data scientist",
+   "Researcher or academic",
+   "Student",
+   "Manager or commissioner",
+   "Regulator or auditor",
+   "Other"
+  ],
+  "required": true
+ },
+ {
+  "id": "org",
+  "type": "choice",
+  "text": "Where do you work?",
+  "options": [
+   "Public hospital (India)",
+   "Private hospital (India)",
+   "NHS organisation",
+   "Other public health body",
+   "Private healthcare (other countries)",
+   "University or research institute",
+   "Industry or technology company",
+   "Regulator or standards body",
+   "Other"
+  ],
+  "required": true
+ },
+ {
+  "id": "tools",
+  "type": "multi",
+  "text": "Which tools did you try?",
+  "options": [
+   "System to assess",
+   "I Image to draft report (v2.0)",
+   "R1 Report check",
+   "R2 AI vs radiologist",
+   "R3 Accuracy monitor",
+   "R4 Audit trail",
+   "R5 Discrepancy log (v2.0)",
+   "Trust agent",
+   "Ethics by Design (fairness check)",
+   "Privacy by Design (DPIA, k-anonymity)",
+   "AI security agent",
+   "Cyber attack agent",
+   "Risk register",
+   "Compliance (India and others)",
+   "V model",
+   "Action plan",
+   "Predict & prevent (open datasets)"
+  ],
+  "required": true
+ },
+ {
+  "id": "tour",
+  "type": "choice",
+  "text": "Did you use the Guided tour?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "required": true
+ },
+ {
+  "id": "ease",
+  "type": "rating",
+  "text": "How easy was the app to use? (1 = very hard, 5 = very easy)",
+  "required": true
+ },
+ {
+  "id": "useful",
+  "type": "rating",
+  "text": "How useful would the app be in your work? (1 = not useful, 5 = very useful)",
+  "required": true
+ },
+ {
+  "id": "trust",
+  "type": "rating",
+  "text": "How much did the explanations (reasons, bars, trace) help you trust the results? (1 = not at all, 5 = a lot)",
+  "required": true
+ },
+ {
+  "id": "accuracy",
+  "type": "rating",
+  "text": "How well did the findings and actions match your own professional judgement? (1 = not at all, 5 = completely)",
+  "required": true
+ },
+ {
+  "id": "referral",
+  "type": "rating",
+  "text": "Would the report check catch errors that matter in a real radiology department? (1 = not at all, 5 = very much)",
+  "required": true
+ },
+ {
+  "id": "monitoring",
+  "type": "choice",
+  "text": "Would you use the accuracy monitor on de-identified local cases before trusting an imaging AI?",
+  "options": [
+   "Yes",
+   "Maybe, with changes",
+   "No"
+  ],
+  "required": true
+ },
+ {
+  "id": "pilot",
+  "type": "choice",
+  "text": "Would your department take part in a 90-day pilot of RadSentinel alongside your current reporting system?",
+  "options": [
+   "Yes",
+   "Maybe, with changes",
+   "No",
+   "Not my decision"
+  ],
+  "required": true
+ },
+ {
+  "id": "img_checks",
+  "type": "rating",
+  "text": "Image stages (tile I): were the automatic image checks and refusal reasons clear? (1 = not at all, 5 = very clear)",
+  "required": false
+ },
+ {
+  "id": "img_heatmap",
+  "type": "rating",
+  "text": "Did the heat maps, side and zone help you judge the AI's findings, while making clear they are attention cues, not evidence? (1 = not at all, 5 = a lot)",
+  "required": false
+ },
+ {
+  "id": "img_abstain",
+  "type": "rating",
+  "text": "When RadSentinel abstained (no draft), was the reason clear enough to act on? (1 = not at all, 5 = completely)",
+  "required": false
+ },
+ {
+  "id": "img_draft",
+  "type": "choice",
+  "text": "How much editing would the AI draft need before you could sign it?",
+  "options": [
+   "None or almost none",
+   "A little (under 2 minutes)",
+   "A lot (2 to 5 minutes)",
+   "I would rather report from scratch",
+   "I did not look at a draft"
+  ],
+  "required": false
+ },
+ {
+  "id": "img_patterns",
+  "type": "choice",
+  "text": "Were the pattern prompts (for example heart-failure-type, trauma) clinically sensible?",
+  "options": [
+   "Yes",
+   "Mostly",
+   "No",
+   "Not sure",
+   "I did not see any"
+  ],
+  "required": false
+ },
+ {
+  "id": "img_confirm",
+  "type": "choice",
+  "text": "Is it right to make the radiologist confirm every critical finding (present or absent) before sign-off?",
+  "options": [
+   "Yes, keep it",
+   "Yes, but it slows me down",
+   "No",
+   "Not sure"
+  ],
+  "required": false
+ },
+ {
+  "id": "r5_bias",
+  "type": "choice",
+  "text": "Would the discrepancy and automation-bias log (tile R5) be useful for your department's discrepancy meetings?",
+  "options": [
+   "Yes",
+   "Maybe",
+   "No",
+   "Not sure"
+  ],
+  "required": false
+ },
+ {
+  "id": "cost_value",
+  "type": "choice",
+  "text": "Roughly what yearly price per department would represent value for money for a validated version?",
+  "options": [
+   "Under £5,000 / ₹5 lakh",
+   "£5,000 to £20,000 / ₹5 to 20 lakh",
+   "Over £20,000 / ₹20 lakh",
+   "It should be free or publicly funded",
+   "Not sure"
+  ],
+  "required": false
+ },
+ {
+  "id": "unsafe",
+  "type": "choice",
+  "text": "Did any result look unsafe or wrong?",
+  "options": [
+   "No",
+   "Yes (please describe below)",
+   "Not sure"
+  ],
+  "required": true
+ },
+ {
+  "id": "unsafe_detail",
+  "type": "text",
+  "text": "If yes or not sure, what did you see?",
+  "required": false
+ },
+ {
+  "id": "minutes",
+  "type": "number",
+  "text": "Roughly how many minutes a day could RadSentinel save a radiology team (checking reports, chasing critical results, auditing AI)?",
+  "required": false
+ },
+ {
+  "id": "tb1",
+  "type": "likert",
+  "text": "Toothbrush Test 1. Usefulness: it solves a real need in radiology reporting and AI safety.",
+  "required": true
+ },
+ {
+  "id": "tb2",
+  "type": "likert",
+  "text": "Toothbrush Test 2. Ease of use: radiologists could use it without training and it fits the reporting workflow.",
+  "required": true
+ },
+ {
+  "id": "tb3",
+  "type": "likert",
+  "text": "Toothbrush Test 3. Safety and reliability: its findings are sound, it flags uncertainty and it leaves the decision to the radiologist.",
+  "required": true
+ },
+ {
+  "id": "tb4",
+  "type": "likert",
+  "text": "Toothbrush Test 4. Measurable benefit: it would reduce report errors, missed critical results or unsafe AI use.",
+  "required": true
+ },
+ {
+  "id": "tb5",
+  "type": "likert",
+  "text": "Toothbrush Test 5. Accessibility and sustainability: it is affordable, scalable and fits public-hospital systems.",
+  "required": true
+ },
+ {
+  "id": "tb6",
+  "type": "likert",
+  "text": "Toothbrush Test 6. I would willingly use this tool every day because it makes reporting and AI use safer, easier or faster.",
+  "required": true
+ },
+ {
+  "id": "sus1",
+  "type": "likert",
+  "text": "SUS 1. I think that I would like to use this system frequently.",
+  "required": true
+ },
+ {
+  "id": "sus2",
+  "type": "likert",
+  "text": "SUS 2. I found the system unnecessarily complex.",
+  "required": true
+ },
+ {
+  "id": "sus3",
+  "type": "likert",
+  "text": "SUS 3. I thought the system was easy to use.",
+  "required": true
+ },
+ {
+  "id": "sus4",
+  "type": "likert",
+  "text": "SUS 4. I think that I would need the support of a technical person to be able to use this system.",
+  "required": true
+ },
+ {
+  "id": "sus5",
+  "type": "likert",
+  "text": "SUS 5. I found the various functions in this system were well integrated.",
+  "required": true
+ },
+ {
+  "id": "sus6",
+  "type": "likert",
+  "text": "SUS 6. I thought there was too much inconsistency in this system.",
+  "required": true
+ },
+ {
+  "id": "sus7",
+  "type": "likert",
+  "text": "SUS 7. I would imagine that most people would learn to use this system very quickly.",
+  "required": true
+ },
+ {
+  "id": "sus8",
+  "type": "likert",
+  "text": "SUS 8. I found the system very cumbersome to use.",
+  "required": true
+ },
+ {
+  "id": "sus9",
+  "type": "likert",
+  "text": "SUS 9. I felt very confident using the system.",
+  "required": true
+ },
+ {
+  "id": "sus10",
+  "type": "likert",
+  "text": "SUS 10. I needed to learn a lot of things before I could get going with this system.",
+  "required": true
+ },
+ {
+  "id": "nps",
+  "type": "nps",
+  "text": "How likely are you to recommend this app to a colleague? (0 = not at all likely, 10 = extremely likely)",
+  "required": true
+ },
+ {
+  "id": "improve",
+  "type": "text",
+  "text": "What one change would make the app more useful?",
+  "required": false
+ },
+ {
+  "id": "other",
+  "type": "text",
+  "text": "Any other comments?",
+  "required": false
+ },
+ {
+  "id": "contact",
+  "type": "text",
+  "text": "If you are happy to be contacted about the study, leave your email (optional).",
+  "required": false
+ }
 ]
