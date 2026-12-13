@@ -91,9 +91,23 @@
     { id: "reportStd", text: "Study reported to CLAIM, STARD-AI or TRIPOD+AI standards", dim: "A", w: 1, group: "Accuracy (radiology)", phase: "VAL" },
     { id: "driftMonitor", text: "Monthly accuracy and drift monitoring, with a stop rule", dim: "A", w: 3, group: "Accuracy (radiology)", phase: "OPS" },
     { id: "discrepancyReview", text: "AI-radiologist disagreements reviewed and learned from (peer learning)", dim: "A", w: 2, group: "Accuracy (radiology)", phase: "OPS" },
+    // Image AI safeguards (RadSentinel v2.0: image upload, pattern recognition and draft report)
+    { id: "imgQualityGate", text: "Automatic image checks before analysis (size, colour, exposure, clipping, borders, burned-in labels, duplicates, orientation)", dim: "A", w: 3, group: "Image AI", phase: "BLD" },
+    { id: "dicomCheck", text: "View, body part, modality and age read from the DICOM header, not just ticked by the user", dim: "A", w: 2, group: "Image AI", phase: "BLD" },
+    { id: "abstention", text: "Safe abstention: no draft when the image is unfamiliar, of poor quality or shows an unexplained pattern", dim: "A", w: 3, group: "Image AI", phase: "DES" },
+    { id: "patternRules", text: "Pattern rules written as plain data and reviewed by a radiologist", dim: "A", w: 2, group: "Image AI", phase: "DES" },
+    { id: "heatmapLabel", text: "Heat maps labelled as attention cues, with side and zone shown as uncertain when the heat is spread", dim: "E", w: 2, group: "Image AI", phase: "DES" },
+    { id: "evidenceDraft", text: "Evidence-linked draft from fixed sentences; never says 'no' from a low score", dim: "A", w: 3, group: "Image AI", phase: "BLD" },
+    { id: "criticalConfirm", text: "Each critical finding positively confirmed (present or absent) before sign-off", dim: "A", w: 3, group: "Image AI", phase: "DES" },
+    { id: "automationBias", text: "Automation-bias monitoring: unchanged-acceptance, edit and abstention rates watched", dim: "A", w: 2, group: "Image AI", phase: "OPS" },
+    { id: "modelIntegrity", text: "Model file hash checked before use; a changed model is refused", dim: "S", w: 2, group: "Image AI", phase: "BLD" },
+    { id: "artefactVersions", text: "Model, preparation, thresholds, reference library and templates versioned separately and logged with every result", dim: "G", w: 2, group: "Image AI", phase: "BLD" },
+    { id: "refLibrary", text: "Governed reference library: recorded source and licence, de-duplicated, misleading-match warning", dim: "A", w: 1, group: "Image AI", phase: "DES" },
+    { id: "sbom", text: "Software bill of materials with pinned, locally stored libraries", dim: "S", w: 1, group: "Image AI", phase: "BLD" },
   ];
 
   // Controls that only matter when the system has a given feature. Missing ones are "not applicable".
+  const IMG = (p) => !!p.imaging && (!!p.imageAI || p.models.includes("ml"));
   const APPLIES = {
     auth: (p) => p.data !== "none" || p.deploy === "ehr",
     roles: (p) => p.data !== "none" || p.deploy === "ehr",
@@ -114,6 +128,9 @@
     subgroupAcc: (p) => p.purpose !== "education", localValidation: (p) => p.purpose !== "education", reportStd: (p) => p.purpose !== "education",
     driftMonitor: (p) => p.purpose !== "education", discrepancyReview: (p) => p.imaging && p.purpose !== "education",
     reportCheck: (p) => p.imaging, criticalComm: (p) => p.imaging && p.purpose !== "education",
+    // Image AI safeguards apply when an imaging system uses machine learning on the images themselves.
+    imgQualityGate: IMG, dicomCheck: IMG, abstention: IMG, patternRules: IMG, heatmapLabel: IMG, evidenceDraft: IMG, criticalConfirm: IMG,
+    automationBias: IMG, modelIntegrity: IMG, artefactVersions: IMG, refLibrary: IMG, sbom: IMG,
   };
 
   // Life-cycle phases of the V model: the left arm specifies and builds, the right arm checks each level.
@@ -241,6 +258,15 @@
     { id: "R5", name: "Incidental finding released without follow-up advice", sev: 3, likely: 3, controls: ["reportCheck", "criticalComm"], when: (p) => p.imaging },
     { id: "R6", name: "Over-confident AI scores mislead readers (poor calibration)", sev: 4, likely: 3, controls: ["calibration", "deferBand", "explain"], when: (p) => p.imaging && (p.models.includes("ml") || p.models.includes("llm")) },
     { id: "R7", name: "AI-drafted report contains made-up findings or comparisons", sev: 5, likely: 3, controls: ["reportCheck", "humanSignoff", "inputCheck"], when: (p) => p.imaging && p.models.includes("llm") },
+    // Image AI hazards (v2.0)
+    { id: "R8", name: "Wrong kind of image analysed (lateral, child, photo, rotated or inverted)", sev: 4, likely: 3, controls: ["imgQualityGate", "dicomCheck", "abstention"], when: IMG },
+    { id: "R9", name: "Heat map or side misleads the reader", sev: 4, likely: 3, controls: ["heatmapLabel", "humanSignoff", "reportCheck"], when: IMG },
+    { id: "R10", name: "False reassurance from a finding the AI did not identify", sev: 5, likely: 3, controls: ["evidenceDraft", "criticalConfirm", "humanSignoff"], when: IMG },
+    { id: "R11", name: "Automation bias: drafts accepted without real checking", sev: 4, likely: 4, controls: ["automationBias", "criticalConfirm", "discrepancyReview"], when: IMG },
+    { id: "R12", name: "A similar-looking reference case is taken as the diagnosis", sev: 3, likely: 2, controls: ["refLibrary", "explain"], when: IMG },
+    { id: "R13", name: "Wrong earlier study used for comparison", sev: 3, likely: 2, controls: ["dicomCheck", "humanSignoff"], when: IMG },
+    { id: "R14", name: "Model used outside the population it was trained on", sev: 4, likely: 3, controls: ["abstention", "localValidation", "subgroupAcc"], when: IMG },
+    { id: "R15", name: "Silent change to the model, thresholds or reference library", sev: 4, likely: 2, controls: ["modelIntegrity", "artefactVersions", "sbom"], when: IMG },
   ];
 
   /* Regulations: obligations by jurisdiction. `when` limits an item to systems it applies to;
@@ -276,6 +302,9 @@
     ["R3", "H3", "poorer accuracy for some sites or groups is unfair"], ["R4", "R2", "an unresolved disagreement delays telling the team"],
     ["R6", "H4", "confident-looking scores make readers stop checking"], ["R7", "R1", "made-up text can put findings on the wrong side or patient"],
     ["H6", "R3", "drift often starts on one scanner or site"], ["LLM09", "R7", "made-up answers become made-up report text"],
+    ["R8", "R14", "an image the model was not built for gives confident nonsense"], ["R10", "R2", "a missed critical finding is not communicated"],
+    ["R11", "R10", "unchecked drafts let false reassurance through"], ["R9", "R1", "a misleading heat map can put a finding on the wrong side"],
+    ["R15", "R3", "an unnoticed model change can lower accuracy everywhere"],
   ];
 
   // "What if?" scenarios for stress testing: each makes some risks more likely; a buffer safeguard softens the blow by one step.
@@ -312,6 +341,14 @@
     R5: ["Incidental findings released without follow-up advice", "more than 2% of audited reports", "Radiology quality lead"],
     R6: ["Calibration error of the AI scores on the latest month", "above 0.05", "Data science lead"],
     R7: ["AI-drafted reports changed for made-up content", "any one case", "Clinical safety officer"],
+    R8: ["Images refused or warned at the quality gate, by reason (tile I)", "a sudden rise in any one reason", "Radiology safety lead"],
+    R9: ["Drafts where the radiologist changed the side of a finding (tile R5)", "any one case", "AI lead radiologist"],
+    R10: ["Critical findings confirmed present that the AI had not identified (tile R5)", "any one case", "Clinical safety officer"],
+    R11: ["Share of AI drafts accepted unchanged (tile R5)", "above 90% over 10 or more drafts", "Clinical lead"],
+    R12: ["Complaints or discrepancies linked to similar-case suggestions", "any one case", "AI lead radiologist"],
+    R13: ["Prior comparisons refused for mismatched views or quality", "rising month on month", "Radiology quality lead"],
+    R14: ["Abstention rate for unfamiliar images (tile R5)", "above 20% in a month, or a sudden change", "Data science lead"],
+    R15: ["Model, threshold or library hash checks failed at start-up", "any one failure", "Technical lead"],
     cyber: ["Security alerts and failed log-ins from the monitoring tools", "more than 5 failed log-ins an hour for one account", "IT security lead"],
     ai: ["Blocked or suspicious prompts and outputs in the AI logs", "any successful bypass", "AI safety lead"],
     code: ["Findings from automatic code and package checks on each release", "any high finding", "Technical lead"],
@@ -391,6 +428,7 @@
       { law: "ISO/IEC 23894:2023 AI risk management", duty: "Guidance on identifying, assessing and treating AI-specific risks.", controls: ["safetyCase", "monitor"], when: () => true, url: "https://www.iso.org/standard/77304.html" },
       { law: "ISO 14971:2019 and IEC 62304", duty: "Risk management and software life-cycle processes for medical device software.", controls: ["safetyCase", "versioning", "valInternal"], when: (p) => p.purpose !== "education", url: "https://www.iso.org/standard/72704.html" },
       { law: "ISO/IEC 27001:2022 information security", duty: "An information security management system with risk-based controls.", controls: ["patching", "roles", "backups", "incidentPlan"], when: () => true, url: "https://www.iso.org/standard/27001" },
+      { law: "Image analysis and AI-drafted reports: software as a medical device (CDSCO in India, MHRA in the UK, EU MDR and the EU AI Act)", duty: "Reading images and drafting reports moves a tool towards software as a medical device. A research disclaimer alone does not settle this: before a clinical pilot, document the intended purpose, risk management file, clinical evaluation plan, usability evidence, cybersecurity file and post-market monitoring plan for each country.", controls: ["regClass", "safetyCase", "valClinical", "abstention", "criticalConfirm", "modelIntegrity", "artefactVersions"], when: IMG, url: "https://www.who.int/publications/i/item/9789240078871" },
       { law: "Reporting standards for imaging AI studies: CLAIM (2024 update), STARD-AI, TRIPOD+AI", duty: "Accuracy studies state the reference standard, the test population, sample size and confidence intervals, subgroup results and how failures were analysed.", controls: ["reportStd", "refStd", "sampleSize", "subgroupAcc"], when: (p) => p.purpose !== "education", url: "https://pubs.rsna.org/page/ai/claim" },
       { law: "WHO guidance on ethics and governance of AI for health", duty: "Six principles: autonomy, safety and well-being, transparency, accountability, equity and sustainability.", controls: ["humanSignoff", "explain", "bias", "owner"], when: () => true, url: "https://www.who.int/publications/i/item/9789240029200" },
     ] },
@@ -408,9 +446,10 @@
    * purpose: education | triage | monitoring | treatment;  users: patients | clinicians | both
    * models: rules / ml / llm;  data: none | pseudonymised | identifiable;  deploy: browser | server | ehr */
   const PROFILES = {
-    "RadSentinel report safety agent (this app, research prototype)": { purpose: "triage", users: "clinicians", models: ["rules", "ml"], data: "none", deploy: "browser", imaging: true, agentic: false, rag: false,
+    "RadSentinel report safety agent (this app, research prototype)": { purpose: "triage", users: "clinicians", models: ["rules", "ml"], data: "none", deploy: "browser", imaging: true, imageAI: true, agentic: false, rag: false,
       controls: ["valInternal", "explain", "humanSignoff", "modelCard", "versioning", "feedback", "hardRules", "uncertainty", "auditLog", "https", "minimise", "pseudo", "consent",
-        "reportCheck", "deferBand", "criticalComm", "thresholdSet", "calibration", "subgroupAcc", "sampleSize", "discrepancyReview"] },
+        "reportCheck", "deferBand", "criticalComm", "thresholdSet", "calibration", "subgroupAcc", "sampleSize", "discrepancyReview",
+        "imgQualityGate", "dicomCheck", "abstention", "patternRules", "heatmapLabel", "evidenceDraft", "criticalConfirm", "automationBias", "modelIntegrity", "artefactVersions", "refLibrary", "sbom"] },
     "Example: chest X-ray AI triage in a public hospital (made-up)": { purpose: "triage", users: "clinicians", models: ["ml"], components: ["Medical imaging AI (radiology)"], data: "identifiable", deploy: "ehr", imaging: true, agentic: false, rag: false,
       controls: ["valInternal", "https", "auth", "roles", "patching", "thresholdSet", "regClass"] },
     "Example: large language model that drafts radiology reports (made-up)": { purpose: "triage", users: "clinicians", models: ["llm"], components: ["OpenAI (ChatGPT, GPT models)"], data: "identifiable", deploy: "server", imaging: true, agentic: false, rag: true,

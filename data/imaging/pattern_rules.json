@@ -1,0 +1,26 @@
+{
+  "version": "rules-1.0",
+  "reviewed": "Draft rules for radiologist review (research and teaching). Each rule is a prompt for review, never a diagnosis.",
+  "airspace_group": ["Consolidation", "Pneumonia", "Lung Opacity", "Infiltration"],
+  "rules": [
+    {"id": "P1", "name": "Heart-failure-type pattern", "all": [["Cardiomegaly"], ["Edema", "Effusion"]], "relation": "none",
+     "strengthen": {"bilateral": "Effusion"}, "priority": "routine",
+     "why": "An enlarged heart with fluid in the lungs or around them suggests fluid overload.", "prompt": "Correlate with the clinical picture (for example breathlessness, BNP)."},
+    {"id": "P2", "name": "Infection-type pattern", "all": [["Consolidation", "Pneumonia"]], "optional": ["Effusion"], "relation": "same_side_optional",
+     "priority": "routine", "why": "Consolidation suggests infection; an effusion on the same side may be a parapneumonic effusion.", "prompt": "Correlate clinically; consider follow-up imaging to confirm resolution."},
+    {"id": "P3", "name": "Possible obstructing lesion", "all": [["Mass", "Lung Lesion"], ["Atelectasis"]], "relation": "same_side",
+     "priority": "urgent", "why": "A blocked airway can hide behind a collapsed part of the lung.", "prompt": "Consider CT to look for a central lesion."},
+    {"id": "P4", "name": "Possible malignancy-type pattern", "all": [["Mass"], ["Effusion"]], "relation": "none",
+     "priority": "urgent", "why": "A mass with a pleural effusion needs urgent, fail-safe communication.", "prompt": "Communicate as an unexpected significant finding with acknowledgement; consider CT."},
+    {"id": "P5", "name": "Trauma pattern", "all": [["Fracture"], ["Pneumothorax"]], "relation": "same_side",
+     "priority": "critical", "why": "A rib fracture with a pneumothorax on the same side is high priority.", "prompt": "Check for tension; communicate immediately."},
+    {"id": "P6", "name": "Chronic lung disease pattern", "all": [["Emphysema"], ["Fibrosis"]], "relation": "none",
+     "priority": "routine", "why": "Long-term lung disease.", "prompt": "Compare with earlier images if available."}
+  ],
+  "unexpected": {
+    "P7": {"name": "Unexplained combination", "min_likely": 3, "min_families": 2, "priority": "escalate",
+           "why": "Three or more likely findings that no known pattern explains: the system cannot explain what it sees."},
+    "P8": {"name": "Abnormal but unclassified", "priority": "escalate",
+           "why": "The image is far from the normal reference cases, but none of the 18 findings is likely: something may be present that the model was not trained to name."}
+  }
+}

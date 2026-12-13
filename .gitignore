@@ -4,3 +4,4 @@ __pycache__/
 .DS_Store
 model/output/
 tests/_out/
+.eval_tmp/

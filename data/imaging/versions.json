@@ -1,0 +1,85 @@
+{
+ "app": "RadSentinel",
+ "image_ai": "2.0.0",
+ "artefacts": {
+  "model": {
+   "version": "mdl-1.0",
+   "files": [
+    {
+     "path": "models/xrv-densenet121-all.onnx",
+     "label": "image AI model (28 MB)",
+     "sha256": "094d581f48fcf9ade5e1aaa321931ea0e597698f6929b33169ee4940b1aca3f8",
+     "bytes": 28232957
+    },
+    {
+     "path": "models/model_meta.json",
+     "label": "model labels",
+     "sha256": "0f2ba1644b3217150416b15033bd5dfb024eace786d1aac25c7378a0353efb16",
+     "bytes": 1132
+    },
+    {
+     "path": "models/cam_weights.bin",
+     "label": "heat-map weights",
+     "sha256": "580f96846cc6d4fa9e47d5a6b48c407aae192e486f0d6cad77492f6b9201578e",
+     "bytes": 73728
+    }
+   ]
+  },
+  "preparation": {
+   "version": "prep-1.0",
+   "files": [
+    {
+     "path": "js/imaging_input.js",
+     "label": "image preparation and quality gate",
+     "sha256": "98352b12a23bb4359265b0e87d6eb8558f8873a40e3e90271a62f4bb8425f421",
+     "bytes": 19318
+    }
+   ]
+  },
+  "thresholds": {
+   "version": "thr-1.0",
+   "files": [
+    {
+     "path": "data/imaging/thresholds.json",
+     "label": "bands and abstention rules",
+     "sha256": "a45b17238abdb794001f56b9b019fc10b66fcbffede7d7e48886fb841f168e1e",
+     "bytes": 1070
+    },
+    {
+     "path": "data/imaging/pattern_rules.json",
+     "label": "pattern rules",
+     "sha256": "7ce07c86e9eadcb0a36f6f323938c96dcd22dc4891db6e53f91815a53e369203",
+     "bytes": 2624
+    }
+   ]
+  },
+  "reference": {
+   "version": "ref-1.0",
+   "files": [
+    {
+     "path": "data/imaging/reference/library.json",
+     "label": "reference library",
+     "sha256": "ee1440c5c928038d4b06c65f7f83e544c6f1b20ada47ceeb71a5a7c91a154736",
+     "bytes": 220718
+    },
+    {
+     "path": "data/imaging/reference/embeddings.bin",
+     "label": "reference fingerprints",
+     "sha256": "0388e560307bc02a044b3be837d3b028cf0eaf6aace13e729cb7892a90ea5dee",
+     "bytes": 1785856
+    }
+   ]
+  },
+  "templates": {
+   "version": "tpl-1.0",
+   "files": [
+    {
+     "path": "data/imaging/report_templates.json",
+     "label": "report templates",
+     "sha256": "a0d1d1e96ec15d34069ada99c3f29e297e731c5ec354f05d1bea6878d29dde29",
+     "bytes": 2307
+    }
+   ]
+  }
+ }
+}

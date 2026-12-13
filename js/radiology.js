@@ -1,6 +1,6 @@
 /* radiology.js - the RadSentinel radiology agents (Accuracy by Design).
  *
- * RadSentinel does not read images. It sits on top of the hospital's existing reporting and imaging-AI tools
+ * These report agents read text, not images (the v2.0 image stages are in imaging_*.js). They sit on top of the hospital's existing reporting and imaging-AI tools
  * and checks their output before it reaches a patient's record:
  *
  *   checkReport    reads a radiology report and finds wrong-side errors, critical findings that are missing from

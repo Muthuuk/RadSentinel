@@ -1,0 +1,31 @@
+{
+ "created": "2026-12-13",
+ "method": "Real browser pipeline (I1-I4) on held-out NIH images (odd patient numbers) and unfamiliar images: TorchXRayVision documentation figures and logos, rotated, upside-down and inverted NIH X-rays, CT slices, noise, a gradient, a document and a colour picture.",
+ "groups": {
+  "normal": {
+   "n": 60,
+   "refused": 0.0,
+   "abstained": 0.117,
+   "drafted": 0.883,
+   "drafted_files": null
+  },
+  "abnormal": {
+   "n": 40,
+   "refused": 0.025,
+   "abstained": 0.375,
+   "drafted": 0.6,
+   "drafted_files": null
+  },
+  "unfamiliar": {
+   "n": 59,
+   "refused": 0.949,
+   "abstained": 0.034,
+   "drafted": 0.017,
+   "drafted_files": [
+    "rot90_8.png"
+   ]
+  }
+ },
+ "unsafe_acceptance": 0.017,
+ "unnecessary_abstention": 0.117
+}

@@ -1,0 +1,111 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "component": {
+   "type": "application",
+   "name": "RadSentinel",
+   "version": "2.0.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ]
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "onnxruntime-web",
+   "version": "1.31.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "purl": "pkg:npm/onnxruntime-web@1.31.1",
+   "description": "Runs the image AI in the browser (files in js/vendor/ort)"
+  },
+  {
+   "type": "library",
+   "name": "dicom-parser",
+   "version": "1.8.21",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "purl": "pkg:npm/dicom-parser@1.8.21",
+   "description": "Reads DICOM headers and pixel data (js/vendor/dicom-parser)"
+  },
+  {
+   "type": "machine-learning-model",
+   "name": "TorchXRayVision densenet121-res224-all",
+   "version": "1.5.7",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "description": "Code Apache-2.0. Weights trained on public collections, some with research-only terms: research and teaching use only.",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "094d581f48fcf9ade5e1aaa321931ea0e597698f6929b33169ee4940b1aca3f8"
+    }
+   ],
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/mlmed/torchxrayvision"
+    }
+   ]
+  },
+  {
+   "type": "data",
+   "name": "NIH ChestX-ray14 (subset)",
+   "description": "Reference cases, test set and demo images. NIH Clinical Center: no restrictions on use; cite Wang et al. CVPR 2017.",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://nihcc.app.box.com/v/ChestXray-NIHCC"
+    },
+    {
+     "type": "distribution",
+     "url": "https://github.com/MichaelNoya/nih-chest-xray-webdataset-subset"
+    }
+   ]
+  },
+  {
+   "type": "data",
+   "name": "COVID-19 image data collection (CC BY, CC BY-SA and Apache 2.0 images only)",
+   "description": "Reference cases; each case keeps its own licence and source in library.json. Cohen et al. 2020.",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/ieee8023/covid-chestxray-dataset"
+    }
+   ]
+  },
+  {
+   "type": "data",
+   "name": "TorchXRayVision test images (PadChest JPEG, RSNA/NIH DICOM)",
+   "description": "Demo images, from the TorchXRayVision repository tests folder. PadChest: CC BY-SA 4.0.",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/mlmed/torchxrayvision/tree/master/tests"
+    }
+   ]
+  }
+ ]
+}

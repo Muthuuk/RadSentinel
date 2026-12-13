@@ -1,0 +1,2558 @@
+[
+{
+"image": "00011463_002.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.586,
+"box_centre_y": 0.701,
+"heat_left_share": 0.3,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00020408_037.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.297,
+"box_centre_y": 0.696,
+"heat_left_share": 0.7,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00010936_016.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.284,
+"box_centre_y": 0.229,
+"heat_left_share": 0.7,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00015300_000.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.239,
+"box_centre_y": 0.458,
+"heat_left_share": 1.0,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00015300_000.png",
+"finding": "Mass",
+"box_centre_x": 0.248,
+"box_centre_y": 0.49,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00020124_003.png",
+"finding": "Mass",
+"box_centre_x": 0.405,
+"box_centre_y": 0.344,
+"heat_left_share": 0.8,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00020124_003.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.29,
+"box_centre_y": 0.617,
+"heat_left_share": 0.5,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00018865_008.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.276,
+"box_centre_y": 0.175,
+"heat_left_share": 0.7,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00028640_003.png",
+"finding": "Infiltration",
+"box_centre_x": 0.642,
+"box_centre_y": 0.585,
+"heat_left_share": 0.1,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00020065_008.png",
+"finding": "Mass",
+"box_centre_x": 0.842,
+"box_centre_y": 0.378,
+"heat_left_share": 0.4,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00013992_006.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.337,
+"box_centre_y": 0.554,
+"heat_left_share": 0.8,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00000457_004.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.83,
+"box_centre_y": 0.326,
+"heat_left_share": 0.3,
+"zone": 0,
+"zone_share": 1.0
+},
+{
+"image": "00012376_010.png",
+"finding": "Infiltration",
+"box_centre_x": 0.339,
+"box_centre_y": 0.509,
+"heat_left_share": 0.8,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00012376_010.png",
+"finding": "Mass",
+"box_centre_x": 0.785,
+"box_centre_y": 0.413,
+"heat_left_share": 0.3,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00012376_010.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.424,
+"box_centre_y": 0.168,
+"heat_left_share": 0.6,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00014294_011.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.771,
+"box_centre_y": 0.595,
+"heat_left_share": 0.4,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00000211_019.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.577,
+"box_centre_y": 0.611,
+"heat_left_share": 0.3,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00026695_000.png",
+"finding": "Mass",
+"box_centre_x": 0.391,
+"box_centre_y": 0.257,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00010575_002.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.342,
+"box_centre_y": 0.668,
+"heat_left_share": 0.1,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00010575_002.png",
+"finding": "Effusion",
+"box_centre_x": 0.801,
+"box_centre_y": 0.663,
+"heat_left_share": 0.0,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00022899_014.png",
+"finding": "Infiltration",
+"box_centre_x": 0.202,
+"box_centre_y": 0.795,
+"heat_left_share": 1.0,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00028330_003.png",
+"finding": "Mass",
+"box_centre_x": 0.276,
+"box_centre_y": 0.525,
+"heat_left_share": 0.9,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00009608_024.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.564,
+"box_centre_y": 0.56,
+"heat_left_share": 0.6,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00006751_000.png",
+"finding": "Nodule",
+"box_centre_x": 0.208,
+"box_centre_y": 0.467,
+"heat_left_share": 0.7,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00015530_147.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.282,
+"box_centre_y": 0.365,
+"heat_left_share": 0.7,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00001555_002.png",
+"finding": "Nodule",
+"box_centre_x": 0.637,
+"box_centre_y": 0.826,
+"heat_left_share": 0.4,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00011514_015.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.636,
+"box_centre_y": 0.534,
+"heat_left_share": 0.6,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00023058_004.png",
+"finding": "Effusion",
+"box_centre_x": 0.192,
+"box_centre_y": 0.648,
+"heat_left_share": 0.8,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00019765_010.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.294,
+"box_centre_y": 0.834,
+"heat_left_share": 0.7,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00016587_069.png",
+"finding": "Nodule",
+"box_centre_x": 0.772,
+"box_centre_y": 0.426,
+"heat_left_share": 0.0,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00011502_001.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.611,
+"box_centre_y": 0.497,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00001946_029.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.318,
+"box_centre_y": 0.463,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00029894_000.png",
+"finding": "Effusion",
+"box_centre_x": 0.811,
+"box_centre_y": 0.603,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00007629_001.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.702,
+"box_centre_y": 0.542,
+"heat_left_share": 0.4,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00022572_087.png",
+"finding": "Effusion",
+"box_centre_x": 0.125,
+"box_centre_y": 0.465,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00011263_004.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.576,
+"box_centre_y": 0.619,
+"heat_left_share": 0.5,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00025954_025.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.326,
+"box_centre_y": 0.212,
+"heat_left_share": 0.5,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00017524_028.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.488,
+"box_centre_y": 0.635,
+"heat_left_share": 0.6,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00014778_000.png",
+"finding": "Nodule",
+"box_centre_x": 0.257,
+"box_centre_y": 0.349,
+"heat_left_share": 0.3,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00017243_010.png",
+"finding": "Nodule",
+"box_centre_x": 0.119,
+"box_centre_y": 0.629,
+"heat_left_share": 0.8,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00017243_010.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.082,
+"box_centre_y": 0.56,
+"heat_left_share": 0.9,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00002435_005.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.55,
+"box_centre_y": 0.615,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00028628_015.png",
+"finding": "Effusion",
+"box_centre_x": 0.249,
+"box_centre_y": 0.35,
+"heat_left_share": 0.5,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00007034_016.png",
+"finding": "Effusion",
+"box_centre_x": 0.793,
+"box_centre_y": 0.65,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00002583_014.png",
+"finding": "Effusion",
+"box_centre_x": 0.75,
+"box_centre_y": 0.587,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00029906_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.534,
+"box_centre_y": 0.592,
+"heat_left_share": 0.7,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00011814_031.png",
+"finding": "Mass",
+"box_centre_x": 0.257,
+"box_centre_y": 0.59,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00028452_001.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.74,
+"box_centre_y": 0.473,
+"heat_left_share": 0.3,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00015770_010.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.576,
+"box_centre_y": 0.591,
+"heat_left_share": 1.0,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00025529_018.png",
+"finding": "Effusion",
+"box_centre_x": 0.798,
+"box_centre_y": 0.459,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00025529_018.png",
+"finding": "Mass",
+"box_centre_x": 0.741,
+"box_centre_y": 0.443,
+"heat_left_share": 0.0,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00004344_018.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.629,
+"box_centre_y": 0.594,
+"heat_left_share": 0.3,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00002533_002.png",
+"finding": "Effusion",
+"box_centre_x": 0.376,
+"box_centre_y": 0.286,
+"heat_left_share": 0.5,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00005827_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.605,
+"box_centre_y": 0.531,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 0.4
+},
+{
+"image": "00022572_063.png",
+"finding": "Effusion",
+"box_centre_x": 0.207,
+"box_centre_y": 0.662,
+"heat_left_share": 0.6,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00004342_050.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.248,
+"box_centre_y": 0.559,
+"heat_left_share": 0.0,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00027470_006.png",
+"finding": "Nodule",
+"box_centre_x": 0.437,
+"box_centre_y": 0.525,
+"heat_left_share": 0.7,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00016487_002.png",
+"finding": "Nodule",
+"box_centre_x": 0.668,
+"box_centre_y": 0.715,
+"heat_left_share": 0.8,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00021179_011.png",
+"finding": "Mass",
+"box_centre_x": 0.295,
+"box_centre_y": 0.495,
+"heat_left_share": 0.9,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00004344_002.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.332,
+"box_centre_y": 0.484,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00017236_075.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.19,
+"box_centre_y": 0.604,
+"heat_left_share": 1.0,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00018496_006.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.505,
+"box_centre_y": 0.8,
+"heat_left_share": 0.1,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00021670_004.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.71,
+"box_centre_y": 0.596,
+"heat_left_share": 0.4,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00018366_000.png",
+"finding": "Nodule",
+"box_centre_x": 0.217,
+"box_centre_y": 0.628,
+"heat_left_share": 1.0,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00000377_004.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.624,
+"box_centre_y": 0.589,
+"heat_left_share": 0.1,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00012834_122.png",
+"finding": "Effusion",
+"box_centre_x": 0.202,
+"box_centre_y": 0.52,
+"heat_left_share": 0.4,
+"zone": 2,
+"zone_share": 1.0
+},
+{
+"image": "00014706_018.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.569,
+"box_centre_y": 0.579,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00015732_020.png",
+"finding": "Infiltration",
+"box_centre_x": 0.746,
+"box_centre_y": 0.502,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00002763_031.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.626,
+"box_centre_y": 0.536,
+"heat_left_share": 0.1,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00012793_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.586,
+"box_centre_y": 0.567,
+"heat_left_share": 0.7,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00004344_046.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.594,
+"box_centre_y": 0.507,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00008399_007.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.622,
+"box_centre_y": 0.552,
+"heat_left_share": 0.7,
+"zone": 2,
+"zone_share": 1.0
+},
+{
+"image": "00019863_010.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.281,
+"box_centre_y": 0.585,
+"heat_left_share": 1.0,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00027464_033.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.543,
+"box_centre_y": 0.417,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00026132_016.png",
+"finding": "Nodule",
+"box_centre_x": 0.724,
+"box_centre_y": 0.507,
+"heat_left_share": 0.5,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00014626_035.png",
+"finding": "Effusion",
+"box_centre_x": 0.252,
+"box_centre_y": 0.551,
+"heat_left_share": 0.5,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00004578_004.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.633,
+"box_centre_y": 0.563,
+"heat_left_share": 0.9,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00023176_017.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.576,
+"box_centre_y": 0.458,
+"heat_left_share": 0.4,
+"zone": 0,
+"zone_share": 1.0
+},
+{
+"image": "00018496_007.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.668,
+"box_centre_y": 0.169,
+"heat_left_share": 0.6,
+"zone": 0,
+"zone_share": 1.0
+},
+{
+"image": "00018657_003.png",
+"finding": "Effusion",
+"box_centre_x": 0.79,
+"box_centre_y": 0.583,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00004342_020.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.541,
+"box_centre_y": 0.588,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00008365_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.534,
+"box_centre_y": 0.695,
+"heat_left_share": 0.4,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00010828_023.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.691,
+"box_centre_y": 0.556,
+"heat_left_share": 0.9,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00020810_003.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.282,
+"box_centre_y": 0.754,
+"heat_left_share": 1.0,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00010828_039.png",
+"finding": "Effusion",
+"box_centre_x": 0.803,
+"box_centre_y": 0.553,
+"heat_left_share": 0.0,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00010828_039.png",
+"finding": "Infiltration",
+"box_centre_x": 0.773,
+"box_centre_y": 0.561,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00010828_039.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.679,
+"box_centre_y": 0.569,
+"heat_left_share": 0.0,
+"zone": 1,
+"zone_share": 0.4
+},
+{
+"image": "00028876_035.png",
+"finding": "Nodule",
+"box_centre_x": 0.218,
+"box_centre_y": 0.369,
+"heat_left_share": 0.9,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00012415_002.png",
+"finding": "Nodule",
+"box_centre_x": 0.426,
+"box_centre_y": 0.564,
+"heat_left_share": 0.7,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00012834_034.png",
+"finding": "Effusion",
+"box_centre_x": 0.852,
+"box_centre_y": 0.396,
+"heat_left_share": 1.0,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00014870_004.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.222,
+"box_centre_y": 0.644,
+"heat_left_share": 0.3,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00000211_010.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.395,
+"box_centre_y": 0.605,
+"heat_left_share": 0.4,
+"zone": 0,
+"zone_share": 1.0
+},
+{
+"image": "00028628_008.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.696,
+"box_centre_y": 0.254,
+"heat_left_share": 0.7,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00016937_014.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.298,
+"box_centre_y": 0.183,
+"heat_left_share": 0.6,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00012834_008.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.206,
+"box_centre_y": 0.439,
+"heat_left_share": 0.5,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00012834_008.png",
+"finding": "Effusion",
+"box_centre_x": 0.139,
+"box_centre_y": 0.557,
+"heat_left_share": 0.3,
+"zone": 2,
+"zone_share": 1.0
+},
+{
+"image": "00021024_022.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.782,
+"box_centre_y": 0.603,
+"heat_left_share": 0.4,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00030606_006.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.653,
+"box_centre_y": 0.11,
+"heat_left_share": 0.3,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00004342_023.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.557,
+"box_centre_y": 0.61,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00021409_001.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.546,
+"box_centre_y": 0.526,
+"heat_left_share": 0.4,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00001248_038.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.678,
+"box_centre_y": 0.174,
+"heat_left_share": 0.2,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00029596_018.png",
+"finding": "Effusion",
+"box_centre_x": 0.767,
+"box_centre_y": 0.585,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00016184_040.png",
+"finding": "Mass",
+"box_centre_x": 0.703,
+"box_centre_y": 0.552,
+"heat_left_share": 0.7,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00018419_001.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.786,
+"box_centre_y": 0.653,
+"heat_left_share": 0.7,
+"zone": 2,
+"zone_share": 1.0
+},
+{
+"image": "00010277_000.png",
+"finding": "Effusion",
+"box_centre_x": 0.878,
+"box_centre_y": 0.732,
+"heat_left_share": 0.2,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00010277_000.png",
+"finding": "Infiltration",
+"box_centre_x": 0.751,
+"box_centre_y": 0.515,
+"heat_left_share": 0.0,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00010277_000.png",
+"finding": "Mass",
+"box_centre_x": 0.554,
+"box_centre_y": 0.439,
+"heat_left_share": 0.1,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00010277_000.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.757,
+"box_centre_y": 0.523,
+"heat_left_share": 0.6,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00009166_004.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.193,
+"box_centre_y": 0.386,
+"heat_left_share": 0.4,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00022572_073.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.693,
+"box_centre_y": 0.524,
+"heat_left_share": 0.4,
+"zone": 2,
+"zone_share": 1.0
+},
+{
+"image": "00014738_000.png",
+"finding": "Effusion",
+"box_centre_x": 0.308,
+"box_centre_y": 0.401,
+"heat_left_share": 0.9,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00014738_000.png",
+"finding": "Infiltration",
+"box_centre_x": 0.356,
+"box_centre_y": 0.389,
+"heat_left_share": 0.0,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00012288_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.565,
+"box_centre_y": 0.579,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00014626_028.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.539,
+"box_centre_y": 0.542,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00013685_028.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.512,
+"box_centre_y": 0.552,
+"heat_left_share": 0.4,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00015605_051.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.278,
+"box_centre_y": 0.605,
+"heat_left_share": 1.0,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00027577_003.png",
+"finding": "Effusion",
+"box_centre_x": 0.159,
+"box_centre_y": 0.337,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00022178_000.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.3,
+"box_centre_y": 0.72,
+"heat_left_share": 0.6,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00028383_002.png",
+"finding": "Effusion",
+"box_centre_x": 0.804,
+"box_centre_y": 0.781,
+"heat_left_share": 0.4,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00028383_002.png",
+"finding": "Infiltration",
+"box_centre_x": 0.286,
+"box_centre_y": 0.424,
+"heat_left_share": 0.9,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00001688_000.png",
+"finding": "Nodule",
+"box_centre_x": 0.712,
+"box_centre_y": 0.343,
+"heat_left_share": 0.0,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00006621_004.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.405,
+"box_centre_y": 0.497,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00022899_000.png",
+"finding": "Effusion",
+"box_centre_x": 0.808,
+"box_centre_y": 0.624,
+"heat_left_share": 0.0,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00004342_002.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.429,
+"box_centre_y": 0.71,
+"heat_left_share": 0.7,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00015064_001.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.665,
+"box_centre_y": 0.692,
+"heat_left_share": 0.6,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00000845_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.584,
+"box_centre_y": 0.566,
+"heat_left_share": 0.3,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00009779_001.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.775,
+"box_centre_y": 0.516,
+"heat_left_share": 0.5,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00016414_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.656,
+"box_centre_y": 0.64,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00002704_029.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.544,
+"box_centre_y": 0.503,
+"heat_left_share": 0.7,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00008841_025.png",
+"finding": "Effusion",
+"box_centre_x": 0.281,
+"box_centre_y": 0.524,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00008841_025.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.664,
+"box_centre_y": 0.121,
+"heat_left_share": 0.1,
+"zone": 1,
+"zone_share": 0.4
+},
+{
+"image": "00000211_016.png",
+"finding": "Infiltration",
+"box_centre_x": 0.344,
+"box_centre_y": 0.615,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00018412_001.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.488,
+"box_centre_y": 0.646,
+"heat_left_share": 0.6,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00028628_020.png",
+"finding": "Mass",
+"box_centre_x": 0.662,
+"box_centre_y": 0.372,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00006836_002.png",
+"finding": "Infiltration",
+"box_centre_x": 0.53,
+"box_centre_y": 0.518,
+"heat_left_share": 0.8,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00013635_002.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.58,
+"box_centre_y": 0.503,
+"heat_left_share": 0.5,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00014149_018.png",
+"finding": "Effusion",
+"box_centre_x": 0.725,
+"box_centre_y": 0.558,
+"heat_left_share": 0.2,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00018360_035.png",
+"finding": "Effusion",
+"box_centre_x": 0.808,
+"box_centre_y": 0.653,
+"heat_left_share": 0.2,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00027094_003.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.826,
+"box_centre_y": 0.622,
+"heat_left_share": 0.6,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00029940_007.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.278,
+"box_centre_y": 0.463,
+"heat_left_share": 0.7,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00027758_004.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.335,
+"box_centre_y": 0.549,
+"heat_left_share": 0.4,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00030636_004.png",
+"finding": "Infiltration",
+"box_centre_x": 0.708,
+"box_centre_y": 0.514,
+"heat_left_share": 0.0,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00030636_004.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.675,
+"box_centre_y": 0.504,
+"heat_left_share": 0.1,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00028876_027.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.638,
+"box_centre_y": 0.181,
+"heat_left_share": 0.4,
+"zone": 0,
+"zone_share": 1.0
+},
+{
+"image": "00009669_003.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.282,
+"box_centre_y": 0.741,
+"heat_left_share": 0.8,
+"zone": 2,
+"zone_share": 1.0
+},
+{
+"image": "00023026_008.png",
+"finding": "Infiltration",
+"box_centre_x": 0.522,
+"box_centre_y": 0.746,
+"heat_left_share": 0.7,
+"zone": 0,
+"zone_share": 1.0
+},
+{
+"image": "00018319_001.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.492,
+"box_centre_y": 0.385,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00017582_003.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.348,
+"box_centre_y": 0.463,
+"heat_left_share": 1.0,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00017582_003.png",
+"finding": "Effusion",
+"box_centre_x": 0.161,
+"box_centre_y": 0.486,
+"heat_left_share": 0.7,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00030634_000.png",
+"finding": "Effusion",
+"box_centre_x": 0.293,
+"box_centre_y": 0.644,
+"heat_left_share": 1.0,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00022572_005.png",
+"finding": "Effusion",
+"box_centre_x": 0.253,
+"box_centre_y": 0.419,
+"heat_left_share": 0.5,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00027103_001.png",
+"finding": "Effusion",
+"box_centre_x": 0.757,
+"box_centre_y": 0.362,
+"heat_left_share": 0.3,
+"zone": 1,
+"zone_share": 0.4
+},
+{
+"image": "00006096_010.png",
+"finding": "Infiltration",
+"box_centre_x": 0.274,
+"box_centre_y": 0.631,
+"heat_left_share": 1.0,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00026886_002.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.334,
+"box_centre_y": 0.523,
+"heat_left_share": 0.8,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00019634_004.png",
+"finding": "Infiltration",
+"box_centre_x": 0.787,
+"box_centre_y": 0.736,
+"heat_left_share": 0.3,
+"zone": 0,
+"zone_share": 1.0
+},
+{
+"image": "00012376_011.png",
+"finding": "Mass",
+"box_centre_x": 0.789,
+"box_centre_y": 0.507,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00011136_002.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.673,
+"box_centre_y": 0.643,
+"heat_left_share": 0.2,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00010625_014.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.531,
+"box_centre_y": 0.5,
+"heat_left_share": 0.2,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00001787_008.png",
+"finding": "Mass",
+"box_centre_x": 0.473,
+"box_centre_y": 0.565,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00008841_044.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.302,
+"box_centre_y": 0.128,
+"heat_left_share": 0.7,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00012622_016.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.786,
+"box_centre_y": 0.226,
+"heat_left_share": 0.5,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00021443_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.546,
+"box_centre_y": 0.567,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00000147_001.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.652,
+"box_centre_y": 0.673,
+"heat_left_share": 0.2,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00013992_005.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.311,
+"box_centre_y": 0.604,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00028774_047.png",
+"finding": "Effusion",
+"box_centre_x": 0.142,
+"box_centre_y": 0.628,
+"heat_left_share": 0.5,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00030260_005.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.326,
+"box_centre_y": 0.684,
+"heat_left_share": 0.6,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00016972_019.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.648,
+"box_centre_y": 0.732,
+"heat_left_share": 0.6,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00012291_008.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.338,
+"box_centre_y": 0.653,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00012141_013.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.685,
+"box_centre_y": 0.389,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00028876_060.png",
+"finding": "Nodule",
+"box_centre_x": 0.783,
+"box_centre_y": 0.422,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00018366_010.png",
+"finding": "Mass",
+"box_centre_x": 0.762,
+"box_centre_y": 0.384,
+"heat_left_share": 0.1,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00013685_000.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.307,
+"box_centre_y": 0.451,
+"heat_left_share": 0.8,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00002856_009.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.319,
+"box_centre_y": 0.672,
+"heat_left_share": 0.7,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00026886_004.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.334,
+"box_centre_y": 0.571,
+"heat_left_share": 0.7,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00018721_010.png",
+"finding": "Infiltration",
+"box_centre_x": 0.357,
+"box_centre_y": 0.628,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 0.4
+},
+{
+"image": "00003028_006.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.355,
+"box_centre_y": 0.693,
+"heat_left_share": 0.8,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00029843_001.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.314,
+"box_centre_y": 0.492,
+"heat_left_share": 0.5,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00014447_004.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.287,
+"box_centre_y": 0.459,
+"heat_left_share": 0.6,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00014447_004.png",
+"finding": "Effusion",
+"box_centre_x": 0.197,
+"box_centre_y": 0.55,
+"heat_left_share": 0.5,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00016972_025.png",
+"finding": "Effusion",
+"box_centre_x": 0.732,
+"box_centre_y": 0.608,
+"heat_left_share": 0.5,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00026920_000.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.394,
+"box_centre_y": 0.462,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00015799_012.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.608,
+"box_centre_y": 0.647,
+"heat_left_share": 0.7,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00025969_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.57,
+"box_centre_y": 0.464,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00011450_000.png",
+"finding": "Nodule",
+"box_centre_x": 0.765,
+"box_centre_y": 0.531,
+"heat_left_share": 0.0,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00016732_027.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.71,
+"box_centre_y": 0.561,
+"heat_left_share": 0.4,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00002711_000.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.317,
+"box_centre_y": 0.55,
+"heat_left_share": 0.1,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00010959_010.png",
+"finding": "Nodule",
+"box_centre_x": 0.246,
+"box_centre_y": 0.509,
+"heat_left_share": 0.8,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00020408_058.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.298,
+"box_centre_y": 0.263,
+"heat_left_share": 0.8,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00000506_013.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.68,
+"box_centre_y": 0.509,
+"heat_left_share": 0.2,
+"zone": 2,
+"zone_share": 1.0
+},
+{
+"image": "00027474_005.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.319,
+"box_centre_y": 0.429,
+"heat_left_share": 0.4,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00003148_004.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.61,
+"box_centre_y": 0.582,
+"heat_left_share": 0.3,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00018366_029.png",
+"finding": "Effusion",
+"box_centre_x": 0.67,
+"box_centre_y": 0.493,
+"heat_left_share": 0.3,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00018366_029.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.681,
+"box_centre_y": 0.221,
+"heat_left_share": 0.2,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00004344_013.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.598,
+"box_centre_y": 0.545,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00014626_017.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.315,
+"box_centre_y": 0.205,
+"heat_left_share": 0.5,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00019154_002.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.351,
+"box_centre_y": 0.229,
+"heat_left_share": 0.8,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00009608_037.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.576,
+"box_centre_y": 0.596,
+"heat_left_share": 0.2,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00011831_008.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.303,
+"box_centre_y": 0.447,
+"heat_left_share": 0.6,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00011151_004.png",
+"finding": "Mass",
+"box_centre_x": 0.507,
+"box_centre_y": 0.381,
+"heat_left_share": 0.5,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00011366_002.png",
+"finding": "Infiltration",
+"box_centre_x": 0.614,
+"box_centre_y": 0.689,
+"heat_left_share": 0.5,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00011366_002.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.613,
+"box_centre_y": 0.705,
+"heat_left_share": 0.9,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00018686_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.588,
+"box_centre_y": 0.522,
+"heat_left_share": 0.1,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00020845_002.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.276,
+"box_centre_y": 0.608,
+"heat_left_share": 0.3,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00013721_005.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.372,
+"box_centre_y": 0.497,
+"heat_left_share": 0.4,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00006912_007.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.538,
+"box_centre_y": 0.543,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00009403_006.png",
+"finding": "Nodule",
+"box_centre_x": 0.768,
+"box_centre_y": 0.433,
+"heat_left_share": 0.6,
+"zone": 2,
+"zone_share": 1.0
+},
+{
+"image": "00015794_000.png",
+"finding": "Nodule",
+"box_centre_x": 0.09,
+"box_centre_y": 0.656,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00027278_007.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.302,
+"box_centre_y": 0.182,
+"heat_left_share": 0.3,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00002578_000.png",
+"finding": "Nodule",
+"box_centre_x": 0.816,
+"box_centre_y": 0.349,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00012515_002.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.323,
+"box_centre_y": 0.651,
+"heat_left_share": 0.3,
+"zone": 2,
+"zone_share": 1.0
+},
+{
+"image": "00012741_004.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.65,
+"box_centre_y": 0.624,
+"heat_left_share": 0.7,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00025769_001.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.736,
+"box_centre_y": 0.59,
+"heat_left_share": 0.6,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00012834_113.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.686,
+"box_centre_y": 0.461,
+"heat_left_share": 1.0,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00018980_002.png",
+"finding": "Effusion",
+"box_centre_x": 0.329,
+"box_centre_y": 0.278,
+"heat_left_share": 0.5,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00026848_007.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.29,
+"box_centre_y": 0.765,
+"heat_left_share": 0.6,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00001558_016.png",
+"finding": "Effusion",
+"box_centre_x": 0.195,
+"box_centre_y": 0.613,
+"heat_left_share": 0.1,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00013615_052.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.569,
+"box_centre_y": 0.571,
+"heat_left_share": 0.5,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00021381_013.png",
+"finding": "Effusion",
+"box_centre_x": 0.688,
+"box_centre_y": 0.609,
+"heat_left_share": 0.3,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00005140_001.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.191,
+"box_centre_y": 0.474,
+"heat_left_share": 0.2,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00026338_003.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.558,
+"box_centre_y": 0.491,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00016191_017.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.765,
+"box_centre_y": 0.659,
+"heat_left_share": 0.3,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00007043_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.543,
+"box_centre_y": 0.567,
+"heat_left_share": 0.3,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00014015_003.png",
+"finding": "Effusion",
+"box_centre_x": 0.237,
+"box_centre_y": 0.486,
+"heat_left_share": 1.0,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00016267_000.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.288,
+"box_centre_y": 0.691,
+"heat_left_share": 1.0,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00012637_000.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.776,
+"box_centre_y": 0.529,
+"heat_left_share": 1.0,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00014706_007.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.575,
+"box_centre_y": 0.517,
+"heat_left_share": 0.3,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00004344_014.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.55,
+"box_centre_y": 0.525,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00016732_040.png",
+"finding": "Infiltration",
+"box_centre_x": 0.28,
+"box_centre_y": 0.767,
+"heat_left_share": 0.8,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00013951_001.png",
+"finding": "Nodule",
+"box_centre_x": 0.325,
+"box_centre_y": 0.285,
+"heat_left_share": 0.6,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00000181_061.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.309,
+"box_centre_y": 0.68,
+"heat_left_share": 0.2,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00028698_001.png",
+"finding": "Mass",
+"box_centre_x": 0.861,
+"box_centre_y": 0.478,
+"heat_left_share": 0.3,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00012670_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.628,
+"box_centre_y": 0.565,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00014223_009.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.456,
+"box_centre_y": 0.519,
+"heat_left_share": 0.9,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00004344_022.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.595,
+"box_centre_y": 0.679,
+"heat_left_share": 1.0,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00018623_001.png",
+"finding": "Mass",
+"box_centre_x": 0.569,
+"box_centre_y": 0.613,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00022706_001.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.559,
+"box_centre_y": 0.497,
+"heat_left_share": 0.5,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00022369_013.png",
+"finding": "Effusion",
+"box_centre_x": 0.249,
+"box_centre_y": 0.481,
+"heat_left_share": 0.7,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00022369_013.png",
+"finding": "Infiltration",
+"box_centre_x": 0.491,
+"box_centre_y": 0.472,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00022611_001.png",
+"finding": "Effusion",
+"box_centre_x": 0.814,
+"box_centre_y": 0.349,
+"heat_left_share": 0.5,
+"zone": 0,
+"zone_share": 1.0
+},
+{
+"image": "00014280_000.png",
+"finding": "Nodule",
+"box_centre_x": 0.825,
+"box_centre_y": 0.366,
+"heat_left_share": 0.8,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00029579_014.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.117,
+"box_centre_y": 0.569,
+"heat_left_share": 0.6,
+"zone": 2,
+"zone_share": 1.0
+},
+{
+"image": "00029404_004.png",
+"finding": "Infiltration",
+"box_centre_x": 0.644,
+"box_centre_y": 0.513,
+"heat_left_share": 0.5,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00003394_006.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.521,
+"box_centre_y": 0.515,
+"heat_left_share": 0.7,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00025707_015.png",
+"finding": "Nodule",
+"box_centre_x": 0.74,
+"box_centre_y": 0.565,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00026753_008.png",
+"finding": "Effusion",
+"box_centre_x": 0.732,
+"box_centre_y": 0.437,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00017124_004.png",
+"finding": "Effusion",
+"box_centre_x": 0.854,
+"box_centre_y": 0.772,
+"heat_left_share": 0.0,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00003400_003.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.712,
+"box_centre_y": 0.168,
+"heat_left_share": 0.6,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00022977_000.png",
+"finding": "Nodule",
+"box_centre_x": 0.268,
+"box_centre_y": 0.659,
+"heat_left_share": 0.1,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00019426_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.631,
+"box_centre_y": 0.564,
+"heat_left_share": 0.1,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00018387_030.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.622,
+"box_centre_y": 0.494,
+"heat_left_share": 0.8,
+"zone": 1,
+"zone_share": 0.4
+},
+{
+"image": "00018387_030.png",
+"finding": "Effusion",
+"box_centre_x": 0.531,
+"box_centre_y": 0.51,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00028640_008.png",
+"finding": "Effusion",
+"box_centre_x": 0.811,
+"box_centre_y": 0.661,
+"heat_left_share": 0.0,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00028640_008.png",
+"finding": "Infiltration",
+"box_centre_x": 0.34,
+"box_centre_y": 0.508,
+"heat_left_share": 0.7,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00015400_001.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.526,
+"box_centre_y": 0.543,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00000398_003.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.597,
+"box_centre_y": 0.563,
+"heat_left_share": 0.6,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00010125_004.png",
+"finding": "Mass",
+"box_centre_x": 0.176,
+"box_centre_y": 0.338,
+"heat_left_share": 0.9,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00016624_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.72,
+"box_centre_y": 0.501,
+"heat_left_share": 0.1,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00016191_004.png",
+"finding": "Infiltration",
+"box_centre_x": 0.339,
+"box_centre_y": 0.619,
+"heat_left_share": 0.5,
+"zone": 0,
+"zone_share": 0.4
+},
+{
+"image": "00022727_000.png",
+"finding": "Infiltration",
+"box_centre_x": 0.535,
+"box_centre_y": 0.399,
+"heat_left_share": 0.8,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00014004_038.png",
+"finding": "Mass",
+"box_centre_x": 0.39,
+"box_centre_y": 0.456,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00025686_000.png",
+"finding": "Effusion",
+"box_centre_x": 0.745,
+"box_centre_y": 0.706,
+"heat_left_share": 0.1,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00008727_009.png",
+"finding": "Pneumonia",
+"box_centre_x": 0.317,
+"box_centre_y": 0.784,
+"heat_left_share": 0.4,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00016564_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.596,
+"box_centre_y": 0.531,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00028620_000.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.855,
+"box_centre_y": 0.694,
+"heat_left_share": 0.5,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00027213_044.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.659,
+"box_centre_y": 0.559,
+"heat_left_share": 0.0,
+"zone": 2,
+"zone_share": 0.6
+},
+{
+"image": "00009705_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.595,
+"box_centre_y": 0.483,
+"heat_left_share": 0.2,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00030260_004.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.388,
+"box_centre_y": 0.646,
+"heat_left_share": 0.5,
+"zone": 2,
+"zone_share": 1.0
+},
+{
+"image": "00029579_005.png",
+"finding": "Effusion",
+"box_centre_x": 0.115,
+"box_centre_y": 0.544,
+"heat_left_share": 0.8,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00029579_005.png",
+"finding": "Mass",
+"box_centre_x": 0.631,
+"box_centre_y": 0.22,
+"heat_left_share": 0.4,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00026865_003.png",
+"finding": "Infiltration",
+"box_centre_x": 0.703,
+"box_centre_y": 0.548,
+"heat_left_share": 0.3,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00029588_004.png",
+"finding": "Effusion",
+"box_centre_x": 0.17,
+"box_centre_y": 0.47,
+"heat_left_share": 0.6,
+"zone": 2,
+"zone_share": 0.8
+},
+{
+"image": "00023176_010.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.604,
+"box_centre_y": 0.571,
+"heat_left_share": 0.2,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00004547_003.png",
+"finding": "Nodule",
+"box_centre_x": 0.904,
+"box_centre_y": 0.703,
+"heat_left_share": 0.9,
+"zone": 1,
+"zone_share": 0.6
+},
+{
+"image": "00013125_000.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.488,
+"box_centre_y": 0.601,
+"heat_left_share": 0.8,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00017611_002.png",
+"finding": "Mass",
+"box_centre_x": 0.332,
+"box_centre_y": 0.512,
+"heat_left_share": 0.7,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00011831_010.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.347,
+"box_centre_y": 0.165,
+"heat_left_share": 0.5,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00020438_011.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.559,
+"box_centre_y": 0.587,
+"heat_left_share": 0.9,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00021845_001.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.49,
+"box_centre_y": 0.543,
+"heat_left_share": 0.8,
+"zone": 1,
+"zone_share": 0.8
+},
+{
+"image": "00010936_011.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.316,
+"box_centre_y": 0.664,
+"heat_left_share": 0.5,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00022098_006.png",
+"finding": "Atelectasis",
+"box_centre_x": 0.615,
+"box_centre_y": 0.639,
+"heat_left_share": 0.6,
+"zone": 1,
+"zone_share": 0.4
+},
+{
+"image": "00021896_003.png",
+"finding": "Pneumothorax",
+"box_centre_x": 0.343,
+"box_centre_y": 0.239,
+"heat_left_share": 0.7,
+"zone": 0,
+"zone_share": 0.6
+},
+{
+"image": "00014116_009.png",
+"finding": "Nodule",
+"box_centre_x": 0.707,
+"box_centre_y": 0.34,
+"heat_left_share": 0.8,
+"zone": 0,
+"zone_share": 0.8
+},
+{
+"image": "00000211_041.png",
+"finding": "Cardiomegaly",
+"box_centre_x": 0.469,
+"box_centre_y": 0.617,
+"heat_left_share": 0.8,
+"zone": 1,
+"zone_share": 1.0
+},
+{
+"image": "00009403_002.png",
+"finding": "Nodule",
+"box_centre_x": 0.666,
+"box_centre_y": 0.658,
+"heat_left_share": 0.9,
+"zone": 2,
+"zone_share": 0.8
+}
+]

@@ -1,0 +1,41 @@
+{
+ "version": "thr-1.0",
+ "operating_point": 0.5,
+ "likely": {
+  "Atelectasis": 0.606,
+  "Consolidation": 0.55,
+  "Infiltration": 0.598,
+  "Pneumothorax": 0.55,
+  "Edema": 0.55,
+  "Emphysema": 0.55,
+  "Fibrosis": 0.581,
+  "Effusion": 0.657,
+  "Pneumonia": 0.577,
+  "Pleural_Thickening": 0.557,
+  "Cardiomegaly": 0.55,
+  "Nodule": 0.593,
+  "Mass": 0.671,
+  "Hernia": 0.55,
+  "Lung Lesion": 0.55,
+  "Fracture": 0.55,
+  "Lung Opacity": 0.841,
+  "Enlarged Cardiomediastinum": 0.55
+ },
+ "critical": [
+  "Pneumothorax",
+  "Mass",
+  "Lung Lesion",
+  "Fracture",
+  "Enlarged Cardiomediastinum"
+ ],
+ "abstain": {
+  "critical_uncertain_count": 2,
+  "novelty": "library p99 (data/imaging/reference/library.json)"
+ },
+ "refuse_novelty": 0.22,
+ "orientation_margin": 0.02,
+ "side_share": 0.65,
+ "zone_share": 0.6,
+ "calibration": "NIH ChestX-ray14 subset, held-out test shard, 106 even-numbered patients (518 images)",
+ "note": "Research thresholds for teaching. The uncertain band is wide because the model separates findings poorly on these images; that is reported, not hidden."
+}

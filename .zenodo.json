@@ -1,8 +1,8 @@
 {
-  "title": "RadSentinel: radiology report safety and Accuracy by Design agents, with every Trust-Sentinel trust stage built in (research prototype)",
-  "description": "RadSentinel is an open-source suite of AI agents that sits on top of a hospital's existing radiology reporting and imaging-AI tools. It does not read images. A report check agent finds wrong-side errors, critical findings missing from the conclusion, contradictions, mm/cm unit errors, wrong-patient clues, incidental findings without follow-up advice (Fleischner 2017, AAA bands) and, for AI-drafted reports, made-up comparisons, hidden instructions and personal data, and states who must be told about critical findings. An AI-versus-radiologist agent sorts each AI finding into agree, disagree (second read), uncertain (deferred to a radiologist) or AI miss. An accuracy monitor measures sensitivity, specificity, 95% Wilson intervals, AUROC, calibration, accuracy by site, scanner, sex and age, monthly drift with a CUSUM alarm, the effect of an uncertainty band, and six release gates. A tamper-evident SHA-256 audit trail records every check and every radiologist sign-off. All stages of Trust-Sentinel (DOI 10.5281/zenodo.24804831) are kept - trust (V-EGRCSPbyD plus an eighth dimension, Accuracy by Design), ethics, privacy, AI security, cyber, risk register, compliance, V model and action plan - with Indian regulations added (CDSCO, DPDP Act and Rules 2025, ICMR AI guidelines, ABDM, CERT-In, PC-PNDT). Research prototype; not a medical device and not clinical, legal or regulatory advice.",
+  "title": "RadSentinel: from chest X-ray to signed report - pattern intelligence, safe abstention, report safety and Accuracy by Design agents, with every Trust-Sentinel trust stage built in (research prototype)",
+  "description": "RadSentinel is an open-source suite of AI agents that sits on top of a hospital's existing radiology reporting and imaging-AI tools. Version 2.0 adds an image-to-report pipeline that runs entirely in the browser: an automatic quality gate (size, colour, exposure, clipping, borders, burned-in labels, duplicates, orientation, basic DICOM header checks), the open TorchXRayVision DenseNet-121 model converted to ONNX with per-finding bands, heat maps and side and zone estimates, pattern rules for recognised combinations of findings and unexpected patterns, novelty-based safe abstention against an openly licensed reference library (NIH ChestX-ray14 and the COVID-19 image data collection), similar cases and score-level prior comparison, an evidence-linked template draft with mandatory confirmation of critical findings and PDF and FHIR-shaped export, a discrepancy and automation-bias log, separately versioned and hash-checked artefacts and a software bill of materials. Accuracy on held-out NIH images and measured refusal and abstention rates are reported, not claimed. A report check agent finds wrong-side errors, critical findings missing from the conclusion, contradictions, mm/cm unit errors, wrong-patient clues, incidental findings without follow-up advice (Fleischner 2017, AAA bands) and, for AI-drafted reports, made-up comparisons, hidden instructions and personal data, and states who must be told about critical findings. An AI-versus-radiologist agent sorts each AI finding into agree, disagree (second read), uncertain (deferred to a radiologist) or AI miss. An accuracy monitor measures sensitivity, specificity, 95% Wilson intervals, AUROC, calibration, accuracy by site, scanner, sex and age, monthly drift with a CUSUM alarm, the effect of an uncertainty band, and six release gates. A tamper-evident SHA-256 audit trail records every check and every radiologist sign-off. All stages of Trust-Sentinel (DOI 10.5281/zenodo.24804831) are kept - trust (V-EGRCSPbyD plus an eighth dimension, Accuracy by Design), ethics, privacy, AI security, cyber, risk register, compliance, V model and action plan - with Indian regulations added (CDSCO, DPDP Act and Rules 2025, ICMR AI guidelines, ABDM, CERT-In, PC-PNDT). Research and teaching prototype; the image AI is not validated for clinical use; not a medical device and not clinical, legal or regulatory advice.",
   "upload_type": "software",
-  "version": "1.0.2",
+  "version": "2.0.0",
   "license": "MIT",
   "creators": [
     {
@@ -25,7 +25,13 @@
     "CDSCO",
     "DPDP",
     "V model",
-    "V-EGRCSPbyD"
+    "V-EGRCSPbyD",
+    "chest X-ray",
+    "ONNX",
+    "TorchXRayVision",
+    "safe abstention",
+    "pattern recognition",
+    "DICOM"
   ],
   "related_identifiers": [
     {

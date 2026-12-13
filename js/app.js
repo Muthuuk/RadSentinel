@@ -1,6 +1,8 @@
 /* app.js - RadSentinel screens. One profile of the AI system is shared by every agent:
  *   1 System to assess
+ *   I  Image to draft report (stages I1-I6, js/imaging_*.js, patterns.js, retrieval.js, report_writer.js; screens in imaging_app.js)
  *   R1 Report check  R2 AI vs radiologist  R3 Accuracy monitor  R4 Audit trail   (radiology agents, js/radiology.js)
+ *   R5 Discrepancy and automation-bias log (js/imaging_app.js)
  *   2 Trust  3 Ethics by Design  4 Privacy by Design  5 AI security  6 Cyber attacks
  *   7 Risk register  8 Compliance  9 V model  10 Action plan (orchestrator)  11 Sources  12 Predict & prevent  13 Feedback
  * Tiles 2-13 are the Trust-Sentinel stages; the radiology agents feed their risks and actions into tiles 7 and 10.
@@ -190,6 +192,8 @@
     if (c && c.counts.ai_miss) actions.push({ text: `Log the ${c.counts.ai_miss} AI miss(es) for the monthly accuracy review`, pts: 3, who: "AI vs radiologist" });
     const a = state.rad.acc;
     if (a && !a.error) { a.risks.forEach((x) => risks.push(Object.assign({ source: "Accuracy monitor" }, x))); a.actions.forEach((x) => actions.push(Object.assign({ who: "Accuracy monitor" }, x))); }
+    // image stages (tile I) and the discrepancy log (tile R5)
+    if (window.RadImagingUI) { const im = window.RadImagingUI.findingsForOrchestrator(); risks.push(...im.risks); actions.push(...im.actions); }
     return { risks, actions };
   }
 
@@ -860,6 +864,9 @@
   const pickReport = (n) => { state.rad.reportName = n; state.rad.reportText = null; state.rad.report = null; };
   const tour = [
     { module: "profile", title: "1. The system: a report safety agent", text: "RadSentinel is assessed first - a safety agent that sits on top of a hospital's existing reporting and imaging-AI tools. Its safeguards are ticked, and India is included with the UK, EU, US and international rules. Every agent works from this one description.", action: () => { $("#pf_example").value = Object.keys(K.PROFILES)[0]; loadExample(); setTimeout(() => { readProfile(); runAll(); }, 80); } },
+    { module: "image", title: "I. From X-ray to draft report", text: "New in v2.0: a demo chest X-ray with an enlarged heart and an earlier image of the same patient. RadSentinel checks the image automatically, runs an open research model in this browser, shows heat maps with side and zone, looks for patterns, compares with the earlier image, finds similar reference cases and writes an evidence-linked draft marked 'AI DRAFT - NOT FOR RELEASE'. Tap any sentence to see its evidence.", action: () => { setTimeout(() => { const s = $("#im_demo"); if (s) { s.value = "nih_pair_after_00003610_022.png"; const b = [...document.querySelectorAll("#panel button")].find((x) => /Analyse the demo/.test(x.textContent)); if (b) b.click(); } }, 150); } },
+    { module: "image", title: "I4. Safe abstention", text: "Not every image gets a draft. This X-ray shows a possible mass, but two or more critical findings are uncertain, so RadSentinel abstains: no draft, a clear reason, and the case goes to the radiologist. Rotated, inverted, colour and document images are refused at the gate.", action: () => { setTimeout(() => { const s = $("#im_demo"); if (s) { s.value = "nih_00027426_000.png"; const b = [...document.querySelectorAll("#panel button")].find((x) => /Analyse the demo/.test(x.textContent)); if (b) b.click(); } }, 150); } },
+    { module: "discrepancy", title: "R5. Discrepancies and automation bias", text: "Every abstention, edited or rejected draft and every disagreement about a critical finding is logged here for review, with seriousness, likely cause and action. If people accept almost every draft unchanged, a warning shows: that is automation bias, trusting the AI too readily." },
     { module: "report", title: "R1. A wrong-side error", text: "A made-up chest X-ray report: the findings describe a LEFT pneumothorax, the conclusion says RIGHT. The report check catches the side conflict, marks it critical, says the result must be phoned through, and will not let it be approved as written.", action: () => { pickReport("Wrong side in the conclusion (pneumothorax)"); Core.open("report"); } },
     { module: "report", title: "R1. A conclusion that says 'normal'", text: "A CT head report describes an acute subdural bleed, but the conclusion says 'No acute intracranial abnormality'. Anyone reading only the conclusion would miss it. RadSentinel flags it as critical and asks for the bleed to go in the conclusion and be communicated.", action: () => { pickReport("Conclusion says normal but findings show a bleed (CT head)"); Core.open("report"); } },
     { module: "report", title: "R1. An AI-drafted report", text: "A report drafted by an AI writing tool: it compares with an earlier scan that does not exist, puts the effusion on the left in the findings but the right in the conclusion, adds an enlarged heart that is never described, and leaves a hospital number and a mobile number in the text.", action: () => { pickReport("AI-drafted report with a made-up comparison and personal data"); Core.open("report"); } },
@@ -872,13 +879,17 @@
     { module: "vmodel", title: "9. Accuracy across the V model", text: "Accuracy is designed in at every phase: a reference standard at requirements, the threshold and uncertainty band at design, report checks at build, calibration and subgroup tests at verification, local validation at validation, and drift monitoring in operation." },
     { module: "plan", title: "10. One action plan", text: "Finally the orchestrator ranks every action from every agent, including the radiology agents' findings: correct the reports, fix the accuracy gap on portable X-rays, investigate the drift. Try the made-up LLM report-drafting example in tile 1 to see a much riskier system." },
   ];
+  // share this app's state and audit trail with the image screens (tile I and tile R5)
+  window.RadImagingUI.bind({ state, log, pill, colabBtn });
   Core.init({
     modules: [
       { id: "profile", icon: "🧭", label: "1. System to assess", desc: "Pick an AI system, safeguards and laws", render: renderProfile, color: "#34495E" },
+      { id: "image", icon: "🫁", label: "I. Image to draft report", desc: "Upload, check, patterns, abstain, draft", render: window.RadImagingUI.renderImage, color: "#0B5345" },
       { id: "report", icon: "🩻", label: "R1. Report check", desc: "Wrong side, missed criticals, units", render: renderReport, color: "#0E6655" },
       { id: "compare", icon: "🔀", label: "R2. AI vs radiologist", desc: "Agree, disagree, defer, AI miss", render: renderCompare, color: "#1A5276" },
       { id: "accuracy", icon: "📏", label: "R3. Accuracy monitor", desc: "Gates, calibration, subgroups, drift", render: renderAccuracy, color: "#6E2C00" },
       { id: "audit", icon: "🔗", label: "R4. Audit trail", desc: "Tamper-evident record and sign-off", render: renderAudit, color: "#4A235A" },
+      { id: "discrepancy", icon: "⚖️", label: "R5. Discrepancy log", desc: "Disagreements, edits, automation bias", render: window.RadImagingUI.renderDiscrepancy, color: "#78281F" },
       { id: "trust", icon: "🤝", label: "2. Trust agent", desc: "V-EGRCSPbyD + Accuracy score", render: renderTrust, color: "#1B6F7A" },
       { id: "ethics", icon: "⚖️", label: "3. Ethics by Design", desc: "WHO principles + fairness check", render: renderEthics, color: "#7D3C98" },
       { id: "privacy", icon: "🔒", label: "4. Privacy by Design", desc: "GDPR / DPDP principles, k-anonymity", render: renderPrivacy, color: "#2471A3" },
@@ -897,7 +908,7 @@
   // read any edits on the profile screen before another agent opens
   const open = Core.open.bind(Core);
   Core.open = function (id) { if (this.current === "profile" && id !== "profile" && $("#pf_purpose")) { readProfile(); runAll(); } return open(id); };
-  window.TSApp = { state, runAll, loadSampleLog, runFair, showK, loadSampleCases, runReport, runCompare };
+  window.TSApp = { state, runAll, loadSampleLog, runFair, showK, loadSampleCases, runReport, runCompare, runAccuracy };
   // Load the weekly AI Incident Database file once, then re-run the agents so incident evidence is included.
   fetch("data/open/aiid_incidents.json").then((r) => r.json()).then((d) => { state.aiid = d; runAll(); Core.trace("Perceive", `Loaded ${d.count.toLocaleString()} AI incidents for evidence checks (${d.built}).`); }).catch(() => {});
 })();
